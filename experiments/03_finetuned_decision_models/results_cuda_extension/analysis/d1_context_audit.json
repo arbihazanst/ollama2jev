@@ -1,0 +1,15 @@
+{
+  "model": "d1:3b",
+  "tasks": 231,
+  "status": {
+    "ok": 231
+  },
+  "correct": 173,
+  "configured_context": 16384,
+  "physical_batch": 512,
+  "max_input_tokens": 3685,
+  "mean_input_tokens": 592.2943722943722,
+  "above_physical_batch": 56,
+  "at_or_above_context": 0,
+  "request_hashes_verified": 231
+}

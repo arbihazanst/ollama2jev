@@ -1,0 +1,13 @@
+{
+  "model": "d3:9b",
+  "tasks": 231,
+  "correct": 191,
+  "configured_context": 4096,
+  "physical_batch": 4096,
+  "max_input_tokens": 3970,
+  "mean_input_tokens": 676.6233766233767,
+  "at_or_above_limit": 0,
+  "at_or_above_90pct": 1,
+  "request_hashes_verified": 231,
+  "saturated_task_ids": []
+}

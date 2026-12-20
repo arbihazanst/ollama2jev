@@ -1,0 +1,2 @@
+NAME     ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+d3:2b    e1b3991aa480    3.0 GB    100% GPU     4096       llamacpp    9 minutes from now    

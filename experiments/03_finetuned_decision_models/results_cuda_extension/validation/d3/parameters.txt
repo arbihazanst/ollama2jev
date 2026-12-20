@@ -1,0 +1,2 @@
+num_batch                      4096
+num_ctx                        4096

@@ -1,0 +1,43 @@
+Sun Dec 20 10:09:02 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.196.07             Driver Version: 580.196.07     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX A6000               Off |   00000000:17:00.0 Off |                  Off |
+| 30%   29C    P8             15W /  300W |   22860MiB /  49140MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA RTX A6000               Off |   00000000:31:00.0 Off |                  Off |
+| 30%   26C    P8             10W /  300W |   41785MiB /  49140MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA RTX A6000               Off |   00000000:B1:00.0 Off |                  Off |
+| 30%   28C    P8             17W /  300W |   21448MiB /  49140MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA RTX A6000               Off |   00000000:CA:00.0 Off |                  Off |
+| 30%   26C    P8              9W /  300W |   21564MiB /  49140MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            2960      C   ...ackend/.venvNeo4j/bin/python3        552MiB |
+|    0   N/A  N/A            2961      C   ...ackend/.venvNeo4j/bin/python3        552MiB |
+|    0   N/A  N/A            2962      C   ...ackend/.venvNeo4j/bin/python3        552MiB |
+|    0   N/A  N/A            2963      C   ...ackend/.venvNeo4j/bin/python3        552MiB |
+|    0   N/A  N/A         1601383      C   /app/llama-server                      8652MiB |
+|    0   N/A  N/A         1603686      C   /app/llama-server                      9144MiB |
+|    0   N/A  N/A         3702064      C   ...local/lib/ollama/llama-server       2808MiB |
+|    1   N/A  N/A            3954      C   /usr/local/bin/python3.12              9724MiB |
+|    1   N/A  N/A         1486683      C   sglang::scheduler                     27484MiB |
+|    1   N/A  N/A         1659208      C   sglang::scheduler                      4556MiB |
+|    2   N/A  N/A         3156142      C   /app/llama-server                     21438MiB |
+|    3   N/A  N/A          556430      C   /app/llama-server                     21554MiB |
++-----------------------------------------------------------------------------------------+

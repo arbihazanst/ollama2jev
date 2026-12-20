@@ -1,0 +1,26 @@
+  Model
+    architecture        lfm2       
+    parameters          380.73M    
+    context length      128000     
+    embedding length    1024       
+    quantization        Q8_0       
+    requires            0.40.4     
+
+  Capabilities
+    decision    
+    vision      
+
+  Projector
+    architecture        clip       
+    parameters          206.41M    
+    embedding length    768        
+    dimensions          1024       
+
+  Parameters
+    num_ctx    16384    
+
+  License
+    LFM Open License v1.0                                           
+    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION    
+    ...                                                             
+
