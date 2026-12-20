@@ -67,3 +67,45 @@ All committed evidence, scripts, denominators and caveats are indexed under [exp
 
 Software citation metadata is provided in [`CITATION.cff`](CITATION.cff). **This repository has no registered software DOI yet.** To obtain one, connect the repository to [Zenodo](https://zenodo.org/), enable GitHub archiving and publish a release from the `ollama2jev` branch. Zenodo assigns a DOI after archiving. Add the actual DOI badge and version-specific citation once registered; do not cite a guessed DOI.
 -->
+
+<!-- E3-EXPANSION-START -->
+
+## Expanded native decision benchmark
+
+The native System-One benchmark was expanded
+on December 20, 2026.
+
+| Cohort | Checkpoints | Evaluations | Status |
+|---|---:|---:|---|
+| E1: General-purpose LLMs | 11 | 2,541 | Complete |
+| E3-A: Original native models | 6 | 1,386 | Complete |
+| E3-B: Apple MLX extension | 5 | 1,155 | Complete |
+| E3-C: Japan CUDA extension | TBD | TBD | Planned |
+
+E1 and E3 currently cover 22 deployed checkpoints
+and 5,082 model-task attempts, with 5,079 valid outcomes.
+All 2,541 native E3 outcomes are valid.
+
+### Apple Silicon MLX results
+
+| Model | Correct | Accuracy | Warm P50 (ms) |
+|---|---:|---:|---:|
+| PPLX Decider Flash 4B | 191/231 | 82.68% | 177.65 |
+| Strands Decider 2B | 183/231 | 79.22% | 60.51 |
+| D3.1 Nano 2B | 179/231 | 77.49% | 74.94 |
+| KEV 4B | 175/231 | 75.76% | 195.39 |
+| Laya 421M | 124/231 | 53.68% | 29.60 |
+
+All five MLX models completed the same 231 JevBench
+tasks using the native `/v1/systemone` endpoint.
+Task IDs, request hashes, response status and raw
+file checksums passed verification.
+
+Latency measurements are hardware-specific and
+should not be interpreted as controlled cross-platform
+performance comparisons.
+
+[MLX benchmark documentation](experiments/03_finetuned_decision_models/results_mlx/README.md)
+
+
+<!-- E3-EXPANSION-END -->

@@ -24,14 +24,23 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 MODELS = (
+    "tev1:0.8b",
+    "tev1:4b",
+    "nimble-v3:9b",
+    "clef-flash:9b",
+    "clef:27b",
+    "pplx-decider:latest",
+)
+
+MLX_MODELS = (
     "kev:4b-mlx-bf16",
     "strands-decider:2b-mxfp8",
     "laya:421m-typed-decisions-mlx-fp16",
     "pplx-decider-flash:4b",
     "d3.1-nano:2b",
-    "tev1:0.8b", "tev1:4b", "nimble-v3:9b",
-    "clef-flash:9b", "clef:27b", "pplx-decider:latest",
 )
+
+ALL_MODELS = MODELS + MLX_MODELS
 PROTOCOL = "e3-native-systemone-v1"
 TYPES = {"choice": 139, "noul": 74, "score": 18}
 ROOT = Path(__file__).resolve().parents[3]
@@ -329,7 +338,7 @@ def preflight(base_url, models, result_root, timeout):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--models", nargs="+", choices=MODELS, default=list(MODELS))
+    parser.add_argument("--models", nargs="+", choices=ALL_MODELS, default=list(MODELS))
     parser.add_argument("--dataset-dir", type=Path, default=DEFAULT_DATASET)
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--host", default="http://127.0.0.1:11434")
@@ -343,6 +352,14 @@ def main():
     parser.add_argument("--summary-only", action="store_true", help="Recompute summaries without Ollama")
     parser.add_argument("--stop-on-error", action="store_true", help="Stop after first error; useful for smoke tests")
     args = parser.parse_args()
+
+    if (
+        any(m in MLX_MODELS for m in args.models)
+        and args.out_dir.resolve() == DEFAULT_OUT.resolve()
+    ):
+        parser.error(
+            "MLX models require a separate --out-dir"
+        )
     if args.timeout <= 0 or args.retries < 0:
         parser.error("--timeout must be >0 and --retries >=0")
     tasks = load_tasks(args.dataset_dir, args.smoke)
@@ -429,7 +446,7 @@ def main():
               f"({outcome['accuracy']:.3f}), successful={outcome['successful']}, "
               f"invalid={outcome['invalid']}, errors={outcome['errors']}", flush=True)
     # Recompute summaries from recorded data rather than in-memory state.
-    summaries = [aggregate_model(model, tasks, result_root, args.smoke) for model in MODELS
+    summaries = [aggregate_model(model, tasks, result_root, args.smoke) for model in ALL_MODELS
                  if (result_root / "raw" / f"e3_jevbench_{safe_model(model)}_full.jsonl").is_file()]
     out = result_root / "summary" / "e3_model_summary.json"
     out.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,177 @@
+[
+  {
+    "model": "d3.1-nano:2b",
+    "subset": "all",
+    "tasks": 231,
+    "correct": 179,
+    "accuracy": 0.7748917748917749
+  },
+  {
+    "model": "d3.1-nano:2b",
+    "subset": "laya_below_limit",
+    "tasks": 194,
+    "correct": 163,
+    "accuracy": 0.8402061855670103
+  },
+  {
+    "model": "d3.1-nano:2b",
+    "subset": "laya_saturated",
+    "tasks": 37,
+    "correct": 16,
+    "accuracy": 0.43243243243243246
+  },
+  {
+    "model": "d3.1-nano:2b",
+    "subset": "hard",
+    "tasks": 111,
+    "correct": 60,
+    "accuracy": 0.5405405405405406
+  },
+  {
+    "model": "d3.1-nano:2b",
+    "subset": "hard_below_limit",
+    "tasks": 74,
+    "correct": 44,
+    "accuracy": 0.5945945945945946
+  },
+  {
+    "model": "kev:4b-mlx-bf16",
+    "subset": "all",
+    "tasks": 231,
+    "correct": 175,
+    "accuracy": 0.7575757575757576
+  },
+  {
+    "model": "kev:4b-mlx-bf16",
+    "subset": "laya_below_limit",
+    "tasks": 194,
+    "correct": 158,
+    "accuracy": 0.8144329896907216
+  },
+  {
+    "model": "kev:4b-mlx-bf16",
+    "subset": "laya_saturated",
+    "tasks": 37,
+    "correct": 17,
+    "accuracy": 0.4594594594594595
+  },
+  {
+    "model": "kev:4b-mlx-bf16",
+    "subset": "hard",
+    "tasks": 111,
+    "correct": 60,
+    "accuracy": 0.5405405405405406
+  },
+  {
+    "model": "kev:4b-mlx-bf16",
+    "subset": "hard_below_limit",
+    "tasks": 74,
+    "correct": 43,
+    "accuracy": 0.581081081081081
+  },
+  {
+    "model": "laya:421m-typed-decisions-mlx-fp16",
+    "subset": "all",
+    "tasks": 231,
+    "correct": 124,
+    "accuracy": 0.5367965367965368
+  },
+  {
+    "model": "laya:421m-typed-decisions-mlx-fp16",
+    "subset": "laya_below_limit",
+    "tasks": 194,
+    "correct": 115,
+    "accuracy": 0.5927835051546392
+  },
+  {
+    "model": "laya:421m-typed-decisions-mlx-fp16",
+    "subset": "laya_saturated",
+    "tasks": 37,
+    "correct": 9,
+    "accuracy": 0.24324324324324326
+  },
+  {
+    "model": "laya:421m-typed-decisions-mlx-fp16",
+    "subset": "hard",
+    "tasks": 111,
+    "correct": 30,
+    "accuracy": 0.2702702702702703
+  },
+  {
+    "model": "laya:421m-typed-decisions-mlx-fp16",
+    "subset": "hard_below_limit",
+    "tasks": 74,
+    "correct": 21,
+    "accuracy": 0.28378378378378377
+  },
+  {
+    "model": "pplx-decider-flash:4b",
+    "subset": "all",
+    "tasks": 231,
+    "correct": 191,
+    "accuracy": 0.8268398268398268
+  },
+  {
+    "model": "pplx-decider-flash:4b",
+    "subset": "laya_below_limit",
+    "tasks": 194,
+    "correct": 170,
+    "accuracy": 0.8762886597938144
+  },
+  {
+    "model": "pplx-decider-flash:4b",
+    "subset": "laya_saturated",
+    "tasks": 37,
+    "correct": 21,
+    "accuracy": 0.5675675675675675
+  },
+  {
+    "model": "pplx-decider-flash:4b",
+    "subset": "hard",
+    "tasks": 111,
+    "correct": 71,
+    "accuracy": 0.6396396396396397
+  },
+  {
+    "model": "pplx-decider-flash:4b",
+    "subset": "hard_below_limit",
+    "tasks": 74,
+    "correct": 50,
+    "accuracy": 0.6756756756756757
+  },
+  {
+    "model": "strands-decider:2b-mxfp8",
+    "subset": "all",
+    "tasks": 231,
+    "correct": 183,
+    "accuracy": 0.7922077922077922
+  },
+  {
+    "model": "strands-decider:2b-mxfp8",
+    "subset": "laya_below_limit",
+    "tasks": 194,
+    "correct": 159,
+    "accuracy": 0.8195876288659794
+  },
+  {
+    "model": "strands-decider:2b-mxfp8",
+    "subset": "laya_saturated",
+    "tasks": 37,
+    "correct": 24,
+    "accuracy": 0.6486486486486487
+  },
+  {
+    "model": "strands-decider:2b-mxfp8",
+    "subset": "hard",
+    "tasks": 111,
+    "correct": 68,
+    "accuracy": 0.6126126126126126
+  },
+  {
+    "model": "strands-decider:2b-mxfp8",
+    "subset": "hard_below_limit",
+    "tasks": 74,
+    "correct": 44,
+    "accuracy": 0.5945945945945946
+  }
+]
