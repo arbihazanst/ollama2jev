@@ -46,3 +46,54 @@ python -u experiments/03_finetuned_decision_models/scripts/run_e3_native.py --ti
 ```
 
 **Limitation:** This is a comparison of deployed inference pipelines, **not a causal estimate of fine-tuning alone**. Model training, checkpoint precision, prompt formatting, runtime, and probability generation differ. The exact inference tag is `pplx-decider:latest` (not `pplx-decider:27b`). Report benchmark exposure risk and model licensing conditions. [Native API documentation](https://docs.ollama.com/api/systemone).
+
+<!-- E3-EXPANSION-START -->
+
+## E3 benchmark expansion
+
+The native System-One benchmark was expanded
+on December 20, 2026.
+
+| Cohort | Checkpoints | Evaluations | Status |
+|---|---:|---:|---|
+| E1: General-purpose LLMs | 11 | 2,541 | Complete |
+| E3-A: Original native models | 6 | 1,386 | Complete |
+| E3-B: Apple MLX extension | 5 | 1,155 | Complete |
+| E3-C: Japan CUDA extension | TBD | TBD | Planned |
+
+E1 and E3 currently cover 22 deployed checkpoints
+and 5,082 model-task attempts, with 5,079 valid outcomes.
+All 2,541 native E3 outcomes are valid.
+
+### Apple Silicon MLX results
+
+| Model | Correct | Accuracy | Warm P50 (ms) |
+|---|---:|---:|---:|
+| PPLX Decider Flash 4B | 191/231 | 82.68% | 177.65 |
+| Strands Decider 2B | 183/231 | 79.22% | 60.51 |
+| D3.1 Nano 2B | 179/231 | 77.49% | 74.94 |
+| KEV 4B | 175/231 | 75.76% | 195.39 |
+| Laya 421M | 124/231 | 53.68% | 29.60 |
+
+All five MLX models completed the same 231 JevBench
+tasks using the native `/v1/systemone` endpoint.
+Task IDs, request hashes, response status and raw
+file checksums passed verification.
+
+Latency measurements are hardware-specific and
+should not be interpreted as controlled cross-platform
+performance comparisons.
+
+
+### Cohort organization
+
+- `results/`: Original E3-A archive.
+- `results_mlx/`: E3-B Apple Silicon results.
+- `results_mlx_validation/`: Corrected smoke tests.
+- `results_cuda_extension/`: Planned E3-C CUDA runs.
+
+Original E3-A paired statistical comparisons are
+preserved. Expanded comparisons are supplementary.
+
+
+<!-- E3-EXPANSION-END -->

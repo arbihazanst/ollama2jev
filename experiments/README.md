@@ -48,3 +48,43 @@ python experiments/04_backend_fidelity/scripts/summarize_e4.py
 ```
 
 E4 summary consumers should select only full model-pair raw files ending `_full_r3.jsonl` (11 full runs), excluding smaller pilots. See the detailed [E4 report](04_backend_fidelity/README.md) for exact totals and scripts. The E5 audit script and interpretation guidance are in [E5 README](05_deployment_audit/README.md).
+
+<!-- E3-EXPANSION-START -->
+
+## December 2026 benchmark expansion
+
+The native System-One benchmark was expanded
+on December 20, 2026.
+
+| Cohort | Checkpoints | Evaluations | Status |
+|---|---:|---:|---|
+| E1: General-purpose LLMs | 11 | 2,541 | Complete |
+| E3-A: Original native models | 6 | 1,386 | Complete |
+| E3-B: Apple MLX extension | 5 | 1,155 | Complete |
+| E3-C: Japan CUDA extension | TBD | TBD | Planned |
+
+E1 and E3 currently cover 22 deployed checkpoints
+and 5,082 model-task attempts, with 5,079 valid outcomes.
+All 2,541 native E3 outcomes are valid.
+
+### Apple Silicon MLX results
+
+| Model | Correct | Accuracy | Warm P50 (ms) |
+|---|---:|---:|---:|
+| PPLX Decider Flash 4B | 191/231 | 82.68% | 177.65 |
+| Strands Decider 2B | 183/231 | 79.22% | 60.51 |
+| D3.1 Nano 2B | 179/231 | 77.49% | 74.94 |
+| KEV 4B | 175/231 | 75.76% | 195.39 |
+| Laya 421M | 124/231 | 53.68% | 29.60 |
+
+All five MLX models completed the same 231 JevBench
+tasks using the native `/v1/systemone` endpoint.
+Task IDs, request hashes, response status and raw
+file checksums passed verification.
+
+Latency measurements are hardware-specific and
+should not be interpreted as controlled cross-platform
+performance comparisons.
+
+
+<!-- E3-EXPANSION-END -->

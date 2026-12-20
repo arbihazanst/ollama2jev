@@ -1,0 +1,30 @@
+{
+  "captured_at": "2026-12-20T00:00:28.858450+00:00",
+  "model": "strands-decider:2b-mxfp8",
+  "digest": "fd88a2b3ab3fa86ebd792b5929878f8986fc8a6acf8ff5491a2463190d523273",
+  "size": 1975004929,
+  "modified_at": "2026-12-20T06:48:34.386832919+07:00",
+  "ollama_version": "0.40.25",
+  "python": "3.12.16",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "repo_git_sha": "ed0b4f2043d93a6b0c4b1dbe1360d95a4c20e807",
+  "model_info": {
+    "general.architecture": "strandsdecider",
+    "general.parameter_count": 1884972864,
+    "strandsdecider.block_count": 24,
+    "strandsdecider.context_length": 4096,
+    "strandsdecider.embedding_length": 2048
+  },
+  "details": {
+    "parent_model": "",
+    "format": "safetensors",
+    "family": "strandsdecider",
+    "families": null,
+    "parameter_size": "1.9B",
+    "quantization_level": "mxfp8",
+    "runner": "mlx"
+  },
+  "capabilities": [
+    "decision"
+  ]
+}

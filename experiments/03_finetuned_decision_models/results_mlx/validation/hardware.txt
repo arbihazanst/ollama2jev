@@ -1,0 +1,14 @@
+Hardware:
+
+    Hardware Overview:
+
+      Model Name: MacBook Air
+      Model Identifier: Mac17,3
+      Model Number: MDHE4ID/A
+      Chip: Apple M5
+      Total Number of Cores: 10 (4 Super and 6 Efficiency)
+      Memory: 16 GB
+      System Firmware Version: 20457.61.4
+      OS Loader Version: 20457.61.4
+      Activation Lock Status: Enabled
+
