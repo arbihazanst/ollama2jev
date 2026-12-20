@@ -1,0 +1,2461 @@
+{
+  "protocol": "e1b-gguf-label-audit-v1",
+  "environment_sha256": "97e84c944d28eae42b197e8dca199bdb2767c4d9e70ac1dd8e99c78f0959196f",
+  "archived_ollama_version": {
+    "version": "0.40.24"
+  },
+  "limitations": [
+    "Manifest digest and layer size checked against archived model identity; tensor payload bytes not independently rehashed.",
+    "Raw GGUF vocabulary pieces/indices are extracted directly; no context-specific tokenizer encoder or decoder executed.",
+    "Archived first-position logprobs expose strings, not token IDs. Exact string occurrences establish observed one-position representation, not ID identity at every prompt.",
+    "Space/case/byte-fallback pieces listed separately; never merged into primary labels.",
+    "No inference requests, weight loading or GPU operations performed."
+  ],
+  "models": [
+    {
+      "model": "qwen3.5:0.8b",
+      "expected_manifest_digest": "f3817196d142eaf72ce79dfebe53dcb20bd21da87ce13e138a8f8e10a866b3a4",
+      "status": "ok",
+      "manifest_digest": "f3817196d142eaf72ce79dfebe53dcb20bd21da87ce13e138a8f8e10a866b3a4",
+      "model_blob_digest": "sha256:afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5",
+      "model_blob_size": 1036034688,
+      "raw_vocab_size": 248320,
+      "tokenizer": {
+        "general.architecture": "qwen35",
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.eos_token_id": 248046,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "qwen35",
+        "gguf_version": 3,
+        "tensor_count_not_read": 536,
+        "metadata_end_offset": 11935616
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 32,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 64,
+              "raw_piece": "a",
+              "type": "normal"
+            },
+            {
+              "id": 357,
+              "raw_piece": "\u0120A",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 32,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 81,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 33,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 65,
+              "raw_piece": "b",
+              "type": "normal"
+            },
+            {
+              "id": 417,
+              "raw_piece": "\u0120B",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 33,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 105,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 34,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 66,
+              "raw_piece": "c",
+              "type": "normal"
+            },
+            {
+              "id": 351,
+              "raw_piece": "\u0120C",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 34,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 157,
+            "observed_generated_token": 17,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 35,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 67,
+              "raw_piece": "d",
+              "type": "normal"
+            },
+            {
+              "id": 414,
+              "raw_piece": "\u0120D",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 35,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 142,
+            "observed_generated_token": 23,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 36,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 68,
+              "raw_piece": "e",
+              "type": "normal"
+            },
+            {
+              "id": 458,
+              "raw_piece": "\u0120E",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 36,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 72,
+            "observed_generated_token": 5,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 37,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 69,
+              "raw_piece": "f",
+              "type": "normal"
+            },
+            {
+              "id": 426,
+              "raw_piece": "\u0120F",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 37,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 16,
+            "observed_generated_token": 0,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "qwen3.5:2b",
+      "expected_manifest_digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+      "status": "ok",
+      "manifest_digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+      "model_blob_digest": "sha256:e8bf47d40c5ba68baf8f3e503ee36710da6e8641cb0a670a508cff5b3f0cfbf7",
+      "model_blob_size": 2012012448,
+      "raw_vocab_size": 248320,
+      "tokenizer": {
+        "general.architecture": "qwen35",
+        "general.name": "Source",
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "qwen35",
+        "tokenizer.ggml.eos_token_id": 248046,
+        "tokenizer.ggml.add_bos_token": false,
+        "gguf_version": 3,
+        "tensor_count_not_read": 320,
+        "metadata_end_offset": 10942730
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 32,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 64,
+              "raw_piece": "a",
+              "type": "normal"
+            },
+            {
+              "id": 357,
+              "raw_piece": "\u0120A",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 32,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 72,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 33,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 65,
+              "raw_piece": "b",
+              "type": "normal"
+            },
+            {
+              "id": 417,
+              "raw_piece": "\u0120B",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 33,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 89,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 34,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 66,
+              "raw_piece": "c",
+              "type": "normal"
+            },
+            {
+              "id": 351,
+              "raw_piece": "\u0120C",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 34,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 157,
+            "observed_generated_token": 33,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 35,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 67,
+              "raw_piece": "d",
+              "type": "normal"
+            },
+            {
+              "id": 414,
+              "raw_piece": "\u0120D",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 35,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 142,
+            "observed_generated_token": 24,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 36,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 68,
+              "raw_piece": "e",
+              "type": "normal"
+            },
+            {
+              "id": 458,
+              "raw_piece": "\u0120E",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 36,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 72,
+            "observed_generated_token": 12,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 37,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 69,
+              "raw_piece": "f",
+              "type": "normal"
+            },
+            {
+              "id": 426,
+              "raw_piece": "\u0120F",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 37,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 16,
+            "observed_generated_token": 1,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "qwen3.5:4b",
+      "expected_manifest_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+      "status": "ok",
+      "manifest_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+      "model_blob_digest": "sha256:a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+      "model_blob_size": 2648593216,
+      "raw_vocab_size": 248320,
+      "tokenizer": {
+        "general.architecture": "qwen35",
+        "general.name": "Source",
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "qwen35",
+        "tokenizer.ggml.eos_token_id": 248046,
+        "tokenizer.ggml.add_bos_token": false,
+        "gguf_version": 3,
+        "tensor_count_not_read": 426,
+        "metadata_end_offset": 10942739
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 32,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 64,
+              "raw_piece": "a",
+              "type": "normal"
+            },
+            {
+              "id": 357,
+              "raw_piece": "\u0120A",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 32,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 68,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 33,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 65,
+              "raw_piece": "b",
+              "type": "normal"
+            },
+            {
+              "id": 417,
+              "raw_piece": "\u0120B",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 33,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 85,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 34,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 66,
+              "raw_piece": "c",
+              "type": "normal"
+            },
+            {
+              "id": 351,
+              "raw_piece": "\u0120C",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 34,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 157,
+            "observed_generated_token": 29,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 35,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 67,
+              "raw_piece": "d",
+              "type": "normal"
+            },
+            {
+              "id": 414,
+              "raw_piece": "\u0120D",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 35,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 142,
+            "observed_generated_token": 35,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 36,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 68,
+              "raw_piece": "e",
+              "type": "normal"
+            },
+            {
+              "id": 458,
+              "raw_piece": "\u0120E",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 36,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 72,
+            "observed_generated_token": 12,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 37,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 69,
+              "raw_piece": "f",
+              "type": "normal"
+            },
+            {
+              "id": 426,
+              "raw_piece": "\u0120F",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 37,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 16,
+            "observed_generated_token": 2,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "qwen3.5:9b",
+      "expected_manifest_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+      "status": "ok",
+      "manifest_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+      "model_blob_digest": "sha256:dec52a44569a2a25341c4e4d3fee25846eed4f6f0b936278e3a3c900bb99d37c",
+      "model_blob_size": 6594462816,
+      "raw_vocab_size": 248320,
+      "tokenizer": {
+        "general.architecture": "qwen35",
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.eos_token_id": 248046,
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "qwen35",
+        "gguf_version": 3,
+        "tensor_count_not_read": 883,
+        "metadata_end_offset": 11935649
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 32,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 64,
+              "raw_piece": "a",
+              "type": "normal"
+            },
+            {
+              "id": 357,
+              "raw_piece": "\u0120A",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 32,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 82,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 33,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 65,
+              "raw_piece": "b",
+              "type": "normal"
+            },
+            {
+              "id": 417,
+              "raw_piece": "\u0120B",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 33,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 67,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 34,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 66,
+              "raw_piece": "c",
+              "type": "normal"
+            },
+            {
+              "id": 351,
+              "raw_piece": "\u0120C",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 34,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 157,
+            "observed_generated_token": 39,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 35,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 67,
+              "raw_piece": "d",
+              "type": "normal"
+            },
+            {
+              "id": 414,
+              "raw_piece": "\u0120D",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 35,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 142,
+            "observed_generated_token": 27,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 36,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 68,
+              "raw_piece": "e",
+              "type": "normal"
+            },
+            {
+              "id": 458,
+              "raw_piece": "\u0120E",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 36,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 72,
+            "observed_generated_token": 13,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 37,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 69,
+              "raw_piece": "f",
+              "type": "normal"
+            },
+            {
+              "id": 426,
+              "raw_piece": "\u0120F",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 37,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 16,
+            "observed_generated_token": 3,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "qwen3.8:latest",
+      "expected_manifest_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+      "status": "ok",
+      "manifest_digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+      "model_blob_digest": "sha256:f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+      "model_blob_size": 16810714464,
+      "raw_vocab_size": 248320,
+      "tokenizer": {
+        "general.architecture": "qwen35",
+        "general.name": "Qwen3.8 27B 0814",
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "qwen35",
+        "tokenizer.ggml.eos_token_id": 248046,
+        "tokenizer.ggml.bos_token_id": 248044,
+        "tokenizer.ggml.add_bos_token": false,
+        "gguf_version": 3,
+        "tensor_count_not_read": 866,
+        "metadata_end_offset": 10943791
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 32,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 64,
+              "raw_piece": "a",
+              "type": "normal"
+            },
+            {
+              "id": 357,
+              "raw_piece": "\u0120A",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 32,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 56,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 33,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 65,
+              "raw_piece": "b",
+              "type": "normal"
+            },
+            {
+              "id": 417,
+              "raw_piece": "\u0120B",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 33,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 88,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 34,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 66,
+              "raw_piece": "c",
+              "type": "normal"
+            },
+            {
+              "id": 351,
+              "raw_piece": "\u0120C",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 34,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 157,
+            "observed_generated_token": 40,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 35,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 67,
+              "raw_piece": "d",
+              "type": "normal"
+            },
+            {
+              "id": 414,
+              "raw_piece": "\u0120D",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 35,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 142,
+            "observed_generated_token": 29,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 36,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 68,
+              "raw_piece": "e",
+              "type": "normal"
+            },
+            {
+              "id": 458,
+              "raw_piece": "\u0120E",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 36,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 72,
+            "observed_generated_token": 15,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 37,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 69,
+              "raw_piece": "f",
+              "type": "normal"
+            },
+            {
+              "id": 426,
+              "raw_piece": "\u0120F",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 37,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 16,
+            "observed_generated_token": 3,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "llama3.2:1b",
+      "expected_manifest_digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+      "status": "ok",
+      "manifest_digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+      "model_blob_digest": "sha256:74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45",
+      "model_blob_size": 1321082688,
+      "raw_vocab_size": 128256,
+      "tokenizer": {
+        "general.architecture": "llama",
+        "general.name": "Llama 3.2 1B Instruct",
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "llama-bpe",
+        "tokenizer.ggml.bos_token_id": 128000,
+        "tokenizer.ggml.eos_token_id": 128009,
+        "gguf_version": 3,
+        "tensor_count_not_read": 147,
+        "metadata_end_offset": 7822528
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 32,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 64,
+              "raw_piece": "a",
+              "type": "normal"
+            },
+            {
+              "id": 362,
+              "raw_piece": "\u0120A",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 32,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 66,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 33,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 65,
+              "raw_piece": "b",
+              "type": "normal"
+            },
+            {
+              "id": 426,
+              "raw_piece": "\u0120B",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 33,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 65,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 34,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 66,
+              "raw_piece": "c",
+              "type": "normal"
+            },
+            {
+              "id": 356,
+              "raw_piece": "\u0120C",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 34,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 157,
+            "observed_generated_token": 25,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 35,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 67,
+              "raw_piece": "d",
+              "type": "normal"
+            },
+            {
+              "id": 423,
+              "raw_piece": "\u0120D",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 35,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 142,
+            "observed_generated_token": 63,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 36,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 68,
+              "raw_piece": "e",
+              "type": "normal"
+            },
+            {
+              "id": 469,
+              "raw_piece": "\u0120E",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 36,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 72,
+            "observed_generated_token": 10,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 37,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 69,
+              "raw_piece": "f",
+              "type": "normal"
+            },
+            {
+              "id": 435,
+              "raw_piece": "\u0120F",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 37,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 16,
+            "observed_generated_token": 2,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "llama3.2:3b",
+      "expected_manifest_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "status": "ok",
+      "manifest_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "model_blob_digest": "sha256:dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+      "model_blob_size": 2019377376,
+      "raw_vocab_size": 128256,
+      "tokenizer": {
+        "general.architecture": "llama",
+        "general.name": "Llama 3.2 3B Instruct",
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "llama-bpe",
+        "tokenizer.ggml.bos_token_id": 128000,
+        "tokenizer.ggml.eos_token_id": 128009,
+        "gguf_version": 3,
+        "tensor_count_not_read": 255,
+        "metadata_end_offset": 7822528
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 32,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 64,
+              "raw_piece": "a",
+              "type": "normal"
+            },
+            {
+              "id": 362,
+              "raw_piece": "\u0120A",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 32,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 67,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 33,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 65,
+              "raw_piece": "b",
+              "type": "normal"
+            },
+            {
+              "id": 426,
+              "raw_piece": "\u0120B",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 33,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 61,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 34,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 66,
+              "raw_piece": "c",
+              "type": "normal"
+            },
+            {
+              "id": 356,
+              "raw_piece": "\u0120C",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 34,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 157,
+            "observed_generated_token": 46,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 35,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 67,
+              "raw_piece": "d",
+              "type": "normal"
+            },
+            {
+              "id": 423,
+              "raw_piece": "\u0120D",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 35,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 142,
+            "observed_generated_token": 41,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 36,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 68,
+              "raw_piece": "e",
+              "type": "normal"
+            },
+            {
+              "id": 469,
+              "raw_piece": "\u0120E",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 36,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 72,
+            "observed_generated_token": 15,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 37,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 69,
+              "raw_piece": "f",
+              "type": "normal"
+            },
+            {
+              "id": 435,
+              "raw_piece": "\u0120F",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 37,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 16,
+            "observed_generated_token": 1,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "granite4.2:3b",
+      "expected_manifest_digest": "40577dc168a3a9ad34e9a1234e0c2570be86097fa75a236d4574ae985705d3c4",
+      "status": "ok",
+      "manifest_digest": "40577dc168a3a9ad34e9a1234e0c2570be86097fa75a236d4574ae985705d3c4",
+      "model_blob_digest": "sha256:20e436143017578687f7f848225cc6c6038126c84149192229c7dff6e4e0f427",
+      "model_blob_size": 2244012160,
+      "raw_vocab_size": 100352,
+      "tokenizer": {
+        "general.architecture": "granite",
+        "general.name": "Granite 4.2 3b",
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "granite-docling",
+        "tokenizer.ggml.bos_token_id": 100283,
+        "tokenizer.ggml.eos_token_id": 100257,
+        "gguf_version": 3,
+        "tensor_count_not_read": 363,
+        "metadata_end_offset": 3550224
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 32,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 64,
+              "raw_piece": "a",
+              "type": "normal"
+            },
+            {
+              "id": 362,
+              "raw_piece": "\u0120A",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 32,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 55,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 33,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 65,
+              "raw_piece": "b",
+              "type": "normal"
+            },
+            {
+              "id": 426,
+              "raw_piece": "\u0120B",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 33,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 224,
+            "observed_generated_token": 85,
+            "missing_tasks": 7,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 34,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 66,
+              "raw_piece": "c",
+              "type": "normal"
+            },
+            {
+              "id": 356,
+              "raw_piece": "\u0120C",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 34,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 155,
+            "observed_generated_token": 47,
+            "missing_tasks": 2,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 35,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 67,
+              "raw_piece": "d",
+              "type": "normal"
+            },
+            {
+              "id": 423,
+              "raw_piece": "\u0120D",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 35,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 124,
+            "observed_generated_token": 28,
+            "missing_tasks": 18,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 36,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 68,
+              "raw_piece": "e",
+              "type": "normal"
+            },
+            {
+              "id": 469,
+              "raw_piece": "\u0120E",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 36,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 64,
+            "observed_generated_token": 13,
+            "missing_tasks": 8,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 37,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 69,
+              "raw_piece": "f",
+              "type": "normal"
+            },
+            {
+              "id": 435,
+              "raw_piece": "\u0120F",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 37,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 8,
+            "observed_generated_token": 3,
+            "missing_tasks": 8,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "granite4.2:8b",
+      "expected_manifest_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+      "status": "ok",
+      "manifest_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+      "model_blob_digest": "sha256:16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311",
+      "model_blob_size": 5347917952,
+      "raw_vocab_size": 100352,
+      "tokenizer": {
+        "general.architecture": "granite",
+        "general.name": "Granite 4.2 8b",
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "granite-docling",
+        "tokenizer.ggml.bos_token_id": 100283,
+        "tokenizer.ggml.eos_token_id": 100257,
+        "gguf_version": 3,
+        "tensor_count_not_read": 363,
+        "metadata_end_offset": 3550224
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 32,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 64,
+              "raw_piece": "a",
+              "type": "normal"
+            },
+            {
+              "id": 362,
+              "raw_piece": "\u0120A",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 32,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 196,
+            "observed_generated_token": 63,
+            "missing_tasks": 35,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 33,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 65,
+              "raw_piece": "b",
+              "type": "normal"
+            },
+            {
+              "id": 426,
+              "raw_piece": "\u0120B",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 33,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 188,
+            "observed_generated_token": 77,
+            "missing_tasks": 43,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 34,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 66,
+              "raw_piece": "c",
+              "type": "normal"
+            },
+            {
+              "id": 356,
+              "raw_piece": "\u0120C",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 34,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 105,
+            "observed_generated_token": 37,
+            "missing_tasks": 52,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 35,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 67,
+              "raw_piece": "d",
+              "type": "normal"
+            },
+            {
+              "id": 423,
+              "raw_piece": "\u0120D",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 35,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 104,
+            "observed_generated_token": 38,
+            "missing_tasks": 38,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 36,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 68,
+              "raw_piece": "e",
+              "type": "normal"
+            },
+            {
+              "id": 469,
+              "raw_piece": "\u0120E",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 36,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 35,
+            "observed_generated_token": 14,
+            "missing_tasks": 37,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 37,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 69,
+              "raw_piece": "f",
+              "type": "normal"
+            },
+            {
+              "id": 435,
+              "raw_piece": "\u0120F",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 37,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 11,
+            "observed_generated_token": 2,
+            "missing_tasks": 5,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "gemma4:e2b",
+      "expected_manifest_digest": "7fbdbf8f5e45a75bb122155ed546e765b4d9c53a1285f62fd9f506baa1c5a47e",
+      "status": "ok",
+      "manifest_digest": "7fbdbf8f5e45a75bb122155ed546e765b4d9c53a1285f62fd9f506baa1c5a47e",
+      "model_blob_digest": "sha256:4e30e2665218745ef463f722c0bf86be0cab6ee676320f1cfadf91e989107448",
+      "model_blob_size": 7162394016,
+      "raw_vocab_size": 262144,
+      "tokenizer": {
+        "general.architecture": "gemma4",
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.bos_token_id": 2,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.model": "llama",
+        "tokenizer.ggml.pre": "gemma4",
+        "gguf_version": 3,
+        "tensor_count_not_read": 2012,
+        "metadata_end_offset": 15765036
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 236776,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 303,
+              "raw_piece": "<0x41>",
+              "type": "normal"
+            },
+            {
+              "id": 562,
+              "raw_piece": "\u2581A",
+              "type": "normal"
+            },
+            {
+              "id": 236746,
+              "raw_piece": "a",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236776,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 186,
+            "observed_generated_token": 73,
+            "missing_tasks": 45,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 236799,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 304,
+              "raw_piece": "<0x42>",
+              "type": "normal"
+            },
+            {
+              "id": 603,
+              "raw_piece": "\u2581B",
+              "type": "normal"
+            },
+            {
+              "id": 236763,
+              "raw_piece": "b",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236799,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 217,
+            "observed_generated_token": 72,
+            "missing_tasks": 14,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 236780,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 305,
+              "raw_piece": "<0x43>",
+              "type": "normal"
+            },
+            {
+              "id": 565,
+              "raw_piece": "\u2581C",
+              "type": "normal"
+            },
+            {
+              "id": 236755,
+              "raw_piece": "c",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236780,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 154,
+            "observed_generated_token": 32,
+            "missing_tasks": 3,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 236796,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 306,
+              "raw_piece": "<0x44>",
+              "type": "normal"
+            },
+            {
+              "id": 622,
+              "raw_piece": "\u2581D",
+              "type": "normal"
+            },
+            {
+              "id": 236753,
+              "raw_piece": "d",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236796,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 130,
+            "observed_generated_token": 37,
+            "missing_tasks": 12,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 236788,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 307,
+              "raw_piece": "<0x45>",
+              "type": "normal"
+            },
+            {
+              "id": 645,
+              "raw_piece": "\u2581E",
+              "type": "normal"
+            },
+            {
+              "id": 236744,
+              "raw_piece": "e",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236788,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 52,
+            "observed_generated_token": 15,
+            "missing_tasks": 20,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 236811,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 308,
+              "raw_piece": "<0x46>",
+              "type": "normal"
+            },
+            {
+              "id": 633,
+              "raw_piece": "\u2581F",
+              "type": "normal"
+            },
+            {
+              "id": 236760,
+              "raw_piece": "f",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236811,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 15,
+            "observed_generated_token": 2,
+            "missing_tasks": 1,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    },
+    {
+      "model": "gemma4:e4b",
+      "expected_manifest_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "status": "ok",
+      "manifest_digest": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+      "model_blob_digest": "sha256:4c27e0f5b5adf02ac956c7322bd2ee7636fe3f45a8512c9aba5385242cb6e09a",
+      "model_blob_size": 9608338848,
+      "raw_vocab_size": 262144,
+      "tokenizer": {
+        "general.architecture": "gemma4",
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.bos_token_id": 2,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.model": "llama",
+        "tokenizer.ggml.pre": "gemma4",
+        "gguf_version": 3,
+        "tensor_count_not_read": 2131,
+        "metadata_end_offset": 15764895
+      },
+      "labels": [
+        {
+          "label": "A",
+          "exact_vocab_entries": [
+            {
+              "id": 236776,
+              "raw_piece": "A",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 303,
+              "raw_piece": "<0x41>",
+              "type": "normal"
+            },
+            {
+              "id": 562,
+              "raw_piece": "\u2581A",
+              "type": "normal"
+            },
+            {
+              "id": 236746,
+              "raw_piece": "a",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236776,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 67,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "B",
+          "exact_vocab_entries": [
+            {
+              "id": 236799,
+              "raw_piece": "B",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 304,
+              "raw_piece": "<0x42>",
+              "type": "normal"
+            },
+            {
+              "id": 603,
+              "raw_piece": "\u2581B",
+              "type": "normal"
+            },
+            {
+              "id": 236763,
+              "raw_piece": "b",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236799,
+          "empirical_first_position_evidence": {
+            "required_tasks": 231,
+            "observed_exact_topk": 231,
+            "observed_generated_token": 81,
+            "missing_tasks": 0,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "C",
+          "exact_vocab_entries": [
+            {
+              "id": 236780,
+              "raw_piece": "C",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 305,
+              "raw_piece": "<0x43>",
+              "type": "normal"
+            },
+            {
+              "id": 565,
+              "raw_piece": "\u2581C",
+              "type": "normal"
+            },
+            {
+              "id": 236755,
+              "raw_piece": "c",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236780,
+          "empirical_first_position_evidence": {
+            "required_tasks": 157,
+            "observed_exact_topk": 156,
+            "observed_generated_token": 34,
+            "missing_tasks": 1,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "D",
+          "exact_vocab_entries": [
+            {
+              "id": 236796,
+              "raw_piece": "D",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 306,
+              "raw_piece": "<0x44>",
+              "type": "normal"
+            },
+            {
+              "id": 622,
+              "raw_piece": "\u2581D",
+              "type": "normal"
+            },
+            {
+              "id": 236753,
+              "raw_piece": "d",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236796,
+          "empirical_first_position_evidence": {
+            "required_tasks": 142,
+            "observed_exact_topk": 141,
+            "observed_generated_token": 32,
+            "missing_tasks": 1,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "E",
+          "exact_vocab_entries": [
+            {
+              "id": 236788,
+              "raw_piece": "E",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 307,
+              "raw_piece": "<0x45>",
+              "type": "normal"
+            },
+            {
+              "id": 645,
+              "raw_piece": "\u2581E",
+              "type": "normal"
+            },
+            {
+              "id": 236744,
+              "raw_piece": "e",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236788,
+          "empirical_first_position_evidence": {
+            "required_tasks": 72,
+            "observed_exact_topk": 58,
+            "observed_generated_token": 14,
+            "missing_tasks": 14,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        },
+        {
+          "label": "F",
+          "exact_vocab_entries": [
+            {
+              "id": 236811,
+              "raw_piece": "F",
+              "type": "normal"
+            }
+          ],
+          "alternative_raw_pieces": [
+            {
+              "id": 308,
+              "raw_piece": "<0x46>",
+              "type": "normal"
+            },
+            {
+              "id": 633,
+              "raw_piece": "\u2581F",
+              "type": "normal"
+            },
+            {
+              "id": 236760,
+              "raw_piece": "f",
+              "type": "normal"
+            }
+          ],
+          "unique_exact_vocab_id": 236811,
+          "empirical_first_position_evidence": {
+            "required_tasks": 16,
+            "observed_exact_topk": 12,
+            "observed_generated_token": 3,
+            "missing_tasks": 4,
+            "missing_with_case_or_space_variant": 0
+          },
+          "exact_piece_and_observed": true,
+          "runtime_token_id_verified": false
+        }
+      ],
+      "all_required_unique_distinct_exact_vocab_ids": true,
+      "all_required_exact_vocab_piece_and_observed": true
+    }
+  ],
+  "summary": {
+    "models_processed": 11,
+    "models_with_verified_manifest_and_vocab": 11,
+    "models_with_all_labels_unique_distinct_exact_ids": 11,
+    "models_with_all_labels_exact_vocab_piece_and_observed": 11,
+    "labels_with_exact_piece_and_observed": 66,
+    "label_rows": 66
+  }
+}
