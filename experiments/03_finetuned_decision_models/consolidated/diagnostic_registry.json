@@ -1,0 +1,13 @@
+[
+  {
+    "model": "nemotron-3.5-decision:8b",
+    "source": "results_cuda_extension/raw/e3_jevbench_nemotron-3.5-decision-8b_full.jsonl",
+    "raw_rows": 133,
+    "unique_tasks": 133,
+    "successful": 122,
+    "errors": 11,
+    "invalid": 0,
+    "correct": 121,
+    "strict_accuracy": 0.5238095238095238
+  }
+]

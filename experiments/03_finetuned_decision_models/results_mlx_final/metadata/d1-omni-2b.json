@@ -1,0 +1,32 @@
+{
+  "captured_at": "2026-12-20T15:28:18.664659+00:00",
+  "model": "d1-omni:2b",
+  "digest": "5f8373a90ed1b7cf45dc15d4e5aa3dd8c1dfac6be725bce5e5939b5a389260ef",
+  "size": 4351874426,
+  "modified_at": "2026-12-20T09:30:21.624452774+07:00",
+  "ollama_version": "0.40.25",
+  "python": "3.12.16",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "repo_git_sha": "3da6458b5f046dcf87cef7ccaa95d824029ec4bf",
+  "model_info": {
+    "general.architecture": "lfm3_omni",
+    "general.parameter_count": 2166902016,
+    "lfm3_omni.block_count": 24,
+    "lfm3_omni.context_length": 128000,
+    "lfm3_omni.embedding_length": 2048
+  },
+  "details": {
+    "parent_model": "",
+    "format": "safetensors",
+    "family": "lfm3_omni",
+    "families": null,
+    "parameter_size": "2.2B",
+    "quantization_level": "BF16",
+    "runner": "mlx"
+  },
+  "capabilities": [
+    "decision",
+    "vision",
+    "audio"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "D3": [
+    {
+      "model_a": "d3:2b",
+      "model_b": "d3:4b",
+      "tasks": 231,
+      "a_correct": 174,
+      "b_correct": 189,
+      "both_correct": 166,
+      "both_wrong": 34,
+      "a_only_correct": 8,
+      "b_only_correct": 23,
+      "difference_b_minus_a_pp": 6.493506493506496,
+      "p_raw": 0.010673840530216694,
+      "p_holm": 0.021347681060433388,
+      "significant_holm": true
+    },
+    {
+      "model_a": "d3:2b",
+      "model_b": "d3:9b",
+      "tasks": 231,
+      "a_correct": 174,
+      "b_correct": 191,
+      "both_correct": 166,
+      "both_wrong": 32,
+      "a_only_correct": 8,
+      "b_only_correct": 25,
+      "difference_b_minus_a_pp": 7.359307359307355,
+      "p_raw": 0.004551384132355452,
+      "p_holm": 0.013654152397066355,
+      "significant_holm": true
+    },
+    {
+      "model_a": "d3:4b",
+      "model_b": "d3:9b",
+      "tasks": 231,
+      "a_correct": 189,
+      "b_correct": 191,
+      "both_correct": 183,
+      "both_wrong": 34,
+      "a_only_correct": 6,
+      "b_only_correct": 8,
+      "difference_b_minus_a_pp": 0.8658008658008587,
+      "p_raw": 0.79052734375,
+      "p_holm": 0.79052734375,
+      "significant_holm": false
+    }
+  ],
+  "D1": [
+    {
+      "model_a": "d1:2b",
+      "model_b": "d1:3b",
+      "tasks": 231,
+      "a_correct": 177,
+      "b_correct": 173,
+      "both_correct": 157,
+      "both_wrong": 38,
+      "a_only_correct": 20,
+      "b_only_correct": 16,
+      "difference_b_minus_a_pp": -1.7316017316017396,
+      "p_raw": 0.617719317029696,
+      "p_holm": 0.617719317029696,
+      "significant_holm": false
+    }
+  ],
+  "D1_Omni": [
+    {
+      "model_a": "d1-omni:latest",
+      "model_b": "d1-omni:2b",
+      "tasks": 231,
+      "a_correct": 133,
+      "b_correct": 173,
+      "both_correct": 119,
+      "both_wrong": 44,
+      "a_only_correct": 14,
+      "b_only_correct": 54,
+      "difference_b_minus_a_pp": 17.31601731601731,
+      "p_raw": 1.109725672785106e-06,
+      "p_holm": 1.109725672785106e-06,
+      "significant_holm": true
+    }
+  ],
+  "TEV1": [
+    {
+      "model_a": "tev1:0.8b",
+      "model_b": "tev1:4b",
+      "tasks": 231,
+      "a_correct": 140,
+      "b_correct": 175,
+      "both_correct": 128,
+      "both_wrong": 44,
+      "a_only_correct": 12,
+      "b_only_correct": 47,
+      "difference_b_minus_a_pp": 15.151515151515149,
+      "p_raw": 5.1256292496887346e-06,
+      "p_holm": 5.1256292496887346e-06,
+      "significant_holm": true
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "model": "autotrust-jev:9b-nvfp4",
+    "configured_context": 4096,
+    "recorded": 231,
+    "successful": 213,
+    "errors": 18,
+    "coverage": 0.922077922077922,
+    "strict_accuracy": 0.696969696969697,
+    "conditional_accuracy": 0.755868544600939,
+    "input_token_records": 213,
+    "max_input_tokens": 3916,
+    "mean_input_tokens": 614.4366197183099,
+    "at_or_above_context": 0,
+    "at_or_above_90pct_context": 1,
+    "error_types": {
+      "score": 18
+    },
+    "error_messages": {
+      "HTTP 400: {\"error\":\"question \\\"decision\\\": score criteria must contain exactly 6 levels\"}": 18
+    },
+    "error_task_ids": [
+      "original-ordinal-01-0",
+      "original-ordinal-01-1",
+      "original-ordinal-02-0",
+      "original-ordinal-02-1",
+      "original-ordinal-03-0",
+      "original-ordinal-03-1",
+      "original-ordinal-04-0",
+      "original-ordinal-04-1",
+      "original-ordinal-05-0",
+      "original-ordinal-05-1",
+      "original-ordinal-06-0",
+      "original-ordinal-06-1",
+      "hard-opus-a-temporal_numeric-12",
+      "hard-opus-b-multi_hop-05",
+      "hard-opus-c-long_policy-05",
+      "hard-opus-c-long_policy-08",
+      "hard-sol-a-adversarial-09",
+      "hard-sol-a-trap-05"
+    ],
+    "context_limit_task_ids": []
+  },
+  {
+    "model": "d1:2b",
+    "configured_context": 4096,
+    "recorded": 231,
+    "successful": 231,
+    "errors": 0,
+    "coverage": 1.0,
+    "strict_accuracy": 0.7662337662337663,
+    "conditional_accuracy": 0.7662337662337663,
+    "input_token_records": 231,
+    "max_input_tokens": 3687,
+    "mean_input_tokens": 594.2943722943722,
+    "at_or_above_context": 0,
+    "at_or_above_90pct_context": 1,
+    "error_types": {},
+    "error_messages": {},
+    "error_task_ids": [],
+    "context_limit_task_ids": []
+  },
+  {
+    "model": "d1-omni:2b",
+    "configured_context": 4096,
+    "recorded": 231,
+    "successful": 231,
+    "errors": 0,
+    "coverage": 1.0,
+    "strict_accuracy": 0.7489177489177489,
+    "conditional_accuracy": 0.7489177489177489,
+    "input_token_records": 231,
+    "max_input_tokens": 3687,
+    "mean_input_tokens": 594.2943722943722,
+    "at_or_above_context": 0,
+    "at_or_above_90pct_context": 1,
+    "error_types": {},
+    "error_messages": {},
+    "error_task_ids": [],
+    "context_limit_task_ids": []
+  }
+]

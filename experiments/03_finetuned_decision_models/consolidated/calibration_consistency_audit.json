@@ -1,0 +1,582 @@
+[
+  {
+    "model": "clef:27b",
+    "checks": {
+      "brier": {
+        "archived": 0.16755347019038738,
+        "consolidated": 0.16755347019038738,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.052166301996778706,
+        "consolidated": 0.05216630199677902,
+        "absolute_difference": 3.122502256758253e-16,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.3100403156213372,
+        "consolidated": 0.3100403156213372,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "clef-flash:9b",
+    "checks": {
+      "brier": {
+        "archived": 0.23539986465575585,
+        "consolidated": 0.23539986465575585,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.0609654704573237,
+        "consolidated": 0.06096547045732362,
+        "absolute_difference": 8.326672684688674e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.4213023716981188,
+        "consolidated": 0.4213023716981188,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "nimble-v3:9b",
+    "checks": {
+      "brier": {
+        "archived": 0.18359115045978197,
+        "consolidated": 0.18359115045978197,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.0595208435182836,
+        "consolidated": 0.05952084351828378,
+        "absolute_difference": 1.8041124150158794e-16,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.37700271947272024,
+        "consolidated": 0.37700271947272024,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "pplx-decider:latest",
+    "checks": {
+      "brier": {
+        "archived": 0.15471573934586866,
+        "consolidated": 0.15471573934586866,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.0476100282286582,
+        "consolidated": 0.04761002822865804,
+        "absolute_difference": 1.5959455978986625e-16,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.2768516796864938,
+        "consolidated": 0.2768516796864938,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "tev1:0.8b",
+    "checks": {
+      "brier": {
+        "archived": 0.5192095112602584,
+        "consolidated": 0.5192095112602584,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.1696785544284277,
+        "consolidated": 0.16967855442842777,
+        "absolute_difference": 8.326672684688674e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.992578420067077,
+        "consolidated": 0.992578420067077,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "tev1:4b",
+    "checks": {
+      "brier": {
+        "archived": 0.35889714488747304,
+        "consolidated": 0.35889714488747304,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.14050923371491947,
+        "consolidated": 0.14050923371491952,
+        "absolute_difference": 5.551115123125783e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.7191767815274726,
+        "consolidated": 0.7191767815274726,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "d3.1-nano:2b",
+    "checks": {
+      "brier": {
+        "archived": 0.26507283683392213,
+        "consolidated": 0.26507283683392213,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.07492333713815971,
+        "consolidated": 0.07492333713815971,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.4569143891575751,
+        "consolidated": 0.4569143891575751,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "kev:4b-mlx-bf16",
+    "checks": {
+      "brier": {
+        "archived": 0.32249810366846765,
+        "consolidated": 0.32249810366846765,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.05637995478346184,
+        "consolidated": 0.056379954783461854,
+        "absolute_difference": 1.3877787807814457e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.5639396166526454,
+        "consolidated": 0.5639396166526454,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "laya:421m-typed-decisions-mlx-fp16",
+    "checks": {
+      "brier": {
+        "archived": 0.5089196066858263,
+        "consolidated": 0.5089196066858263,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.0717601113862229,
+        "consolidated": 0.07176011138622289,
+        "absolute_difference": 1.3877787807814457e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.8986984709323658,
+        "consolidated": 0.8986984709323658,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "pplx-decider-flash:4b",
+    "checks": {
+      "brier": {
+        "archived": 0.26326219927377076,
+        "consolidated": 0.26326219927377076,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.06341303583449945,
+        "consolidated": 0.06341303583449945,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.4890467038393722,
+        "consolidated": 0.4890467038393722,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "strands-decider:2b-mxfp8",
+    "checks": {
+      "brier": {
+        "archived": 0.2797137848476969,
+        "consolidated": 0.2797137848476969,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.06867285140181265,
+        "consolidated": 0.06867285140181266,
+        "absolute_difference": 1.3877787807814457e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.5007156996461886,
+        "consolidated": 0.5007156996461886,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "d1:3b",
+    "checks": {
+      "brier": {
+        "archived": 0.34919984800647824,
+        "consolidated": 0.34919984800647824,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.1086024042104547,
+        "consolidated": 0.10860240421045463,
+        "absolute_difference": 6.938893903907228e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.6121787194087239,
+        "consolidated": 0.6121787194087239,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "d1-omni:latest",
+    "checks": {
+      "brier": {
+        "archived": 0.5272002659801475,
+        "consolidated": 0.5272002659801475,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.1421985927262697,
+        "consolidated": 0.14219859272626978,
+        "absolute_difference": 8.326672684688674e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.982158923219174,
+        "consolidated": 0.982158923219174,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "d3:2b",
+    "checks": {
+      "brier": {
+        "archived": 0.3290545610847534,
+        "consolidated": 0.3290545610847534,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.1183793371243864,
+        "consolidated": 0.11837933712438663,
+        "absolute_difference": 2.220446049250313e-16,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.6050108872054152,
+        "consolidated": 0.6050108872054152,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "d3:4b",
+    "checks": {
+      "brier": {
+        "archived": 0.24140623242923845,
+        "consolidated": 0.24140623242923845,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.07822988644565185,
+        "consolidated": 0.07822988644565143,
+        "absolute_difference": 4.163336342344337e-16,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.4183358872905349,
+        "consolidated": 0.4183358872905349,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "d3:9b",
+    "checks": {
+      "brier": {
+        "archived": 0.21352518246660357,
+        "consolidated": 0.21352518246660357,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.07208623340217767,
+        "consolidated": 0.0720862334021779,
+        "absolute_difference": 2.3592239273284576e-16,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.35921341197827417,
+        "consolidated": 0.35921341197827417,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "nemotron-3.5-decision:e3-b8192",
+    "checks": {
+      "brier": {
+        "archived": 0.12585967887417238,
+        "consolidated": 0.12585967887417238,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.04860206967323023,
+        "consolidated": 0.048602069673229845,
+        "absolute_difference": 3.885780586188048e-16,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.24201958681841926,
+        "consolidated": 0.24201958681841926,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "autotrust-jev:9b-nvfp4",
+    "checks": {
+      "brier": {
+        "archived": 0.29263009849829963,
+        "consolidated": 0.29263009849829963,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.08334133986173753,
+        "consolidated": 0.0833413398617375,
+        "absolute_difference": 2.7755575615628914e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.49905109821664684,
+        "consolidated": 0.49905109821664684,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 213,
+        "consolidated": 213,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "d1:2b",
+    "checks": {
+      "brier": {
+        "archived": 0.2854426773734945,
+        "consolidated": 0.2854426773734945,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.07054349442526066,
+        "consolidated": 0.07054349442526074,
+        "absolute_difference": 8.326672684688674e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.4892809645238437,
+        "consolidated": 0.4892809645238437,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  },
+  {
+    "model": "d1-omni:2b",
+    "checks": {
+      "brier": {
+        "archived": 0.31636640229187235,
+        "consolidated": 0.31636640229187235,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "ece10": {
+        "archived": 0.08133559024558641,
+        "consolidated": 0.08133559024558644,
+        "absolute_difference": 2.7755575615628914e-17,
+        "passed": true
+      },
+      "nll": {
+        "archived": 0.5786767891621794,
+        "consolidated": 0.5786767891621794,
+        "absolute_difference": 0.0,
+        "passed": true
+      },
+      "probability_valid_n": {
+        "archived": 231,
+        "consolidated": 231,
+        "passed": true
+      }
+    },
+    "passed": true
+  }
+]

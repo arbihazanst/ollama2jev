@@ -1,0 +1,21 @@
+model,source,unique_tasks,successful,errors,invalid,hardware_group
+Clef 27B,results/raw/e3_jevbench_clef-27b_full.jsonl,231,231,0,0,Original_E3
+Clef Flash 9B,results/raw/e3_jevbench_clef-flash-9b_full.jsonl,231,231,0,0,Original_E3
+Nimble v3 9B,results/raw/e3_jevbench_nimble-v3-9b_full.jsonl,231,231,0,0,Original_E3
+PPLX Decider 27B,results/raw/e3_jevbench_pplx-decider-latest_full.jsonl,231,231,0,0,Original_E3
+TEV1 0.8B,results/raw/e3_jevbench_tev1-0.8b_full.jsonl,231,231,0,0,Original_E3
+TEV1 4B,results/raw/e3_jevbench_tev1-4b_full.jsonl,231,231,0,0,Original_E3
+D3.1 Nano 2B,results_mlx/raw/e3_jevbench_d3.1-nano-2b_full.jsonl,231,231,0,0,MacBook_Air_M5_MLX
+KEV 4B,results_mlx/raw/e3_jevbench_kev-4b-mlx-bf16_full.jsonl,231,231,0,0,MacBook_Air_M5_MLX
+Laya 421M,results_mlx/raw/e3_jevbench_laya-421m-typed-decisions-mlx-fp16_full.jsonl,231,231,0,0,MacBook_Air_M5_MLX
+PPLX Flash 4B,results_mlx/raw/e3_jevbench_pplx-decider-flash-4b_full.jsonl,231,231,0,0,MacBook_Air_M5_MLX
+Strands 2B,results_mlx/raw/e3_jevbench_strands-decider-2b-mxfp8_full.jsonl,231,231,0,0,MacBook_Air_M5_MLX
+D1 3B,results_cuda_extension/raw/e3_jevbench_d1-3b_full.jsonl,231,231,0,0,Japan_RTX_A6000_CUDA
+D1 Omni 600M,results_cuda_extension/raw/e3_jevbench_d1-omni-latest_full.jsonl,231,231,0,0,Japan_RTX_A6000_CUDA
+D3 2B,results_cuda_extension/raw/e3_jevbench_d3-2b_full.jsonl,231,231,0,0,Japan_RTX_A6000_CUDA
+D3 4B,results_cuda_extension/raw/e3_jevbench_d3-4b_full.jsonl,231,231,0,0,Japan_RTX_A6000_CUDA
+D3 9B,results_cuda_extension/raw/e3_jevbench_d3-9b_full.jsonl,231,231,0,0,Japan_RTX_A6000_CUDA
+Nemotron 8B,results_cuda_recovery/raw/e3_jevbench_nemotron-3.5-decision-e3-b8192_full.jsonl,231,231,0,0,Japan_RTX_A6000_CUDA
+AutoTrust JEV 9B,results_mlx_final/raw/e3_jevbench_autotrust-jev-9b-nvfp4_full.jsonl,231,213,18,0,MacBook_Air_M5_MLX
+D1 2B,results_mlx_final/raw/e3_jevbench_d1-2b_full.jsonl,231,231,0,0,MacBook_Air_M5_MLX
+D1 Omni 2B,results_mlx_final/raw/e3_jevbench_d1-omni-2b_full.jsonl,231,231,0,0,MacBook_Air_M5_MLX
