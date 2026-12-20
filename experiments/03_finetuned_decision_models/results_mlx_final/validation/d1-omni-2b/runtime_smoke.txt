@@ -1,0 +1,2 @@
+NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL              
+d1-omni:2b    5f8373a90ed1    4.5 GB    100% GPU     4096       mlx       9 minutes from now    

@@ -1,0 +1,20 @@
+  Model
+    architecture        lfm3_omni    
+    parameters          2.2B         
+    context length      128000       
+    embedding length    2048         
+    quantization        BF16         
+    requires            0.40.12      
+    renderer            d1           
+    template source     renderer     
+
+  Capabilities
+    decision    
+    vision      
+    audio       
+
+  License
+    LFM Open License v1.0                                           
+    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION    
+    ...                                                             
+

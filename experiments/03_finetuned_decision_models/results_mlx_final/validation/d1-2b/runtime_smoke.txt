@@ -1,0 +1,2 @@
+NAME     ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL              
+d1:2b    a3b89e90e6a3    4.3 GB    100% GPU     4096       mlx       9 minutes from now    

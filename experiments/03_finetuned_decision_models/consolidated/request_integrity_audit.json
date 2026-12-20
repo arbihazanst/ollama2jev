@@ -1,0 +1,278 @@
+{
+  "checkpoints": 20,
+  "expected_records": 4620,
+  "audited_records": 4620,
+  "passed_records": 4620,
+  "failed_records": 0,
+  "keep_alive": "10m",
+  "fingerprints": {
+    "easy.jsonl": "231df3c2c8e88a1a8c137ebe85de96ba70fabd330849098ac7b3c52c70b7172b",
+    "original.jsonl": "5c2414edb3006b8bfcb70fda433f0f9ca015759433849f8d3104328a1f7c4180",
+    "hard.jsonl": "89e9e6becb33ed88c1de7d42dcc87531b2fb64cfaef4e1986faf7c37b3f80ebb",
+    "run_e3_native.py": "3e3ab47e456fdd158d00b626dac5e8c5504a379585346b177e0b2db6f45067e4"
+  },
+  "models": [
+    {
+      "model": "clef:27b",
+      "source": "results/raw/e3_jevbench_clef-27b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "02124ef64b6044b38e8ed827c1d8a038464576eed27ca741907bf0b1400c811c"
+    },
+    {
+      "model": "clef-flash:9b",
+      "source": "results/raw/e3_jevbench_clef-flash-9b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "b1bd31e72c96cc6768fad094dc0628a7d266f07458baf6f32b03b3e1a27aa774"
+    },
+    {
+      "model": "nimble-v3:9b",
+      "source": "results/raw/e3_jevbench_nimble-v3-9b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "58229ee64fc049974bee6b3e82c746120c245f5e149869d26dabe54cec76e28d"
+    },
+    {
+      "model": "pplx-decider:latest",
+      "source": "results/raw/e3_jevbench_pplx-decider-latest_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "a096c18e7b20c7e3c7f25bfc5ed6f4ec2a253b813d60e914337b3f3bcfb447c4"
+    },
+    {
+      "model": "tev1:0.8b",
+      "source": "results/raw/e3_jevbench_tev1-0.8b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "aa654afd11e226660bccfefe212bb42760fe07280577cef4491014701de25137"
+    },
+    {
+      "model": "tev1:4b",
+      "source": "results/raw/e3_jevbench_tev1-4b_full.jsonl",
+      "raw_rows": 243,
+      "unique_tasks": 231,
+      "superseded_rows": 12,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "cfc717bc728ea15734d99b2eca39e9c7dfb7aa73756a79eeae413dda53ca053d"
+    },
+    {
+      "model": "d3.1-nano:2b",
+      "source": "results_mlx/raw/e3_jevbench_d3.1-nano-2b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "e2229813bef790c5cf1e3d68839ef3f76779713ec92e30e88a3de8112ffcfc96"
+    },
+    {
+      "model": "kev:4b-mlx-bf16",
+      "source": "results_mlx/raw/e3_jevbench_kev-4b-mlx-bf16_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "84aa360cd6c620d7c30edd691912e00f0e6ed52e96476016de960f161c9af496"
+    },
+    {
+      "model": "laya:421m-typed-decisions-mlx-fp16",
+      "source": "results_mlx/raw/e3_jevbench_laya-421m-typed-decisions-mlx-fp16_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "feec28f922130a60831309c7f4f6991869dbde43d03d3e42904693930f28ac4a"
+    },
+    {
+      "model": "pplx-decider-flash:4b",
+      "source": "results_mlx/raw/e3_jevbench_pplx-decider-flash-4b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "aa54283b33f1fefae24a29be5c368f45cc90f9d8d2345c0955b21ddbb4efa4a3"
+    },
+    {
+      "model": "strands-decider:2b-mxfp8",
+      "source": "results_mlx/raw/e3_jevbench_strands-decider-2b-mxfp8_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "0f6a7fc5957a235e1ed110529d31c5a4b9ca98e50424ce8ea270e85e9454a25f"
+    },
+    {
+      "model": "d1:3b",
+      "source": "results_cuda_extension/raw/e3_jevbench_d1-3b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "b32629448681f16ee12f97edc611b715c1d3b6bc98ad26488a333d338faf2005"
+    },
+    {
+      "model": "d1-omni:latest",
+      "source": "results_cuda_extension/raw/e3_jevbench_d1-omni-latest_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "8e2f569f35aa31bc3d59aa7a1bf45bf9373fc18d99caee8c0091ad1f8dbd2684"
+    },
+    {
+      "model": "d3:2b",
+      "source": "results_cuda_extension/raw/e3_jevbench_d3-2b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "f8ee2ef93b1683c1715ea9e0ab36d2d84a7a844a2fa70254d6d4a94b9d2bfacc"
+    },
+    {
+      "model": "d3:4b",
+      "source": "results_cuda_extension/raw/e3_jevbench_d3-4b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "cfd719eb5931013640521ed8e33dc1082373e1d1e3d13c55c4d5d5930dd0f7b8"
+    },
+    {
+      "model": "d3:9b",
+      "source": "results_cuda_extension/raw/e3_jevbench_d3-9b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "421201f664fc141717c2aeafd764fe6e0242d45d8e8f1abcf7a904fe3901d608"
+    },
+    {
+      "model": "nemotron-3.5-decision:e3-b8192",
+      "source": "results_cuda_recovery/raw/e3_jevbench_nemotron-3.5-decision-e3-b8192_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "b260831b90701d08cb251c22642112b678378203a56590832c37bd027233dca5"
+    },
+    {
+      "model": "autotrust-jev:9b-nvfp4",
+      "source": "results_mlx_final/raw/e3_jevbench_autotrust-jev-9b-nvfp4_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 213,
+        "error": 18
+      },
+      "raw_file_sha256": "1ec2cdc14df7479dddf1d37dab164ef874b24320c77b81d7ff9ae8a30962fc5c"
+    },
+    {
+      "model": "d1:2b",
+      "source": "results_mlx_final/raw/e3_jevbench_d1-2b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "f6a42adacb1b29aa10d3eccd9b69a2c495d41acc79324faa620f2052bc5e4fe2"
+    },
+    {
+      "model": "d1-omni:2b",
+      "source": "results_mlx_final/raw/e3_jevbench_d1-omni-2b_full.jsonl",
+      "raw_rows": 231,
+      "unique_tasks": 231,
+      "superseded_rows": 0,
+      "passed": 231,
+      "failed": 0,
+      "status_counts": {
+        "ok": 231
+      },
+      "raw_file_sha256": "05c9abb39692e2ce5e6dfc444df9952960d95dff6e88e22a697ee5cc4699603f"
+    }
+  ],
+  "failures": []
+}

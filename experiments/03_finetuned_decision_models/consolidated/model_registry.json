@@ -1,0 +1,222 @@
+[
+  {
+    "model": "clef:27b",
+    "source": "results/raw/e3_jevbench_clef-27b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 203,
+    "strict_accuracy": 0.8787878787878788
+  },
+  {
+    "model": "clef-flash:9b",
+    "source": "results/raw/e3_jevbench_clef-flash-9b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 190,
+    "strict_accuracy": 0.8225108225108225
+  },
+  {
+    "model": "nimble-v3:9b",
+    "source": "results/raw/e3_jevbench_nimble-v3-9b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 202,
+    "strict_accuracy": 0.8744588744588745
+  },
+  {
+    "model": "pplx-decider:latest",
+    "source": "results/raw/e3_jevbench_pplx-decider-latest_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 205,
+    "strict_accuracy": 0.8874458874458875
+  },
+  {
+    "model": "tev1:0.8b",
+    "source": "results/raw/e3_jevbench_tev1-0.8b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 140,
+    "strict_accuracy": 0.6060606060606061
+  },
+  {
+    "model": "tev1:4b",
+    "source": "results/raw/e3_jevbench_tev1-4b_full.jsonl",
+    "raw_rows": 243,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 175,
+    "strict_accuracy": 0.7575757575757576
+  },
+  {
+    "model": "d3.1-nano:2b",
+    "source": "results_mlx/raw/e3_jevbench_d3.1-nano-2b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 179,
+    "strict_accuracy": 0.7748917748917749
+  },
+  {
+    "model": "kev:4b-mlx-bf16",
+    "source": "results_mlx/raw/e3_jevbench_kev-4b-mlx-bf16_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 175,
+    "strict_accuracy": 0.7575757575757576
+  },
+  {
+    "model": "laya:421m-typed-decisions-mlx-fp16",
+    "source": "results_mlx/raw/e3_jevbench_laya-421m-typed-decisions-mlx-fp16_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 124,
+    "strict_accuracy": 0.5367965367965368
+  },
+  {
+    "model": "pplx-decider-flash:4b",
+    "source": "results_mlx/raw/e3_jevbench_pplx-decider-flash-4b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 191,
+    "strict_accuracy": 0.8268398268398268
+  },
+  {
+    "model": "strands-decider:2b-mxfp8",
+    "source": "results_mlx/raw/e3_jevbench_strands-decider-2b-mxfp8_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 183,
+    "strict_accuracy": 0.7922077922077922
+  },
+  {
+    "model": "d1:3b",
+    "source": "results_cuda_extension/raw/e3_jevbench_d1-3b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 173,
+    "strict_accuracy": 0.7489177489177489
+  },
+  {
+    "model": "d1-omni:latest",
+    "source": "results_cuda_extension/raw/e3_jevbench_d1-omni-latest_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 133,
+    "strict_accuracy": 0.5757575757575758
+  },
+  {
+    "model": "d3:2b",
+    "source": "results_cuda_extension/raw/e3_jevbench_d3-2b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 174,
+    "strict_accuracy": 0.7532467532467533
+  },
+  {
+    "model": "d3:4b",
+    "source": "results_cuda_extension/raw/e3_jevbench_d3-4b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 189,
+    "strict_accuracy": 0.8181818181818182
+  },
+  {
+    "model": "d3:9b",
+    "source": "results_cuda_extension/raw/e3_jevbench_d3-9b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 191,
+    "strict_accuracy": 0.8268398268398268
+  },
+  {
+    "model": "nemotron-3.5-decision:e3-b8192",
+    "source": "results_cuda_recovery/raw/e3_jevbench_nemotron-3.5-decision-e3-b8192_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 210,
+    "strict_accuracy": 0.9090909090909091
+  },
+  {
+    "model": "autotrust-jev:9b-nvfp4",
+    "source": "results_mlx_final/raw/e3_jevbench_autotrust-jev-9b-nvfp4_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 213,
+    "errors": 18,
+    "invalid": 0,
+    "correct": 161,
+    "strict_accuracy": 0.696969696969697
+  },
+  {
+    "model": "d1:2b",
+    "source": "results_mlx_final/raw/e3_jevbench_d1-2b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 177,
+    "strict_accuracy": 0.7662337662337663
+  },
+  {
+    "model": "d1-omni:2b",
+    "source": "results_mlx_final/raw/e3_jevbench_d1-omni-2b_full.jsonl",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "successful": 231,
+    "errors": 0,
+    "invalid": 0,
+    "correct": 173,
+    "strict_accuracy": 0.7489177489177489
+  }
+]

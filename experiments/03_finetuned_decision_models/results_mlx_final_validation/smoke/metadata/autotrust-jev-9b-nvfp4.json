@@ -1,0 +1,34 @@
+{
+  "captured_at": "2026-12-20T15:15:47.277332+00:00",
+  "model": "autotrust-jev:9b-nvfp4",
+  "digest": "454a99f939084d77fb9761bcff28ddae42542bfee9628a218b4e197be52283bc",
+  "size": 7991426245,
+  "modified_at": "2026-12-20T09:47:11.597378791+07:00",
+  "ollama_version": "0.40.25",
+  "python": "3.12.16",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "repo_git_sha": "3da6458b5f046dcf87cef7ccaa95d824029ec4bf",
+  "model_info": {
+    "general.architecture": "qwen3_5_text",
+    "general.parameter_count": 8953803264,
+    "qwen3_5_text.attention.head_count": 16,
+    "qwen3_5_text.attention.head_count_kv": 4,
+    "qwen3_5_text.block_count": 32,
+    "qwen3_5_text.context_length": 262144,
+    "qwen3_5_text.embedding_length": 4096,
+    "qwen3_5_text.feed_forward_length": 12288,
+    "qwen3_5_text.vocab_size": 248320
+  },
+  "details": {
+    "parent_model": "",
+    "format": "safetensors",
+    "family": "qwen3_5_text",
+    "families": null,
+    "parameter_size": "9.0B",
+    "quantization_level": "nvfp4",
+    "runner": "mlx"
+  },
+  "capabilities": [
+    "decision"
+  ]
+}

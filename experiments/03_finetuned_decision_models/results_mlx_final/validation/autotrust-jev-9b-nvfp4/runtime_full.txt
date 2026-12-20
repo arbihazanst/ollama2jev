@@ -1,0 +1,2 @@
+NAME                      ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL              
+autotrust-jev:9b-nvfp4    454a99f93908    9.1 GB    100% GPU     4096       mlx       9 minutes from now    

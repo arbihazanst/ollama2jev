@@ -1,0 +1,297 @@
+{
+  "primary": {
+    "leader": "nemotron-3.5-decision:e3-b8192",
+    "significant_advantages": 13,
+    "nonsignificant_comparisons": [
+      "pplx-decider:latest",
+      "clef:27b",
+      "nimble-v3:9b",
+      "d3:9b",
+      "pplx-decider-flash:4b",
+      "clef-flash:9b"
+    ],
+    "comparisons": [
+      {
+        "opponent": "pplx-decider:latest",
+        "leader_advantage_pp": 2.164502164502158,
+        "p_raw": 0.45825831964612007,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      {
+        "opponent": "clef:27b",
+        "leader_advantage_pp": 3.0303030303030276,
+        "p_raw": 0.28104151505976915,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      {
+        "opponent": "nimble-v3:9b",
+        "leader_advantage_pp": 3.463203463203457,
+        "p_raw": 0.13380050659179688,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      {
+        "opponent": "d3:9b",
+        "leader_advantage_pp": 8.225108225108224,
+        "p_raw": 0.0005461126565933228,
+        "p_holm": 0.05570349097251892,
+        "significant": false
+      },
+      {
+        "opponent": "pplx-decider-flash:4b",
+        "leader_advantage_pp": 8.225108225108224,
+        "p_raw": 0.0013187271542847157,
+        "p_holm": 0.13187271542847157,
+        "significant": false
+      },
+      {
+        "opponent": "clef-flash:9b",
+        "leader_advantage_pp": 8.658008658008654,
+        "p_raw": 0.0011932429624721408,
+        "p_holm": 0.12051753920968622,
+        "significant": false
+      },
+      {
+        "opponent": "d3:4b",
+        "leader_advantage_pp": 9.090909090909083,
+        "p_raw": 0.0003240634687244892,
+        "p_holm": 0.03370260074734688,
+        "significant": true
+      },
+      {
+        "opponent": "strands-decider:2b-mxfp8",
+        "leader_advantage_pp": 11.688311688311682,
+        "p_raw": 2.532080361561384e-05,
+        "p_holm": 0.00283593000494875,
+        "significant": true
+      },
+      {
+        "opponent": "d3.1-nano:2b",
+        "leader_advantage_pp": 13.41991341991342,
+        "p_raw": 3.6729034036397934e-08,
+        "p_holm": 5.399168003350496e-06,
+        "significant": true
+      },
+      {
+        "opponent": "d1:2b",
+        "leader_advantage_pp": 14.28571428571428,
+        "p_raw": 1.0244548320770264e-08,
+        "p_holm": 1.5879049897193909e-06,
+        "significant": true
+      },
+      {
+        "opponent": "kev:4b-mlx-bf16",
+        "leader_advantage_pp": 15.151515151515149,
+        "p_raw": 1.0479197953827679e-08,
+        "p_holm": 1.6137964848894626e-06,
+        "significant": true
+      },
+      {
+        "opponent": "tev1:4b",
+        "leader_advantage_pp": 15.151515151515149,
+        "p_raw": 1.0479197953827679e-08,
+        "p_holm": 1.6137964848894626e-06,
+        "significant": true
+      },
+      {
+        "opponent": "d3:2b",
+        "leader_advantage_pp": 15.584415584415579,
+        "p_raw": 5.631591193377972e-09,
+        "p_holm": 8.785282261669636e-07,
+        "significant": true
+      },
+      {
+        "opponent": "d1-omni:2b",
+        "leader_advantage_pp": 16.01731601731602,
+        "p_raw": 7.839844329282641e-10,
+        "p_holm": 1.270054781343788e-07,
+        "significant": true
+      },
+      {
+        "opponent": "d1:3b",
+        "leader_advantage_pp": 16.01731601731602,
+        "p_raw": 2.4579776436439715e-08,
+        "p_holm": 3.6623866890295176e-06,
+        "significant": true
+      },
+      {
+        "opponent": "autotrust-jev:9b-nvfp4",
+        "leader_advantage_pp": 21.212121212121204,
+        "p_raw": 1.5418777365994174e-12,
+        "p_holm": 2.6828672616829863e-10,
+        "significant": true
+      },
+      {
+        "opponent": "tev1:0.8b",
+        "leader_advantage_pp": 30.303030303030297,
+        "p_raw": 1.938302550893458e-18,
+        "p_holm": 3.6052427446618316e-16,
+        "significant": true
+      },
+      {
+        "opponent": "d1-omni:latest",
+        "leader_advantage_pp": 33.33333333333333,
+        "p_raw": 1.0997423112559616e-19,
+        "p_holm": 2.0785129682737674e-17,
+        "significant": true
+      },
+      {
+        "opponent": "laya:421m-typed-decisions-mlx-fp16",
+        "leader_advantage_pp": 37.229437229437224,
+        "p_raw": 3.219068471442615e-22,
+        "p_holm": 6.116230095740969e-20,
+        "significant": true
+      }
+    ]
+  },
+  "matched_choice_noul": {
+    "leader": "nemotron-3.5-decision:e3-b8192",
+    "significant_advantages": 12,
+    "nonsignificant_comparisons": [
+      "pplx-decider:latest",
+      "clef:27b",
+      "nimble-v3:9b",
+      "d3:9b",
+      "clef-flash:9b",
+      "pplx-decider-flash:4b",
+      "d3:4b"
+    ],
+    "comparisons": [
+      {
+        "opponent": "pplx-decider:latest",
+        "leader_advantage_pp": 1.8779342723004744,
+        "p_raw": 0.557197093963623,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      {
+        "opponent": "clef:27b",
+        "leader_advantage_pp": 2.8169014084507116,
+        "p_raw": 0.34492845088243484,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      {
+        "opponent": "nimble-v3:9b",
+        "leader_advantage_pp": 2.8169014084507116,
+        "p_raw": 0.26317596435546875,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      {
+        "opponent": "d3:9b",
+        "leader_advantage_pp": 7.9812206572769995,
+        "p_raw": 0.0015137195587158203,
+        "p_holm": 0.1559131145477295,
+        "significant": false
+      },
+      {
+        "opponent": "clef-flash:9b",
+        "leader_advantage_pp": 8.450704225352112,
+        "p_raw": 0.0029350556433200836,
+        "p_holm": 0.2876354530453682,
+        "significant": false
+      },
+      {
+        "opponent": "pplx-decider-flash:4b",
+        "leader_advantage_pp": 8.450704225352112,
+        "p_raw": 0.0021024015732109547,
+        "p_holm": 0.21234255889430642,
+        "significant": false
+      },
+      {
+        "opponent": "d3:4b",
+        "leader_advantage_pp": 8.920187793427237,
+        "p_raw": 0.0008779102936387062,
+        "p_holm": 0.09218058083206415,
+        "significant": false
+      },
+      {
+        "opponent": "strands-decider:2b-mxfp8",
+        "leader_advantage_pp": 12.20657276995306,
+        "p_raw": 4.2277022657799534e-05,
+        "p_holm": 0.004570823214862685,
+        "significant": true
+      },
+      {
+        "opponent": "d1:2b",
+        "leader_advantage_pp": 14.553990610328638,
+        "p_raw": 3.6729034036397934e-08,
+        "p_holm": 5.738111212849617e-06,
+        "significant": true
+      },
+      {
+        "opponent": "d3.1-nano:2b",
+        "leader_advantage_pp": 14.553990610328638,
+        "p_raw": 3.6729034036397934e-08,
+        "p_holm": 5.738111212849617e-06,
+        "significant": true
+      },
+      {
+        "opponent": "tev1:4b",
+        "leader_advantage_pp": 15.023474178403761,
+        "p_raw": 6.677873898297548e-08,
+        "p_holm": 1.0283925803378224e-05,
+        "significant": true
+      },
+      {
+        "opponent": "autotrust-jev:9b-nvfp4",
+        "leader_advantage_pp": 15.492957746478876,
+        "p_raw": 3.608874976634979e-08,
+        "p_holm": 5.738111212849617e-06,
+        "significant": true
+      },
+      {
+        "opponent": "kev:4b-mlx-bf16",
+        "leader_advantage_pp": 15.492957746478876,
+        "p_raw": 3.608874976634979e-08,
+        "p_holm": 5.738111212849617e-06,
+        "significant": true
+      },
+      {
+        "opponent": "d1:3b",
+        "leader_advantage_pp": 15.962441314553999,
+        "p_raw": 1.4051624930289108e-07,
+        "p_holm": 2.079640489682788e-05,
+        "significant": true
+      },
+      {
+        "opponent": "d3:2b",
+        "leader_advantage_pp": 15.962441314553999,
+        "p_raw": 1.946500560734421e-08,
+        "p_holm": 3.153330908389762e-06,
+        "significant": true
+      },
+      {
+        "opponent": "d1-omni:2b",
+        "leader_advantage_pp": 16.43192488262911,
+        "p_raw": 2.841261448338628e-09,
+        "p_holm": 4.688081389758736e-07,
+        "significant": true
+      },
+      {
+        "opponent": "tev1:0.8b",
+        "leader_advantage_pp": 30.98591549295775,
+        "p_raw": 2.6371947296289014e-17,
+        "p_holm": 4.9051821971097566e-15,
+        "significant": true
+      },
+      {
+        "opponent": "d1-omni:latest",
+        "leader_advantage_pp": 34.74178403755869,
+        "p_raw": 7.614296800224126e-19,
+        "p_holm": 1.4391020952423598e-16,
+        "significant": true
+      },
+      {
+        "opponent": "laya:421m-typed-decisions-mlx-fp16",
+        "leader_advantage_pp": 37.5586854460094,
+        "p_raw": 1.5803951224724757e-20,
+        "p_holm": 3.002750732697704e-18,
+        "significant": true
+      }
+    ]
+  }
+}

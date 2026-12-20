@@ -1,0 +1,361 @@
+{
+  "Japan_RTX_A6000_CUDA": {
+    "warm_p50_ms": [
+      {
+        "model": "d1-omni:latest",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.5757575757575758,
+        "coverage": 1.0,
+        "warm_p50_ms": 16.20068959891796,
+        "warm_p95_ms": 87.60900758206844,
+        "first_success_ms": 5380.475898040459,
+        "mean_input_tokens": 604.6580086580086,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "d1:3b",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.7489177489177489,
+        "coverage": 1.0,
+        "warm_p50_ms": 18.737887032330036,
+        "warm_p95_ms": 197.37914333818475,
+        "first_success_ms": 5351.999293081462,
+        "mean_input_tokens": 592.2943722943722,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "d3:2b",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.7532467532467533,
+        "coverage": 1.0,
+        "warm_p50_ms": 27.479172917082906,
+        "warm_p95_ms": 185.8065896318294,
+        "first_success_ms": 4149.158214917406,
+        "mean_input_tokens": 676.6233766233767,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "d3:4b",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.8181818181818182,
+        "coverage": 1.0,
+        "warm_p50_ms": 44.96608953922987,
+        "warm_p95_ms": 337.4022000585682,
+        "first_success_ms": 5890.365605941042,
+        "mean_input_tokens": 676.6233766233767,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "d3:9b",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.8268398268398268,
+        "coverage": 1.0,
+        "warm_p50_ms": 57.42394446860999,
+        "warm_p95_ms": 516.5930536808446,
+        "first_success_ms": 7116.756818024442,
+        "mean_input_tokens": 676.6233766233767,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "nemotron-3.5-decision:e3-b8192",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.9090909090909091,
+        "coverage": 1.0,
+        "warm_p50_ms": 83.35810853168368,
+        "warm_p95_ms": 754.1749545023771,
+        "first_success_ms": 6848.875951953232,
+        "mean_input_tokens": 746.060606060606,
+        "mean_output_tokens": 0
+      }
+    ],
+    "warm_p95_ms": [
+      {
+        "model": "d1-omni:latest",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.5757575757575758,
+        "coverage": 1.0,
+        "warm_p50_ms": 16.20068959891796,
+        "warm_p95_ms": 87.60900758206844,
+        "first_success_ms": 5380.475898040459,
+        "mean_input_tokens": 604.6580086580086,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "d3:2b",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.7532467532467533,
+        "coverage": 1.0,
+        "warm_p50_ms": 27.479172917082906,
+        "warm_p95_ms": 185.8065896318294,
+        "first_success_ms": 4149.158214917406,
+        "mean_input_tokens": 676.6233766233767,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "d3:4b",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.8181818181818182,
+        "coverage": 1.0,
+        "warm_p50_ms": 44.96608953922987,
+        "warm_p95_ms": 337.4022000585682,
+        "first_success_ms": 5890.365605941042,
+        "mean_input_tokens": 676.6233766233767,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "d3:9b",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.8268398268398268,
+        "coverage": 1.0,
+        "warm_p50_ms": 57.42394446860999,
+        "warm_p95_ms": 516.5930536808446,
+        "first_success_ms": 7116.756818024442,
+        "mean_input_tokens": 676.6233766233767,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "nemotron-3.5-decision:e3-b8192",
+        "hardware_group": "Japan_RTX_A6000_CUDA",
+        "accuracy": 0.9090909090909091,
+        "coverage": 1.0,
+        "warm_p50_ms": 83.35810853168368,
+        "warm_p95_ms": 754.1749545023771,
+        "first_success_ms": 6848.875951953232,
+        "mean_input_tokens": 746.060606060606,
+        "mean_output_tokens": 0
+      }
+    ]
+  },
+  "MacBook_Air_M5_MLX": {
+    "warm_p50_ms": [
+      {
+        "model": "laya:421m-typed-decisions-mlx-fp16",
+        "hardware_group": "MacBook_Air_M5_MLX",
+        "accuracy": 0.5367965367965368,
+        "coverage": 1.0,
+        "warm_p50_ms": 29.60302099972978,
+        "warm_p95_ms": 156.7303976994026,
+        "first_success_ms": 3042.6063329996396,
+        "mean_input_tokens": 338.0995670995671,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "d1:2b",
+        "hardware_group": "MacBook_Air_M5_MLX",
+        "accuracy": 0.7662337662337663,
+        "coverage": 1.0,
+        "warm_p50_ms": 49.49670800124295,
+        "warm_p95_ms": 792.9795039501187,
+        "first_success_ms": 1680.9482910030056,
+        "mean_input_tokens": 594.2943722943722,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "strands-decider:2b-mxfp8",
+        "hardware_group": "MacBook_Air_M5_MLX",
+        "accuracy": 0.7922077922077922,
+        "coverage": 1.0,
+        "warm_p50_ms": 60.51368700036619,
+        "warm_p95_ms": 915.0087520495161,
+        "first_success_ms": 840.1648330000171,
+        "mean_input_tokens": 661.1168831168832,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "pplx-decider-flash:4b",
+        "hardware_group": "MacBook_Air_M5_MLX",
+        "accuracy": 0.8268398268398268,
+        "coverage": 1.0,
+        "warm_p50_ms": 177.64662549996046,
+        "warm_p95_ms": 3614.401648250077,
+        "first_success_ms": 2892.824208999855,
+        "mean_input_tokens": 668.6233766233767,
+        "mean_output_tokens": 0
+      }
+    ],
+    "warm_p95_ms": [
+      {
+        "model": "laya:421m-typed-decisions-mlx-fp16",
+        "hardware_group": "MacBook_Air_M5_MLX",
+        "accuracy": 0.5367965367965368,
+        "coverage": 1.0,
+        "warm_p50_ms": 29.60302099972978,
+        "warm_p95_ms": 156.7303976994026,
+        "first_success_ms": 3042.6063329996396,
+        "mean_input_tokens": 338.0995670995671,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "d1:2b",
+        "hardware_group": "MacBook_Air_M5_MLX",
+        "accuracy": 0.7662337662337663,
+        "coverage": 1.0,
+        "warm_p50_ms": 49.49670800124295,
+        "warm_p95_ms": 792.9795039501187,
+        "first_success_ms": 1680.9482910030056,
+        "mean_input_tokens": 594.2943722943722,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "strands-decider:2b-mxfp8",
+        "hardware_group": "MacBook_Air_M5_MLX",
+        "accuracy": 0.7922077922077922,
+        "coverage": 1.0,
+        "warm_p50_ms": 60.51368700036619,
+        "warm_p95_ms": 915.0087520495161,
+        "first_success_ms": 840.1648330000171,
+        "mean_input_tokens": 661.1168831168832,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "pplx-decider-flash:4b",
+        "hardware_group": "MacBook_Air_M5_MLX",
+        "accuracy": 0.8268398268398268,
+        "coverage": 1.0,
+        "warm_p50_ms": 177.64662549996046,
+        "warm_p95_ms": 3614.401648250077,
+        "first_success_ms": 2892.824208999855,
+        "mean_input_tokens": 668.6233766233767,
+        "mean_output_tokens": 0
+      }
+    ]
+  },
+  "Original_E3": {
+    "warm_p50_ms": [
+      {
+        "model": "tev1:0.8b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.6060606060606061,
+        "coverage": 1.0,
+        "warm_p50_ms": 25.077881291508675,
+        "warm_p95_ms": 156.4538264647126,
+        "first_success_ms": 48.216432332992554,
+        "mean_input_tokens": 715.3982683982684,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "tev1:4b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.7575757575757576,
+        "coverage": 1.0,
+        "warm_p50_ms": 53.04211936891079,
+        "warm_p95_ms": 428.3552508801221,
+        "first_success_ms": 6249.400805681944,
+        "mean_input_tokens": 715.3982683982684,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "clef-flash:9b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.8225108225108225,
+        "coverage": 1.0,
+        "warm_p50_ms": 71.18458859622478,
+        "warm_p95_ms": 573.9744571968913,
+        "first_success_ms": 10062.323942780495,
+        "mean_input_tokens": 721.3376623376623,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "nimble-v3:9b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.8744588744588745,
+        "coverage": 1.0,
+        "warm_p50_ms": 87.12152019143105,
+        "warm_p95_ms": 752.574823796749,
+        "first_success_ms": 7066.996078938246,
+        "mean_input_tokens": 775.6926406926407,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "clef:27b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.8787878787878788,
+        "coverage": 1.0,
+        "warm_p50_ms": 266.0115659236908,
+        "warm_p95_ms": 2441.6090158745646,
+        "first_success_ms": 9711.932200938463,
+        "mean_input_tokens": 721.3376623376623,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "pplx-decider:latest",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.8874458874458875,
+        "coverage": 1.0,
+        "warm_p50_ms": 2830.1908150315285,
+        "warm_p95_ms": 18581.237412989136,
+        "first_success_ms": 22516.317524015903,
+        "mean_input_tokens": 671.6233766233767,
+        "mean_output_tokens": 0
+      }
+    ],
+    "warm_p95_ms": [
+      {
+        "model": "tev1:0.8b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.6060606060606061,
+        "coverage": 1.0,
+        "warm_p50_ms": 25.077881291508675,
+        "warm_p95_ms": 156.4538264647126,
+        "first_success_ms": 48.216432332992554,
+        "mean_input_tokens": 715.3982683982684,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "tev1:4b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.7575757575757576,
+        "coverage": 1.0,
+        "warm_p50_ms": 53.04211936891079,
+        "warm_p95_ms": 428.3552508801221,
+        "first_success_ms": 6249.400805681944,
+        "mean_input_tokens": 715.3982683982684,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "clef-flash:9b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.8225108225108225,
+        "coverage": 1.0,
+        "warm_p50_ms": 71.18458859622478,
+        "warm_p95_ms": 573.9744571968913,
+        "first_success_ms": 10062.323942780495,
+        "mean_input_tokens": 721.3376623376623,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "nimble-v3:9b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.8744588744588745,
+        "coverage": 1.0,
+        "warm_p50_ms": 87.12152019143105,
+        "warm_p95_ms": 752.574823796749,
+        "first_success_ms": 7066.996078938246,
+        "mean_input_tokens": 775.6926406926407,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "clef:27b",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.8787878787878788,
+        "coverage": 1.0,
+        "warm_p50_ms": 266.0115659236908,
+        "warm_p95_ms": 2441.6090158745646,
+        "first_success_ms": 9711.932200938463,
+        "mean_input_tokens": 721.3376623376623,
+        "mean_output_tokens": 0
+      },
+      {
+        "model": "pplx-decider:latest",
+        "hardware_group": "Original_E3",
+        "accuracy": 0.8874458874458875,
+        "coverage": 1.0,
+        "warm_p50_ms": 2830.1908150315285,
+        "warm_p95_ms": 18581.237412989136,
+        "first_success_ms": 22516.317524015903,
+        "mean_input_tokens": 671.6233766233767,
+        "mean_output_tokens": 0
+      }
+    ]
+  }
+}

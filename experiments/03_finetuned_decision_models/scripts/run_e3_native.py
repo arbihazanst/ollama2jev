@@ -38,6 +38,9 @@ MLX_MODELS = (
     "laya:421m-typed-decisions-mlx-fp16",
     "pplx-decider-flash:4b",
     "d3.1-nano:2b",
+    "d1:2b",
+    "d1-omni:2b",
+    "autotrust-jev:9b-nvfp4",
 )
 
 CUDA_MODELS = (

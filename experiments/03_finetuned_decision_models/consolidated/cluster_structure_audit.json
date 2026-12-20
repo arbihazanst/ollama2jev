@@ -1,0 +1,24 @@
+{
+  "easy": {
+    "tasks": 48,
+    "clusters": 48,
+    "cluster_size_distribution": {
+      "1": 48
+    }
+  },
+  "original": {
+    "tasks": 72,
+    "clusters": 36,
+    "cluster_size_distribution": {
+      "2": 36
+    }
+  },
+  "hard": {
+    "tasks": 111,
+    "clusters": 111,
+    "cluster_size_distribution": {
+      "1": 111
+    }
+  },
+  "total_clusters": 195
+}
