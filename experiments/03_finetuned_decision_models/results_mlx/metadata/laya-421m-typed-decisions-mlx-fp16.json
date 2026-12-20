@@ -1,0 +1,32 @@
+{
+  "captured_at": "2026-12-20T00:05:03.783899+00:00",
+  "model": "laya:421m-typed-decisions-mlx-fp16",
+  "digest": "c62bc110244c2a96c7a49f9765a8abc4e110ab768a3909efd2ec5c912ed56590",
+  "size": 846196561,
+  "modified_at": "2026-12-20T06:39:29.477159917+07:00",
+  "ollama_version": "0.40.25",
+  "python": "3.12.16",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "repo_git_sha": "ed0b4f2043d93a6b0c4b1dbe1360d95a4c20e807",
+  "model_info": {
+    "general.architecture": "laya",
+    "general.parameter_count": 421275139,
+    "laya.attention.head_count": 16,
+    "laya.block_count": 28,
+    "laya.context_length": 1024,
+    "laya.embedding_length": 1024,
+    "laya.vocab_size": 50368
+  },
+  "details": {
+    "parent_model": "",
+    "format": "safetensors",
+    "family": "laya",
+    "families": null,
+    "parameter_size": "421.28M",
+    "quantization_level": "",
+    "runner": "mlx"
+  },
+  "capabilities": [
+    "decision"
+  ]
+}

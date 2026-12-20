@@ -1,0 +1,6 @@
+NAME                                  ID              SIZE      MODIFIED       
+kev:4b-mlx-bf16                       458360f7747d    8.4 GB    10 minutes ago    
+strands-decider:2b-mxfp8              fd88a2b3ab3f    2.0 GB    19 minutes ago    
+laya:421m-typed-decisions-mlx-fp16    c62bc110244c    846 MB    28 minutes ago    
+d3.1-nano:2b                          72996318cf8b    2.6 GB    9 hours ago       
+pplx-decider-flash:4b                 4b41cf615edc    5.6 GB    10 hours ago      

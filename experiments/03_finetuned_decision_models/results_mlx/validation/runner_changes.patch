@@ -1,0 +1,31 @@
+diff --git a/experiments/03_finetuned_decision_models/scripts/run_e3_native.py b/experiments/03_finetuned_decision_models/scripts/run_e3_native.py
+index 7bc6bed..3c4630d 100644
+--- a/experiments/03_finetuned_decision_models/scripts/run_e3_native.py
++++ b/experiments/03_finetuned_decision_models/scripts/run_e3_native.py
+@@ -24,6 +24,11 @@ from urllib.error import HTTPError, URLError
+ from urllib.request import Request, urlopen
+ 
+ MODELS = (
++    "kev:4b-mlx-bf16",
++    "strands-decider:2b-mxfp8",
++    "laya:421m-typed-decisions-mlx-fp16",
++    "pplx-decider-flash:4b",
++    "d3.1-nano:2b",
+     "tev1:0.8b", "tev1:4b", "nimble-v3:9b",
+     "clef-flash:9b", "clef:27b", "pplx-decider:latest",
+ )
+@@ -87,7 +92,13 @@ def load_tasks(dataset_dir, smoke=False):
+         if q["type"] == "score" and not (2 <= len(q["criteria"]) <= 10):
+             raise ValueError("Score requires 2--10 levels")
+     if smoke:
+-        return rows[:1]
++        selected = []
++        for primitive in ("choice", "noul", "score"):
++            selected.extend(
++                [r for r in rows
++                 if r["question"]["type"] == primitive][:5]
++            )
++        return selected
+ 
+     return rows
+ 

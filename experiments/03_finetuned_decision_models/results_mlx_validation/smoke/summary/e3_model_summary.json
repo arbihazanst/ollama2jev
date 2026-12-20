@@ -1,0 +1,146 @@
+[
+  {
+    "model": "kev:4b-mlx-bf16",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "smoke",
+    "tasks": 15,
+    "recorded": 15,
+    "successful": 15,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 15,
+    "accuracy": 1.0,
+    "ci_wilson_95": [
+      0.7961166989641515,
+      1
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 5,
+        "recorded": 5,
+        "successful": 5,
+        "correct": 5,
+        "accuracy": 1.0
+      },
+      "noul": {
+        "tasks": 5,
+        "recorded": 5,
+        "successful": 5,
+        "correct": 5,
+        "accuracy": 1.0
+      },
+      "score": {
+        "tasks": 5,
+        "recorded": 5,
+        "successful": 5,
+        "correct": 5,
+        "accuracy": 1.0
+      }
+    },
+    "probability_valid_n": 15,
+    "brier": 0.08268588709841514,
+    "ece10": 0.15473634369896347,
+    "nll": 0.18513268594560944,
+    "first_success_latency_s": 4.396431582999867,
+    "warm_p50_s": 0.11685643800001344,
+    "warm_p95_s": 0.18772121885008344,
+    "mean_input_tokens_per_success": 74.46666666666667,
+    "mean_output_tokens_per_success": 0
+  },
+  {
+    "model": "strands-decider:2b-mxfp8",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "smoke",
+    "tasks": 15,
+    "recorded": 15,
+    "successful": 15,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 14,
+    "accuracy": 0.9333333333333333,
+    "ci_wilson_95": [
+      0.7018347012621998,
+      0.9881331045067315
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 5,
+        "recorded": 5,
+        "successful": 5,
+        "correct": 4,
+        "accuracy": 0.8
+      },
+      "noul": {
+        "tasks": 5,
+        "recorded": 5,
+        "successful": 5,
+        "correct": 5,
+        "accuracy": 1.0
+      },
+      "score": {
+        "tasks": 5,
+        "recorded": 5,
+        "successful": 5,
+        "correct": 5,
+        "accuracy": 1.0
+      }
+    },
+    "probability_valid_n": 15,
+    "brier": 0.16297478541581517,
+    "ece10": 0.25570548124309744,
+    "nll": 0.34325801396133504,
+    "first_success_latency_s": 1.6108389159999206,
+    "warm_p50_s": 0.05222252099974867,
+    "warm_p95_s": 0.09263789384963274,
+    "mean_input_tokens_per_success": 122.06666666666666,
+    "mean_output_tokens_per_success": 0
+  },
+  {
+    "model": "laya:421m-typed-decisions-mlx-fp16",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "smoke",
+    "tasks": 15,
+    "recorded": 15,
+    "successful": 15,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 12,
+    "accuracy": 0.8,
+    "ci_wilson_95": [
+      0.5481455128483065,
+      0.9295245065301844
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 5,
+        "recorded": 5,
+        "successful": 5,
+        "correct": 3,
+        "accuracy": 0.6
+      },
+      "noul": {
+        "tasks": 5,
+        "recorded": 5,
+        "successful": 5,
+        "correct": 5,
+        "accuracy": 1.0
+      },
+      "score": {
+        "tasks": 5,
+        "recorded": 5,
+        "successful": 5,
+        "correct": 4,
+        "accuracy": 0.8
+      }
+    },
+    "probability_valid_n": 15,
+    "brier": 0.36041001138701223,
+    "ece10": 0.2508389513080455,
+    "nll": 0.6621323363094805,
+    "first_success_latency_s": 3.2016805829998702,
+    "warm_p50_s": 0.017989020499953767,
+    "warm_p95_s": 0.022002318749810002,
+    "mean_input_tokens_per_success": 79.73333333333333,
+    "mean_output_tokens_per_success": 0
+  }
+]

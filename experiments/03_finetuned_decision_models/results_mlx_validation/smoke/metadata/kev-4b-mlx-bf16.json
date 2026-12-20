@@ -1,0 +1,34 @@
+{
+  "captured_at": "2026-12-20T00:00:31.508928+00:00",
+  "model": "kev:4b-mlx-bf16",
+  "digest": "458360f7747d939ccabc5452f2960ff440477a9308fea3cebee45009d981a165",
+  "size": 8429659630,
+  "modified_at": "2026-12-20T06:57:31.627194976+07:00",
+  "ollama_version": "0.40.25",
+  "python": "3.12.16",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "repo_git_sha": "ed0b4f2043d93a6b0c4b1dbe1360d95a4c20e807",
+  "model_info": {
+    "general.architecture": "kev",
+    "general.parameter_count": 4207062016,
+    "kev.attention.head_count": 16,
+    "kev.attention.head_count_kv": 4,
+    "kev.block_count": 32,
+    "kev.context_length": 262144,
+    "kev.embedding_length": 2560,
+    "kev.feed_forward_length": 9216,
+    "kev.vocab_size": 248320
+  },
+  "details": {
+    "parent_model": "",
+    "format": "safetensors",
+    "family": "kev",
+    "families": null,
+    "parameter_size": "4.2B",
+    "quantization_level": "BF16",
+    "runner": "mlx"
+  },
+  "capabilities": [
+    "decision"
+  ]
+}

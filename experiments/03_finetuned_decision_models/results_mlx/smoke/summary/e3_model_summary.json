@@ -1,0 +1,98 @@
+[
+  {
+    "model": "pplx-decider-flash:4b",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "smoke",
+    "tasks": 1,
+    "recorded": 1,
+    "successful": 1,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 1,
+    "accuracy": 1.0,
+    "ci_wilson_95": [
+      0.20654931437723745,
+      1
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 0,
+        "recorded": 0,
+        "successful": 0,
+        "correct": 0,
+        "accuracy": null
+      },
+      "noul": {
+        "tasks": 1,
+        "recorded": 1,
+        "successful": 1,
+        "correct": 1,
+        "accuracy": 1.0
+      },
+      "score": {
+        "tasks": 0,
+        "recorded": 0,
+        "successful": 0,
+        "correct": 0,
+        "accuracy": null
+      }
+    },
+    "probability_valid_n": 1,
+    "brier": 1.3083362782116713e-06,
+    "ece10": 0.000808806614158053,
+    "nll": 0.0008091338746998317,
+    "first_success_latency_s": 2.8285289999998895,
+    "warm_p50_s": null,
+    "warm_p95_s": null,
+    "mean_input_tokens_per_success": 140,
+    "mean_output_tokens_per_success": 0
+  },
+  {
+    "model": "d3.1-nano:2b",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "smoke",
+    "tasks": 1,
+    "recorded": 1,
+    "successful": 1,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 1,
+    "accuracy": 1.0,
+    "ci_wilson_95": [
+      0.20654931437723745,
+      1
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 0,
+        "recorded": 0,
+        "successful": 0,
+        "correct": 0,
+        "accuracy": null
+      },
+      "noul": {
+        "tasks": 1,
+        "recorded": 1,
+        "successful": 1,
+        "correct": 1,
+        "accuracy": 1.0
+      },
+      "score": {
+        "tasks": 0,
+        "recorded": 0,
+        "successful": 0,
+        "correct": 0,
+        "accuracy": null
+      }
+    },
+    "probability_valid_n": 1,
+    "brier": 2.742619351497961e-05,
+    "ece10": 0.0037031198680963495,
+    "nll": 0.003709993390707407,
+    "first_success_latency_s": 2.7036544580000736,
+    "warm_p50_s": null,
+    "warm_p95_s": null,
+    "mean_input_tokens_per_success": 148,
+    "mean_output_tokens_per_success": 0
+  }
+]
