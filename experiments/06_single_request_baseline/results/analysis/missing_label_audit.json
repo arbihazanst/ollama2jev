@@ -1,0 +1,29 @@
+{
+  "qwen3.5:0.8b": {},
+  "qwen3.5:2b": {},
+  "qwen3.5:4b": {},
+  "qwen3.5:9b": {},
+  "qwen3.8:latest": {},
+  "llama3.2:1b": {},
+  "llama3.2:3b": {},
+  "granite4.2:3b": {
+    "incomplete_tasks": 29,
+    "missing_label_instances": 43,
+    "no_observed_matching_token": 43
+  },
+  "granite4.2:8b": {
+    "incomplete_tasks": 82,
+    "missing_label_instances": 210,
+    "no_observed_matching_token": 210
+  },
+  "gemma4:e2b": {
+    "incomplete_tasks": 50,
+    "missing_label_instances": 95,
+    "no_observed_matching_token": 95
+  },
+  "gemma4:e4b": {
+    "incomplete_tasks": 16,
+    "missing_label_instances": 20,
+    "no_observed_matching_token": 20
+  }
+}

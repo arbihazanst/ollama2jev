@@ -1,0 +1,299 @@
+{
+  "qwen3.5:0.8b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.0,
+      "mean_no_rank": 2.0,
+      "mean_p_yes": 0.8020445349992913,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 3507559129
+    }
+  },
+  "qwen3.5:2b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 2.0,
+      "mean_no_rank": 1.0,
+      "mean_p_yes": 0.3583424930243499,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 7397282261
+    }
+  },
+  "qwen3.5:4b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.4015809301852974,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 6490539861
+    }
+  },
+  "qwen3.5:9b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.46329362490429943,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 7962350084
+    }
+  },
+  "qwen3.8:latest": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 3.0,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.34146104612973116,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 24461595569
+    }
+  },
+  "llama3.2:1b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 2.0,
+      "mean_no_rank": 1.0,
+      "mean_p_yes": 0.37195365684021087,
+      "input_tokens": 295,
+      "output_tokens": 2,
+      "total_duration_ns": 15138800283
+    }
+  },
+  "llama3.2:3b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.47337569158342796,
+      "input_tokens": 295,
+      "output_tokens": 2,
+      "total_duration_ns": 10083854842
+    }
+  },
+  "granite4.2:3b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 2.0,
+      "mean_no_rank": 1.0,
+      "mean_p_yes": 0.06528782532327125,
+      "input_tokens": 291,
+      "output_tokens": 2,
+      "total_duration_ns": 5669045691
+    }
+  },
+  "granite4.2:8b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 229,
+      "covered": 229,
+      "coverage_rate": 229,
+      "mean_yes_rank": 229,
+      "mean_no_rank": 229,
+      "mean_p_yes": 229,
+      "input_tokens": 229,
+      "output_tokens": 229,
+      "total_duration_ns": 229
+    },
+    "n_coverage_rates": 229,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 2.0,
+      "mean_no_rank": 1.0,
+      "mean_p_yes": 0.2389450293897794,
+      "input_tokens": 291,
+      "output_tokens": 2,
+      "total_duration_ns": 19939774784
+    }
+  },
+  "gemma4:e2b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.4999242864468046,
+      "input_tokens": 291,
+      "output_tokens": 2,
+      "total_duration_ns": 8049946149
+    }
+  },
+  "gemma4:e4b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.484771322173437,
+      "input_tokens": 291,
+      "output_tokens": 2,
+      "total_duration_ns": 6930545921
+    }
+  }
+}
