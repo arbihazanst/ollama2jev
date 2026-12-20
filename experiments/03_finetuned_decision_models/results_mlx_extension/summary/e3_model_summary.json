@@ -1,0 +1,146 @@
+[
+  {
+    "model": "d1:2b",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "full",
+    "tasks": 231,
+    "recorded": 231,
+    "successful": 231,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 177,
+    "accuracy": 0.7662337662337663,
+    "ci_wilson_95": [
+      0.7075746173766891,
+      0.816182987509903
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 139,
+        "recorded": 139,
+        "successful": 139,
+        "correct": 109,
+        "accuracy": 0.7841726618705036
+      },
+      "noul": {
+        "tasks": 74,
+        "recorded": 74,
+        "successful": 74,
+        "correct": 54,
+        "accuracy": 0.7297297297297297
+      },
+      "score": {
+        "tasks": 18,
+        "recorded": 18,
+        "successful": 18,
+        "correct": 14,
+        "accuracy": 0.7777777777777778
+      }
+    },
+    "probability_valid_n": 231,
+    "brier": 0.2854426773734945,
+    "ece10": 0.07054349442526066,
+    "nll": 0.4892809645238437,
+    "first_success_latency_s": 1.8911547919997247,
+    "warm_p50_s": 0.06320731299820181,
+    "warm_p95_s": 0.7913603838498602,
+    "mean_input_tokens_per_success": 594.2943722943722,
+    "mean_output_tokens_per_success": 0
+  },
+  {
+    "model": "d1-omni:2b",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "full",
+    "tasks": 231,
+    "recorded": 231,
+    "successful": 231,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 173,
+    "accuracy": 0.7489177489177489,
+    "ci_wilson_95": [
+      0.6892360162608874,
+      0.8004560533485278
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 139,
+        "recorded": 139,
+        "successful": 139,
+        "correct": 106,
+        "accuracy": 0.762589928057554
+      },
+      "noul": {
+        "tasks": 74,
+        "recorded": 74,
+        "successful": 74,
+        "correct": 53,
+        "accuracy": 0.7162162162162162
+      },
+      "score": {
+        "tasks": 18,
+        "recorded": 18,
+        "successful": 18,
+        "correct": 14,
+        "accuracy": 0.7777777777777778
+      }
+    },
+    "probability_valid_n": 231,
+    "brier": 0.31636640229187235,
+    "ece10": 0.08133559024558641,
+    "nll": 0.5786767891621794,
+    "first_success_latency_s": 1.6141718330000003,
+    "warm_p50_s": 0.05082368750117894,
+    "warm_p95_s": 0.8143789847506923,
+    "mean_input_tokens_per_success": 594.2943722943722,
+    "mean_output_tokens_per_success": 0
+  },
+  {
+    "model": "autotrust-jev:9b-nvfp4",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "full",
+    "tasks": 231,
+    "recorded": 231,
+    "successful": 213,
+    "invalid": 0,
+    "errors": 18,
+    "correct": 161,
+    "accuracy": 0.696969696969697,
+    "ci_wilson_95": [
+      0.634882047562172,
+      0.7526134162157133
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 139,
+        "recorded": 139,
+        "successful": 139,
+        "correct": 104,
+        "accuracy": 0.7482014388489209
+      },
+      "noul": {
+        "tasks": 74,
+        "recorded": 74,
+        "successful": 74,
+        "correct": 57,
+        "accuracy": 0.7702702702702703
+      },
+      "score": {
+        "tasks": 18,
+        "recorded": 18,
+        "successful": 0,
+        "correct": 0,
+        "accuracy": 0.0
+      }
+    },
+    "probability_valid_n": 213,
+    "brier": 0.29182642882832693,
+    "ece10": 0.08313584726405165,
+    "nll": 0.49817143231268046,
+    "first_success_latency_s": 3.729270499999984,
+    "warm_p50_s": 0.2029893125018134,
+    "warm_p95_s": 4.576927212499137,
+    "mean_input_tokens_per_success": 614.4366197183099,
+    "mean_output_tokens_per_success": 0
+  }
+]
