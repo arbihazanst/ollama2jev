@@ -1,0 +1,50 @@
+[
+  {
+    "model": "nemotron-3.5-decision:8b",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "full",
+    "tasks": 231,
+    "recorded": 133,
+    "successful": 122,
+    "invalid": 0,
+    "errors": 11,
+    "correct": 121,
+    "accuracy": 0.5238095238095238,
+    "ci_wilson_95": [
+      0.45954286201018196,
+      0.587297248995936
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 139,
+        "recorded": 79,
+        "successful": 72,
+        "correct": 71,
+        "accuracy": 0.5107913669064749
+      },
+      "noul": {
+        "tasks": 74,
+        "recorded": 42,
+        "successful": 38,
+        "correct": 38,
+        "accuracy": 0.5135135135135135
+      },
+      "score": {
+        "tasks": 18,
+        "recorded": 12,
+        "successful": 12,
+        "correct": 12,
+        "accuracy": 0.6666666666666666
+      }
+    },
+    "probability_valid_n": 122,
+    "brier": 0.010916565369967239,
+    "ece10": 0.010199847074863417,
+    "nll": 0.017004879715099848,
+    "first_success_latency_s": 6.624222198035568,
+    "warm_p50_s": 0.07473737793043256,
+    "warm_p95_s": 0.08339739195071161,
+    "mean_input_tokens_per_success": 203.0983606557377,
+    "mean_output_tokens_per_success": 0
+  }
+]

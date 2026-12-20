@@ -1,0 +1,2 @@
+NAME                              ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL              
+nemotron-3.5-decision:e3-b8192    055a5df00c9f    12 GB    100% GPU     16384      llamacpp    8 minutes from now    

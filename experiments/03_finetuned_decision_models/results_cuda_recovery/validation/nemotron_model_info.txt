@@ -1,0 +1,19 @@
+  Model
+    architecture        mistral3              
+    parameters          8.5B                  
+    context length      131072                
+    embedding length    4096                  
+    quantization        NVFP4                 
+    template source     gguf_chat_template    
+
+  Capabilities
+    decision    
+
+  Parameters
+    num_batch    8192     
+    num_ctx      16384    
+
+  License
+    OpenMDW License Agreement, version 1.1 (OpenMDW-1.1)    
+    Notice:                                                 
+

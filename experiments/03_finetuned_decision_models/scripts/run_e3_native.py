@@ -40,7 +40,23 @@ MLX_MODELS = (
     "d3.1-nano:2b",
 )
 
-ALL_MODELS = MODELS + MLX_MODELS
+CUDA_MODELS = (
+    "d1-omni:latest",
+    "d1:3b",
+    "d3:2b",
+    "d3:4b",
+    "d3:9b",
+    "nemotron-3.5-decision:e3-b8192",
+)
+
+DIAGNOSTIC_MODELS = (
+    "nemotron-3.5-decision:8b",
+)
+
+ALL_MODELS = (
+    MODELS + MLX_MODELS + CUDA_MODELS + DIAGNOSTIC_MODELS
+)
+
 PROTOCOL = "e3-native-systemone-v1"
 TYPES = {"choice": 139, "noul": 74, "score": 18}
 ROOT = Path(__file__).resolve().parents[3]
@@ -354,11 +370,11 @@ def main():
     args = parser.parse_args()
 
     if (
-        any(m in MLX_MODELS for m in args.models)
+        any(m in MLX_MODELS + CUDA_MODELS + DIAGNOSTIC_MODELS for m in args.models)
         and args.out_dir.resolve() == DEFAULT_OUT.resolve()
     ):
         parser.error(
-            "MLX models require a separate --out-dir"
+            "Extension models require a separate --out-dir"
         )
     if args.timeout <= 0 or args.retries < 0:
         parser.error("--timeout must be >0 and --retries >=0")
@@ -448,6 +464,31 @@ def main():
     # Recompute summaries from recorded data rather than in-memory state.
     summaries = [aggregate_model(model, tasks, result_root, args.smoke) for model in ALL_MODELS
                  if (result_root / "raw" / f"e3_jevbench_{safe_model(model)}_full.jsonl").is_file()]
+    # Separate diagnostic deployments from benchmark checkpoints.
+    diagnostics = [
+        r for r in summaries
+        if r["model"] in DIAGNOSTIC_MODELS
+    ]
+    summaries = [
+        r for r in summaries
+        if r["model"] not in DIAGNOSTIC_MODELS
+    ]
+
+    if diagnostics:
+        diagnostic_out = (
+            result_root / "summary"
+            / "e3_diagnostic_summary.json"
+        )
+        diagnostic_out.parent.mkdir(parents=True, exist_ok=True)
+        diagnostic_out.write_text(
+            json.dumps(
+                diagnostics, indent=2,
+                ensure_ascii=False, allow_nan=False
+            ) + "\n",
+            encoding="utf-8"
+        )
+        print(f"Saved diagnostic summary: {diagnostic_out}", flush=True)
+
     out = result_root / "summary" / "e3_model_summary.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(summaries, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")

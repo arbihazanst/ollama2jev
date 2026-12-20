@@ -1,0 +1,242 @@
+[
+  {
+    "model": "d1-omni:latest",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "full",
+    "tasks": 231,
+    "recorded": 231,
+    "successful": 231,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 133,
+    "accuracy": 0.5757575757575758,
+    "ci_wilson_95": [
+      0.5112959511879015,
+      0.6377407656497468
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 139,
+        "recorded": 139,
+        "successful": 139,
+        "correct": 82,
+        "accuracy": 0.5899280575539568
+      },
+      "noul": {
+        "tasks": 74,
+        "recorded": 74,
+        "successful": 74,
+        "correct": 38,
+        "accuracy": 0.5135135135135135
+      },
+      "score": {
+        "tasks": 18,
+        "recorded": 18,
+        "successful": 18,
+        "correct": 13,
+        "accuracy": 0.7222222222222222
+      }
+    },
+    "probability_valid_n": 231,
+    "brier": 0.5272002659801475,
+    "ece10": 0.1421985927262697,
+    "nll": 0.982158923219174,
+    "first_success_latency_s": 5.380475898040459,
+    "warm_p50_s": 0.01620068959891796,
+    "warm_p95_s": 0.08760900758206844,
+    "mean_input_tokens_per_success": 604.6580086580086,
+    "mean_output_tokens_per_success": 0
+  },
+  {
+    "model": "d1:3b",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "full",
+    "tasks": 231,
+    "recorded": 231,
+    "successful": 231,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 173,
+    "accuracy": 0.7489177489177489,
+    "ci_wilson_95": [
+      0.6892360162608874,
+      0.8004560533485278
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 139,
+        "recorded": 139,
+        "successful": 139,
+        "correct": 110,
+        "accuracy": 0.7913669064748201
+      },
+      "noul": {
+        "tasks": 74,
+        "recorded": 74,
+        "successful": 74,
+        "correct": 50,
+        "accuracy": 0.6756756756756757
+      },
+      "score": {
+        "tasks": 18,
+        "recorded": 18,
+        "successful": 18,
+        "correct": 13,
+        "accuracy": 0.7222222222222222
+      }
+    },
+    "probability_valid_n": 231,
+    "brier": 0.34919984800647824,
+    "ece10": 0.1086024042104547,
+    "nll": 0.6121787194087239,
+    "first_success_latency_s": 5.351999293081462,
+    "warm_p50_s": 0.018737887032330036,
+    "warm_p95_s": 0.19737914333818474,
+    "mean_input_tokens_per_success": 592.2943722943722,
+    "mean_output_tokens_per_success": 0
+  },
+  {
+    "model": "d3:2b",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "full",
+    "tasks": 231,
+    "recorded": 231,
+    "successful": 231,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 174,
+    "accuracy": 0.7532467532467533,
+    "ci_wilson_95": [
+      0.6938095945211326,
+      0.8043988589075769
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 139,
+        "recorded": 139,
+        "successful": 139,
+        "correct": 105,
+        "accuracy": 0.7553956834532374
+      },
+      "noul": {
+        "tasks": 74,
+        "recorded": 74,
+        "successful": 74,
+        "correct": 55,
+        "accuracy": 0.7432432432432432
+      },
+      "score": {
+        "tasks": 18,
+        "recorded": 18,
+        "successful": 18,
+        "correct": 14,
+        "accuracy": 0.7777777777777778
+      }
+    },
+    "probability_valid_n": 231,
+    "brier": 0.3290545610847534,
+    "ece10": 0.1183793371243864,
+    "nll": 0.6050108872054152,
+    "first_success_latency_s": 4.149158214917406,
+    "warm_p50_s": 0.027479172917082906,
+    "warm_p95_s": 0.18580658963182942,
+    "mean_input_tokens_per_success": 676.6233766233767,
+    "mean_output_tokens_per_success": 0
+  },
+  {
+    "model": "d3:4b",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "full",
+    "tasks": 231,
+    "recorded": 231,
+    "successful": 231,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 189,
+    "accuracy": 0.8181818181818182,
+    "ci_wilson_95": [
+      0.7633740685126255,
+      0.8625801422054967
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 139,
+        "recorded": 139,
+        "successful": 139,
+        "correct": 114,
+        "accuracy": 0.8201438848920863
+      },
+      "noul": {
+        "tasks": 74,
+        "recorded": 74,
+        "successful": 74,
+        "correct": 61,
+        "accuracy": 0.8243243243243243
+      },
+      "score": {
+        "tasks": 18,
+        "recorded": 18,
+        "successful": 18,
+        "correct": 14,
+        "accuracy": 0.7777777777777778
+      }
+    },
+    "probability_valid_n": 231,
+    "brier": 0.24140623242923845,
+    "ece10": 0.07822988644565185,
+    "nll": 0.4183358872905349,
+    "first_success_latency_s": 5.890365605941042,
+    "warm_p50_s": 0.04496608953922987,
+    "warm_p95_s": 0.3374022000585682,
+    "mean_input_tokens_per_success": 676.6233766233767,
+    "mean_output_tokens_per_success": 0
+  },
+  {
+    "model": "d3:9b",
+    "protocol": "e3-native-systemone-v1",
+    "mode": "full",
+    "tasks": 231,
+    "recorded": 231,
+    "successful": 231,
+    "invalid": 0,
+    "errors": 0,
+    "correct": 191,
+    "accuracy": 0.8268398268398268,
+    "ci_wilson_95": [
+      0.772804635538447,
+      0.8701823428182636
+    ],
+    "by_type": {
+      "choice": {
+        "tasks": 139,
+        "recorded": 139,
+        "successful": 139,
+        "correct": 116,
+        "accuracy": 0.8345323741007195
+      },
+      "noul": {
+        "tasks": 74,
+        "recorded": 74,
+        "successful": 74,
+        "correct": 61,
+        "accuracy": 0.8243243243243243
+      },
+      "score": {
+        "tasks": 18,
+        "recorded": 18,
+        "successful": 18,
+        "correct": 14,
+        "accuracy": 0.7777777777777778
+      }
+    },
+    "probability_valid_n": 231,
+    "brier": 0.21352518246660357,
+    "ece10": 0.07208623340217767,
+    "nll": 0.35921341197827417,
+    "first_success_latency_s": 7.116756818024442,
+    "warm_p50_s": 0.05742394446860999,
+    "warm_p95_s": 0.5165930536808446,
+    "mean_input_tokens_per_success": 676.6233766233767,
+    "mean_output_tokens_per_success": 0
+  }
+]

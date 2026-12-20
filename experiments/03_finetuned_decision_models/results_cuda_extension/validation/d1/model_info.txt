@@ -1,0 +1,22 @@
+  Model
+    architecture        lfm2                  
+    parameters          2.7B                  
+    context length      32768                 
+    embedding length    2048                  
+    quantization        Q8_0                  
+    requires            0.40.4                
+    template source     gguf_chat_template    
+
+  Capabilities
+    decision    
+    vision      
+
+  Projector
+    architecture        clip       
+    parameters          426.29M    
+    embedding length    1152       
+    dimensions          2048       
+
+  Parameters
+    num_ctx    16384    
+

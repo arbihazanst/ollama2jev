@@ -1,0 +1,29 @@
+  Model
+    architecture        qwen35      
+    parameters          9.0B        
+    context length      262144      
+    embedding length    4096        
+    quantization        Q8_0        
+    requires            0.40.9      
+    renderer            d3          
+    template source     renderer    
+
+  Capabilities
+    decision    
+    vision      
+
+  Projector
+    architecture        clip       
+    parameters          456.01M    
+    embedding length    1152       
+    dimensions          4096       
+
+  Parameters
+    num_batch    4096    
+    num_ctx      4096    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+

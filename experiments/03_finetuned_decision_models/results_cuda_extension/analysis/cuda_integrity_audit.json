@@ -1,0 +1,104 @@
+[
+  {
+    "model": "d1:3b",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "task_set_matches": true,
+    "status": {
+      "ok": 231
+    },
+    "correct": 173,
+    "accuracy": 0.7489177489177489,
+    "request_hashes_verified": 231,
+    "max_input_tokens": 3685,
+    "mean_input_tokens": 592.2943722943722,
+    "inputs_above_512": 56,
+    "inputs_at_or_above_4096": 0,
+    "passed": true
+  },
+  {
+    "model": "d1-omni:latest",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "task_set_matches": true,
+    "status": {
+      "ok": 231
+    },
+    "correct": 133,
+    "accuracy": 0.5757575757575758,
+    "request_hashes_verified": 231,
+    "max_input_tokens": 3874,
+    "mean_input_tokens": 604.6580086580086,
+    "inputs_above_512": 59,
+    "inputs_at_or_above_4096": 0,
+    "passed": true
+  },
+  {
+    "model": "d3:2b",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "task_set_matches": true,
+    "status": {
+      "ok": 231
+    },
+    "correct": 174,
+    "accuracy": 0.7532467532467533,
+    "request_hashes_verified": 231,
+    "max_input_tokens": 3970,
+    "mean_input_tokens": 676.6233766233767,
+    "inputs_above_512": 67,
+    "inputs_at_or_above_4096": 0,
+    "passed": true
+  },
+  {
+    "model": "d3:4b",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "task_set_matches": true,
+    "status": {
+      "ok": 231
+    },
+    "correct": 189,
+    "accuracy": 0.8181818181818182,
+    "request_hashes_verified": 231,
+    "max_input_tokens": 3970,
+    "mean_input_tokens": 676.6233766233767,
+    "inputs_above_512": 67,
+    "inputs_at_or_above_4096": 0,
+    "passed": true
+  },
+  {
+    "model": "d3:9b",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "task_set_matches": true,
+    "status": {
+      "ok": 231
+    },
+    "correct": 191,
+    "accuracy": 0.8268398268398268,
+    "request_hashes_verified": 231,
+    "max_input_tokens": 3970,
+    "mean_input_tokens": 676.6233766233767,
+    "inputs_above_512": 67,
+    "inputs_at_or_above_4096": 0,
+    "passed": true
+  },
+  {
+    "model": "nemotron-3.5-decision:e3-b8192",
+    "raw_rows": 231,
+    "unique_tasks": 231,
+    "task_set_matches": true,
+    "status": {
+      "ok": 231
+    },
+    "correct": 210,
+    "accuracy": 0.9090909090909091,
+    "request_hashes_verified": 231,
+    "max_input_tokens": 4260,
+    "mean_input_tokens": 746.060606060606,
+    "inputs_above_512": 69,
+    "inputs_at_or_above_4096": 1,
+    "passed": true
+  }
+]

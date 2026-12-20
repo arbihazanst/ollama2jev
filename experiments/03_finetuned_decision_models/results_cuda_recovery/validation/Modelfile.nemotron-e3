@@ -1,0 +1,4 @@
+FROM nemotron-3.5-decision:8b
+
+PARAMETER num_ctx 16384
+PARAMETER num_batch 8192

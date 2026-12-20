@@ -1,0 +1,284 @@
+[
+  {
+    "id": "hard-opus-a-long_policy-01",
+    "reference_input_tokens": 4260,
+    "request_sha256": "fb90961a7adf4654b87c3dbef03ba98afdde8a56156ba582ce8274fc4b51e72f",
+    "http_status": 200,
+    "input_tokens": 3685,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "choice",
+          "choice": "pay_subject_to_15000_sublimit",
+          "probabilities": {
+            "deny_repeated_seepage": 0.024445010084449197,
+            "deny_vacancy_exclusion": 0.12163388263955925,
+            "pay_full_estimate_less_deductible": 0.05278088227939613,
+            "pay_subject_to_10000_sublimit": 0.08890535589100428,
+            "pay_subject_to_15000_sublimit": 0.7122348691055911
+          },
+          "confidence": 0.6402935863819889
+        }
+      },
+      "usage": {
+        "input_tokens": 3685,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.31148320413194597
+  },
+  {
+    "id": "hard-opus-c-long_policy-10",
+    "reference_input_tokens": 3827,
+    "request_sha256": "b7b766941a28001edf33cc85fc269017ac7e53a59a05b22343a81a5938606346",
+    "http_status": 200,
+    "input_tokens": 3294,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "choice",
+          "choice": "repair_or_replace_only",
+          "probabilities": {
+            "credit_minus_restocking_fee": 0.14126198432833945,
+            "full_credit": 0.4035693804340953,
+            "reject_return": 0.04854028954356266,
+            "repair_or_replace_only": 0.4066283456940026
+          },
+          "confidence": 0.2088377942586701
+        }
+      },
+      "usage": {
+        "input_tokens": 3294,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.23494024807587266
+  },
+  {
+    "id": "hard-opus-c-long_policy-02",
+    "reference_input_tokens": 3797,
+    "request_sha256": "31ee8afbf59095e7ce5e8a78ff7afa98a2e8e0ccfe1192a14996a9804564fd8f",
+    "http_status": 200,
+    "input_tokens": 3264,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "choice",
+          "choice": "erase_but_retain_transaction_records",
+          "probabilities": {
+            "erase_all": 0.011032910711239423,
+            "erase_but_retain_transaction_records": 0.5387919461796983,
+            "erase_marketing_only": 0.00880127996808049,
+            "reject_unverified_request": 0.014877046662690838,
+            "restrict_all_pending_legal_hold": 0.42649681647829113
+          },
+          "confidence": 0.4234899327246228
+        }
+      },
+      "usage": {
+        "input_tokens": 3264,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.2301213201135397
+  },
+  {
+    "id": "hard-opus-c-long_policy-03",
+    "reference_input_tokens": 3756,
+    "request_sha256": "69cc066fb30a7317f9008c31280170b86a0d9dd80de2541271a3c97ed31de52f",
+    "http_status": 200,
+    "input_tokens": 3279,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "choice",
+          "choice": "eur_400",
+          "probabilities": {
+            "eur_0": 0.21141755833155007,
+            "eur_150": 0.09302767383642194,
+            "eur_200": 0.15567455786485596,
+            "eur_300": 0.2203476382144942,
+            "eur_400": 0.22453873165175842,
+            "eur_600": 0.09499384010091927
+          },
+          "confidence": 0.06944647798211011
+        }
+      },
+      "usage": {
+        "input_tokens": 3279,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.23292794986627996
+  },
+  {
+    "id": "hard-opus-c-long_policy-11",
+    "reference_input_tokens": 3591,
+    "request_sha256": "764c2e0c4af968d90e8930368b2151e7e09c6549ec778458371b2fd4b33f81f5",
+    "http_status": 200,
+    "input_tokens": 3159,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "noul",
+          "noul": 0.6376502026125462
+        }
+      },
+      "usage": {
+        "input_tokens": 3159,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.22686111903749406
+  },
+  {
+    "id": "hard-opus-c-long_policy-05",
+    "reference_input_tokens": 3503,
+    "request_sha256": "9c87891078c439b5ab66612f351e3fd9fa024fac83985a8f11980c0fae36b0c2",
+    "http_status": 200,
+    "input_tokens": 3105,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "score",
+          "score": 0.3566642531753733,
+          "legend": {
+            "0": "Compliant: Named Users do not exceed Licences held on the Measurement Date",
+            "1": "Shortfall of 1 to 5 Licences",
+            "2": "Shortfall of 6 to 15 Licences",
+            "3": "Shortfall of more than 15 Licences"
+          },
+          "probabilities": {
+            "0": 0.7562679709551813,
+            "1": 0.1463401923084396,
+            "2": 0.08185144934220377,
+            "3": 0.015540387394175395
+          },
+          "confidence": 0.6433357468246267
+        }
+      },
+      "usage": {
+        "input_tokens": 3105,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.22824094002135098
+  },
+  {
+    "id": "hard-opus-c-long_policy-08",
+    "reference_input_tokens": 3499,
+    "request_sha256": "4b630c11c9e3a29b6afd45cf88f53a8c921672f37ec22675d62aee043e82017e",
+    "http_status": 200,
+    "input_tokens": 3055,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "score",
+          "score": 1.7702640392004751,
+          "legend": {
+            "0": "SEV-4 (lowest)",
+            "1": "SEV-3",
+            "2": "SEV-2",
+            "3": "SEV-1 (highest)"
+          },
+          "probabilities": {
+            "0": 0.023768851816604323,
+            "1": 0.30274550640613157,
+            "2": 0.5529383925374488,
+            "3": 0.12054724923981532
+          },
+          "confidence": 0.5291695407208445
+        }
+      },
+      "usage": {
+        "input_tokens": 3055,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.21711976104415953
+  },
+  {
+    "id": "hard-opus-c-long_policy-04",
+    "reference_input_tokens": 3465,
+    "request_sha256": "7f90885ba6f6c135cc4b9e9c2e93d4ef9cc163394f32a3131203f54ed790d1e5",
+    "http_status": 200,
+    "input_tokens": 3052,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "noul",
+          "noul": 0.7680736738683126
+        }
+      },
+      "usage": {
+        "input_tokens": 3052,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.21439763507805765
+  },
+  {
+    "id": "hard-opus-b-multi_hop-03",
+    "reference_input_tokens": 3210,
+    "request_sha256": "3ce6c9bda793a4d8b05e731810db3d5bfc2dade0232adf1815de5f6753c26555",
+    "http_status": 200,
+    "input_tokens": 2600,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "choice",
+          "choice": "tier2_department_head",
+          "probabilities": {
+            "tier1_team_lead": 0.1797827134877359,
+            "tier2_department_head": 0.5250742439291618,
+            "tier3_cfo": 0.22780696450953372,
+            "tier4_board": 0.0673360780735686
+          },
+          "confidence": 0.3667656585722157
+        }
+      },
+      "usage": {
+        "input_tokens": 2600,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.1887465720064938
+  },
+  {
+    "id": "hard-sol-b-long_policy-01",
+    "reference_input_tokens": 2917,
+    "request_sha256": "d90133b41ff185b88e18dccc8d1e5544ab6b3bae85cb8b50ac4574d758f61730",
+    "http_status": 200,
+    "input_tokens": 2745,
+    "response": {
+      "model": "d1:3b",
+      "answers": {
+        "decision": {
+          "type": "choice",
+          "choice": "reject_entire_claim",
+          "probabilities": {
+            "approve_all": 0.2738794264554501,
+            "approve_lodging_only": 0.31234790051744277,
+            "approve_meals_only": 0.06326836826244991,
+            "reject_entire_claim": 0.3505043047646571
+          },
+          "confidence": 0.13400573968620946
+        }
+      },
+      "usage": {
+        "input_tokens": 2745,
+        "output_tokens": 0
+      }
+    },
+    "latency_s": 0.19921332993544638
+  }
+]
