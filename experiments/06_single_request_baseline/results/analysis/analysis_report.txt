@@ -1,0 +1,553 @@
+===== INTEGRITY AUDIT =====
+Z0 qwen3.5:0.8b 231 records OK
+Z1 qwen3.5:0.8b 231 records OK
+Z5 qwen3.5:0.8b 231 records OK
+Z0 qwen3.5:2b 231 records OK
+Z1 qwen3.5:2b 231 records OK
+Z5 qwen3.5:2b 231 records OK
+Z0 qwen3.5:4b 231 records OK
+Z1 qwen3.5:4b 231 records OK
+Z5 qwen3.5:4b 231 records OK
+Z0 qwen3.5:9b 231 records OK
+Z1 qwen3.5:9b 231 records OK
+Z5 qwen3.5:9b 231 records OK
+Z0 qwen3.8:latest 231 records OK
+Z1 qwen3.8:latest 231 records OK
+Z5 qwen3.8:latest 231 records OK
+Z0 llama3.2:1b 231 records OK
+Z1 llama3.2:1b 231 records OK
+Z5 llama3.2:1b 231 records OK
+Z0 llama3.2:3b 231 records OK
+Z1 llama3.2:3b 231 records OK
+Z5 llama3.2:3b 231 records OK
+Z0 granite4.2:3b 231 records OK
+Z1 granite4.2:3b 231 records OK
+Z5 granite4.2:3b 231 records OK
+Z0 granite4.2:8b 231 records OK
+Z1 granite4.2:8b 231 records OK
+Z5 granite4.2:8b 231 records OK
+Z0 gemma4:e2b 231 records OK
+Z1 gemma4:e2b 231 records OK
+Z5 gemma4:e2b 231 records OK
+Z0 gemma4:e4b 231 records OK
+Z1 gemma4:e4b 231 records OK
+Z5 gemma4:e4b 231 records OK
+PASS: 7,623 matched records
+Analyzed qwen3.5:0.8b
+Analyzed qwen3.5:2b
+Analyzed qwen3.5:4b
+Analyzed qwen3.5:9b
+Analyzed qwen3.8:latest
+Analyzed llama3.2:1b
+Analyzed llama3.2:3b
+Analyzed granite4.2:3b
+Analyzed granite4.2:8b
+Analyzed gemma4:e2b
+Analyzed gemma4:e4b
+
+===== OVERALL METRICS =====
+{
+  "Z0": {
+    "n": 2541,
+    "correct": 1726,
+    "coverage": 0.9905548996458088,
+    "strict_accuracy": 0.6792601338055884
+  },
+  "Z1": {
+    "n": 2541,
+    "correct": 1673,
+    "coverage": 0.9992129083038174,
+    "strict_accuracy": 0.6584022038567493,
+    "n_probability": 2539,
+    "brier": 0.4759649141652267,
+    "nll": 0.9091204037985684,
+    "ece10": 0.09040533645629356
+  },
+  "Z5": {
+    "n": 2541,
+    "correct": 1570,
+    "coverage": 0.9303423848878394,
+    "strict_accuracy": 0.6178669815033452,
+    "n_probability": 2364,
+    "brier": 0.4849964391550869,
+    "nll": 1.1420091770981364,
+    "ece10": 0.15554288732665067
+  }
+}
+
+===== POOLED COMMON-CASE CALIBRATION =====
+{
+  "Z1": {
+    "n_probability": 2364,
+    "brier": 0.4959182780653634,
+    "nll": 0.9444320598289507,
+    "ece10": 0.08941907246164493,
+    "accuracy": 0.6408629441624365,
+    "aurc": 0.21458513356457895
+  },
+  "Z5": {
+    "n_probability": 2364,
+    "brier": 0.4849964391550869,
+    "nll": 1.1420091770981364,
+    "ece10": 0.15554288732665067,
+    "accuracy": 0.6641285956006768,
+    "aurc": 0.1821211567233108
+  }
+}
+
+===== PAIRED FAMILY BOOTSTRAP =====
+{
+  "all": {
+    "n": 2541,
+    "clusters": 18,
+    "replicates": 10000,
+    "difference": 0.04053522235340417,
+    "ci95_lower": -0.0033849129593810446,
+    "ci95_upper": 0.08304853041695147
+  },
+  "common": {
+    "n": 2364,
+    "clusters": 18,
+    "replicates": 10000,
+    "difference": -0.023265651438240272,
+    "ci95_lower": -0.045863309352517985,
+    "ci95_upper": -0.0025549310168625446
+  }
+}
+
+===== MISSING-LABEL AUDIT =====
+{
+  "qwen3.5:0.8b": {},
+  "qwen3.5:2b": {},
+  "qwen3.5:4b": {},
+  "qwen3.5:9b": {},
+  "qwen3.8:latest": {},
+  "llama3.2:1b": {},
+  "llama3.2:3b": {},
+  "granite4.2:3b": {
+    "incomplete_tasks": 29,
+    "missing_label_instances": 43,
+    "no_observed_matching_token": 43
+  },
+  "granite4.2:8b": {
+    "incomplete_tasks": 82,
+    "missing_label_instances": 210,
+    "no_observed_matching_token": 210
+  },
+  "gemma4:e2b": {
+    "incomplete_tasks": 50,
+    "missing_label_instances": 95,
+    "no_observed_matching_token": 95
+  },
+  "gemma4:e4b": {
+    "incomplete_tasks": 16,
+    "missing_label_instances": 20,
+    "no_observed_matching_token": 20
+  }
+}
+
+===== Z1 BINARY COVERAGE DIAGNOSTICS =====
+{
+  "qwen3.5:0.8b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.0,
+      "mean_no_rank": 2.0,
+      "mean_p_yes": 0.8020445349992913,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 3507559129
+    }
+  },
+  "qwen3.5:2b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 2.0,
+      "mean_no_rank": 1.0,
+      "mean_p_yes": 0.3583424930243499,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 7397282261
+    }
+  },
+  "qwen3.5:4b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.4015809301852974,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 6490539861
+    }
+  },
+  "qwen3.5:9b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.46329362490429943,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 7962350084
+    }
+  },
+  "qwen3.8:latest": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 3.0,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.34146104612973116,
+      "input_tokens": 297,
+      "output_tokens": 2,
+      "total_duration_ns": 24461595569
+    }
+  },
+  "llama3.2:1b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 2.0,
+      "mean_no_rank": 1.0,
+      "mean_p_yes": 0.37195365684021087,
+      "input_tokens": 295,
+      "output_tokens": 2,
+      "total_duration_ns": 15138800283
+    }
+  },
+  "llama3.2:3b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.47337569158342796,
+      "input_tokens": 295,
+      "output_tokens": 2,
+      "total_duration_ns": 10083854842
+    }
+  },
+  "granite4.2:3b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 2.0,
+      "mean_no_rank": 1.0,
+      "mean_p_yes": 0.06528782532327125,
+      "input_tokens": 291,
+      "output_tokens": 2,
+      "total_duration_ns": 5669045691
+    }
+  },
+  "granite4.2:8b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 229,
+      "covered": 229,
+      "coverage_rate": 229,
+      "mean_yes_rank": 229,
+      "mean_no_rank": 229,
+      "mean_p_yes": 229,
+      "input_tokens": 229,
+      "output_tokens": 229,
+      "total_duration_ns": 229
+    },
+    "n_coverage_rates": 229,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 2.0,
+      "mean_no_rank": 1.0,
+      "mean_p_yes": 0.2389450293897794,
+      "input_tokens": 291,
+      "output_tokens": 2,
+      "total_duration_ns": 19939774784
+    }
+  },
+  "gemma4:e2b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.4999242864468046,
+      "input_tokens": 291,
+      "output_tokens": 2,
+      "total_duration_ns": 8049946149
+    }
+  },
+  "gemma4:e4b": {
+    "diagnostic_summary_fields": {
+      "candidate_evaluations": 231,
+      "covered": 231,
+      "coverage_rate": 231,
+      "mean_yes_rank": 231,
+      "mean_no_rank": 231,
+      "mean_p_yes": 231,
+      "input_tokens": 231,
+      "output_tokens": 231,
+      "total_duration_ns": 231
+    },
+    "n_coverage_rates": 231,
+    "mean_binary_coverage_rate": 1.0,
+    "records_below_full_binary_coverage": 0,
+    "example_summary": {
+      "candidate_evaluations": 2,
+      "covered": 2,
+      "coverage_rate": 1.0,
+      "mean_yes_rank": 1.5,
+      "mean_no_rank": 1.5,
+      "mean_p_yes": 0.484771322173437,
+      "input_tokens": 291,
+      "output_tokens": 2,
+      "total_duration_ns": 6930545921
+    }
+  }
+}
+
+===== HOLM-SIGNIFICANT COMPARISONS =====
+[
+  {
+    "model": "qwen3.5:9b",
+    "contrast": "Z1-Z5",
+    "n": 231,
+    "a_wins": 6,
+    "b_wins": 29,
+    "accuracy_difference": -0.09956709956709957,
+    "p_raw": 0.0001168418675661087,
+    "p_holm": 0.001168418675661087,
+    "significant_05": true
+  },
+  {
+    "model": "qwen3.5:9b",
+    "contrast": "Z1-Z5-common",
+    "n": 231,
+    "a_wins": 6,
+    "b_wins": 29,
+    "accuracy_difference": -0.09956709956709957,
+    "p_raw": 0.0001168418675661087,
+    "p_holm": 0.0012852605432271957,
+    "significant_05": true
+  },
+  {
+    "model": "qwen3.8:latest",
+    "contrast": "Z0-Z1",
+    "n": 231,
+    "a_wins": 9,
+    "b_wins": 28,
+    "accuracy_difference": -0.08225108225108226,
+    "p_raw": 0.0025632079923525453,
+    "p_holm": 0.02743309736251831,
+    "significant_05": true
+  },
+  {
+    "model": "granite4.2:8b",
+    "contrast": "Z0-Z5",
+    "n": 231,
+    "a_wins": 85,
+    "b_wins": 14,
+    "accuracy_difference": 0.30735930735930733,
+    "p_raw": 1.4279916347173858e-13,
+    "p_holm": 1.5707907981891244e-12,
+    "significant_05": true
+  },
+  {
+    "model": "granite4.2:8b",
+    "contrast": "Z1-Z5",
+    "n": 231,
+    "a_wins": 79,
+    "b_wins": 29,
+    "accuracy_difference": 0.21645021645021645,
+    "p_raw": 1.5969470643854734e-06,
+    "p_holm": 1.7566417708240207e-05,
+    "significant_05": true
+  },
+  {
+    "model": "gemma4:e2b",
+    "contrast": "Z0-Z5",
+    "n": 231,
+    "a_wins": 63,
+    "b_wins": 14,
+    "accuracy_difference": 0.21212121212121213,
+    "p_raw": 1.414072408794608e-08,
+    "p_holm": 1.414072408794608e-07,
+    "significant_05": true
+  },
+  {
+    "model": "gemma4:e2b",
+    "contrast": "Z1-Z5",
+    "n": 231,
+    "a_wins": 66,
+    "b_wins": 30,
+    "accuracy_difference": 0.15584415584415584,
+    "p_raw": 0.00030559732759326285,
+    "p_holm": 0.0027503759483393656,
+    "significant_05": true
+  },
+  {
+    "model": "gemma4:e4b",
+    "contrast": "Z0-Z1",
+    "n": 231,
+    "a_wins": 21,
+    "b_wins": 5,
+    "accuracy_difference": 0.06926406926406926,
+    "p_raw": 0.002493917942047119,
+    "p_holm": 0.02743309736251831,
+    "significant_05": true
+  },
+  {
+    "model": "gemma4:e4b",
+    "contrast": "Z0-Z5",
+    "n": 231,
+    "a_wins": 23,
+    "b_wins": 6,
+    "accuracy_difference": 0.0735930735930736,
+    "p_raw": 0.002315700054168701,
+    "p_holm": 0.02084130048751831,
+    "significant_05": true
+  }
+]
+
+ANALYSIS COMPLETED: /home/arbi/ollama2jev/experiments/06_single_request_baseline/results/analysis

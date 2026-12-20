@@ -1,0 +1,2225 @@
+{
+  "qwen3.5:0.8b": [],
+  "qwen3.5:2b": [],
+  "qwen3.5:4b": [],
+  "qwen3.5:9b": [],
+  "qwen3.8:latest": [],
+  "llama3.2:1b": [],
+  "llama3.2:3b": [],
+  "granite4.2:3b": [
+    {
+      "id": "original-intent-02-1",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-intent-02-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-intent-03-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-05-0",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-intent-05-1",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-intent-05-1",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-routing-01-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-routing-01-0",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-routing-01-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-routing-02-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-0",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-03-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-0",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-04-0",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-routing-04-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-01",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-01",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-04",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-04",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-04",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-06",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-06",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-08",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-09",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-11",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-11",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-fact-08",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-fact-10",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-02",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-06",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-08",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-03",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-07",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    }
+  ],
+  "granite4.2:8b": [
+    {
+      "id": "original-policy-02-0",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-intent-01-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-intent-02-1",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-intent-02-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-intent-02-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-intent-03-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-03-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-03-0",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-03-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-03-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-03-1",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-04-0",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-intent-04-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-intent-04-0",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-intent-04-1",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-intent-05-0",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-intent-05-0",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-intent-06-0",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-intent-06-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-intent-06-1",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-intent-06-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-intent-06-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-ordinal-01-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-ordinal-01-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-ordinal-01-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-ordinal-01-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-ordinal-04-0",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-ordinal-04-0",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-ordinal-04-1",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-ordinal-04-1",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-ordinal-05-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-ordinal-05-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-ordinal-05-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-extraction-01-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-extraction-02-1",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-02-1",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-03-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-extraction-04-0",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-extraction-04-0",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-extraction-04-1",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-extraction-04-1",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-extraction-05-0",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-05-0",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-05-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-05-1",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-05-1",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-05-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-06-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-extraction-06-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-01-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "original-routing-02-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-0",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-0",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-1",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-03-0",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-0",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-0",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-04-0",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-routing-04-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-00",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-00",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-00",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-00",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-01",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-01",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-01",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-03",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-03",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-03",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-03",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-04",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-04",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-04",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-04",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-05",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-05",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-05",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-06",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-06",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-06",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-06",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-08",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-08",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-08",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-08",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-09",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-09",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-09",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-09",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-10",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-10",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-10",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-10",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-11",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-11",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-11",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-11",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-00",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-00",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-00",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-01",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-01",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-01",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-02",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-02",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-02",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-03",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-04",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-04",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-05",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-06",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-06",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-07",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-07",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-07",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-08",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-08",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-08",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-08",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-09",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-09",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-09",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-10",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-10",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-10",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-11",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-11",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-11",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-01",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-01",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-01",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-01",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-02",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-02",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-02",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-03",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-03",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-03",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-03",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-04",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-tool_selection-04",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-tool_selection-05",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-05",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-05",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-05",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-06",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-06",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-06",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-06",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-07",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-07",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-07",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-07",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-08",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-tool_selection-08",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-tool_selection-08",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-10",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-10",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-10",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-10",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-11",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-tool_selection-11",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-tool_selection-11",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "hard-opus-a-long_policy-04",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "hard-opus-b-ambiguous-10",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "hard-opus-b-ambiguous-10",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "hard-opus-b-multi_hop-03",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "hard-opus-b-probability-06",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "hard-opus-b-tradeoff-07",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "hard-opus-b-tradeoff-07",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "hard-opus-b-tradeoff-12",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "hard-opus-c-temporal_numeric-04",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-01",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-01",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-01",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-02",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-02",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-02",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-03",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-07",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-07",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-07",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-09",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "hard-sol-b-temporal_numeric-02",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "hard-sol-c-multi_hop-13",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    }
+  ],
+  "gemma4:e2b": [
+    {
+      "id": "original-policy-01-0",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-03-0",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-03-1",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-03-1",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-ordinal-04-0",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-ordinal-04-1",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-02-1",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-extraction-03-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-extraction-04-0",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-extraction-04-0",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-extraction-04-1",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-extraction-04-1",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-extraction-04-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "original-extraction-05-0",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-00",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-01",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-01",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-01",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-03",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-03",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-03",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-03",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-05",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-06",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-06",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-06",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-07",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-intent-08",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-intent-09",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-10",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-10",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-10",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-intent-11",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-11",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-11",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-fact-01",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-fact-03",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-fact-09",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-fact-11",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-00",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-01",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-02",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-04",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-05",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-05",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-06",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-07",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-07",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-extraction-08",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-08",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-08",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-extraction-11",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-01",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-01",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-01",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-02",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-02",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-03",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-03",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-04",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-tool_selection-05",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-05",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-06",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-06",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-06",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "easy-tool_selection-07",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-07",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-07",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-08",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-10",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-10",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-11",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "E"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-01",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-02",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-02",
+      "label": "B",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-02",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "hard-sol-b-routing_hard-09",
+      "label": "A",
+      "category": "no_observed_matching_token",
+      "generated_text": "D"
+    }
+  ],
+  "gemma4:e4b": [
+    {
+      "id": "original-intent-03-0",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-intent-03-1",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-02-0",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-02-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "original-routing-03-0",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-0",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "original-routing-03-1",
+      "label": "F",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-01",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-intent-02",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-intent-04",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-extraction-09",
+      "label": "C",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-09",
+      "label": "D",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-extraction-09",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-00",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-02",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-03",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "A"
+    },
+    {
+      "id": "easy-tool_selection-05",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    },
+    {
+      "id": "easy-tool_selection-09",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "C"
+    },
+    {
+      "id": "easy-tool_selection-10",
+      "label": "E",
+      "category": "no_observed_matching_token",
+      "generated_text": "B"
+    }
+  ]
+}
