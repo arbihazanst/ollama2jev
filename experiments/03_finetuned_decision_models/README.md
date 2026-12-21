@@ -1,6 +1,6 @@
 # E3 — Fine-tuned System-One decision models
 
-**Status: COMPLETE (verified 2026-10-18).** Six native decision models were evaluated through Ollama's `/v1/systemone` interface, each on **231 public JevBench tasks**, with predeclared paired comparisons against general-purpose E1 models.
+**Original E3-A cohort: COMPLETE (verified 2026-10-18).** In the original E3-A cohort, six native decision models were evaluated through Ollama's `/v1/systemone` interface, each on **231 public JevBench tasks**, with predeclared paired comparisons against general-purpose E1 models.
 
 ## Final benchmark
 
@@ -19,7 +19,7 @@ After Holm correction across six planned pairs, Nimble v3 9B and Clef Flash 9B h
 
 ## Protocol
 
-The native endpoint receives one named `decision` question per request, preserving state, instructions, criteria, type, and candidate order. Choice uses the native chosen option checked against probabilities; Noul thresholds at 0.5; Score uses **argmax rubric level** rather than rounded expectation. Accuracy includes any invalid/errors in the full denominator, while calibration statistics use valid probability distributions.
+For the original E3-A evaluation, the native endpoint receives one named `decision` question per request, preserving state, instructions, criteria, type, and candidate order. Choice uses the native chosen option checked against probabilities; Noul thresholds at 0.5; Score uses **argmax rubric level** rather than rounded expectation. Accuracy includes any invalid/errors in the full denominator, while calibration statistics use valid probability distributions.
 
 ## Artifacts
 
@@ -49,51 +49,84 @@ python -u experiments/03_finetuned_decision_models/scripts/run_e3_native.py --ti
 
 <!-- E3-EXPANSION-START -->
 
-## E3 benchmark expansion
+## Expanded native decision benchmark
 
-The native System-One benchmark was expanded
-on December 20, 2026.
+**Status: COMPLETE.**
 
-| Cohort | Checkpoints | Evaluations | Status |
-|---|---:|---:|---|
-| E1: General-purpose LLMs | 11 | 2,541 | Complete |
-| E3-A: Original native models | 6 | 1,386 | Complete |
-| E3-B: Apple MLX extension | 5 | 1,155 | Complete |
-| E3-C: Japan CUDA extension | TBD | TBD | Planned |
+The final consolidated E3 benchmark evaluates 20 native
+System-One checkpoint configurations on the same
+231 public JevBench tasks.
 
-E1 and E3 currently cover 22 deployed checkpoints
-and 5,082 model-task attempts, with 5,079 valid outcomes.
-All 2,541 native E3 outcomes are valid.
-
-### Apple Silicon MLX results
-
-| Model | Correct | Accuracy | Warm P50 (ms) |
+| Cohort | Checkpoints | Recorded | Successful |
 |---|---:|---:|---:|
-| PPLX Decider Flash 4B | 191/231 | 82.68% | 177.65 |
-| Strands Decider 2B | 183/231 | 79.22% | 60.51 |
-| D3.1 Nano 2B | 179/231 | 77.49% | 74.94 |
-| KEV 4B | 175/231 | 75.76% | 195.39 |
-| Laya 421M | 124/231 | 53.68% | 29.60 |
+| E3-A: Original native models | 6 | 1,386 | 1,386 |
+| E3-B: Initial Apple MLX | 5 | 1,155 | 1,155 |
+| E3-C: Japan CUDA | 6 | 1,386 | 1,386 |
+| E3-D: Final Apple MLX | 3 | 693 | 675 |
+| **Total E3** | **20** | **4,620** | **4,602** |
 
-All five MLX models completed the same 231 JevBench
-tasks using the native `/v1/systemone` endpoint.
-Task IDs, request hashes, response status and raw
-file checksums passed verification.
+All 4,620 scheduled model-task outcomes are recorded.
+Of these, 4,602 are successful (99.61% coverage),
+18 are errors, and none are classified as invalid.
 
-Latency measurements are hardware-specific and
-should not be interpreted as controlled cross-platform
-performance comparisons.
+All 18 errors belong to `autotrust-jev:9b-nvfp4`.
+Strict accuracy retains the full 231-task denominator.
 
+Together, E1 and E3 cover 31 deployed checkpoint
+configurations and 7,161 model-task attempts,
+including 7,140 successful outcomes.
 
-### Cohort organization
+These combined counts describe experimental scope,
+not independent statistical observations.
 
-- `results/`: Original E3-A archive.
-- `results_mlx/`: E3-B Apple Silicon results.
-- `results_mlx_validation/`: Corrected smoke tests.
-- `results_cuda_extension/`: Planned E3-C CUDA runs.
+### Final native decision leaderboard
 
-Original E3-A paired statistical comparisons are
-preserved. Expanded comparisons are supplementary.
+| Native checkpoint | Correct / 231 | Strict accuracy |
+|---|---:|---:|
+| `nemotron-3.5-decision:e3-b8192` | 210/231 | 90.91% |
+| `pplx-decider:latest` | 205/231 | 88.74% |
+| `clef:27b` | 203/231 | 87.88% |
+| `nimble-v3:9b` | 202/231 | 87.45% |
+| `d3:9b` | 191/231 | 82.68% |
+| `pplx-decider-flash:4b` | 191/231 | 82.68% |
+| `clef-flash:9b` | 190/231 | 82.25% |
+| `d3:4b` | 189/231 | 81.82% |
+| `strands-decider:2b-mxfp8` | 183/231 | 79.22% |
+| `d3.1-nano:2b` | 179/231 | 77.49% |
+| `d1:2b` | 177/231 | 76.62% |
+| `kev:4b-mlx-bf16` | 175/231 | 75.76% |
+| `tev1:4b` | 175/231 | 75.76% |
+| `d3:2b` | 174/231 | 75.32% |
+| `d1-omni:2b` | 173/231 | 74.89% |
+| `d1:3b` | 173/231 | 74.89% |
+| `autotrust-jev:9b-nvfp4` | 161/231 | 69.70% |
+| `tev1:0.8b` | 140/231 | 60.61% |
+| `d1-omni:latest` | 133/231 | 57.58% |
+| `laya:421m-typed-decisions-mlx-fp16` | 124/231 | 53.68% |
 
+Nemotron 3.5 Decision achieves the highest observed
+strict accuracy: 210/231 (90.91%).
+
+The reported Holm-adjusted pairwise analysis identifies
+13 significant advantages and six nonsignificant
+comparisons against other native checkpoints.
+
+The highest observed accuracy does not establish
+universal statistical superiority.
+
+### Interpretation and reproducibility
+
+E3 compares deployed inference pipelines rather than
+isolating the causal effect of fine-tuning.
+
+Latency and hardware efficiency measurements are
+deployment-specific and are not controlled
+cross-platform comparisons.
+
+- [Consolidated inventory](consolidated/inventory_summary.json)
+- [Model registry](consolidated/model_registry.json)
+- [Primary leaderboard](consolidated/leaderboard_primary.csv)
+- [Leader separability](consolidated/leader_separability.json)
+- [Publication artifacts](publication/README.md)
 
 <!-- E3-EXPANSION-END -->

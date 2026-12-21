@@ -1,17 +1,20 @@
 # Ollama2Jev — Experimental evaluation
 
-**Status: E1–E5 COMPLETE (26 October 2026).** Committed results are on the [`ollama2jev` branch](https://github.com/arbihazanst/ollama2jev/tree/ollama2jev). Different experiments answer different systems and evaluation questions; their denominators must not be combined.
+**Status: E1–E6, including E1B, COMPLETE (21 December 2026).** Committed results are on the [`ollama2jev` branch](https://github.com/arbihazanst/ollama2jev/tree/ollama2jev). Different experiments answer different systems and evaluation questions; their denominators must not be combined.
 
 ## Experiment matrix
 
 | Phase | Scope | Result | Detailed report |
 |---|---|---|---|
 | E1 | 11 general-purpose Ollama configurations × 231 public JevBench tasks (2,541 attempts) | 2,538 valid decisions; best Qwen3.8 27B 197/231 (85.28%) | [E1](01_general_llm_benchmark/README.md) |
+| E1B | 11 models × 231 JevBench tasks × 3 methods | 7,623 recorded outcomes; Z0 67.93%, Z1 65.84%, Z5 61.79% strict accuracy | [E1B](06_single_request_baseline/README.md) |
 | E2 | Same 11 models: Z0 direct generation; Z1 conditional scoring; offline Z2/Z3/Z4 replays | Z0 67.77% pooled accuracy vs Z1 64.86%; effects depend on model | [E2](02_zero_shot_ablation/README.md) |
-| E3 | 6 native specialized System-One configurations × 231 tasks | 1,386 valid outcomes; PPLX Decider 205/231 (88.74%) | [E3](03_finetuned_decision_models/README.md) |
+| E3 | 20 native System-One configurations × 231 tasks | 4,602/4,620 successful; Nemotron 3.5 Decision 210/231 (90.91%) | [E3](03_finetuned_decision_models/README.md) |
 | E4A | Algebraic reconstruction from 9,327 archived E1 binary candidate attempts | 9,324 covered, 3 uncovered, exact arithmetic at saved precision | [E4](04_backend_fidelity/README.md) |
 | E4B | 11 nominal Ollama–Transformers pairs × 231 tasks × 3 repetitions | 7,617 valid / 7,623 attempted paired decisions; 27,987 paired binary candidates; 87.71% typed agreement | [E4](04_backend_fidelity/README.md) |
 | E5 | 11 installed tags; 5 Qwen model dual-use verifications across runs; 6 manifest storage pairs | All five general-purpose model tags have successful archived same-checkpoint generation/scoring records; 0.78–18.78 GiB extra pairwise specialized blob content | [E5](05_deployment_audit/README.md) |
+| E6 | 11 generative models × 2,352 OpenDecisions tasks × 3 methods | 77,616 recorded outcomes; model-dependent accuracy and extraction; lower Z5 median latency for all 11 models | [E6](07_external_benchmark/README.md) |
+
 
 ## E5 provenance and verification
 
@@ -27,6 +30,7 @@ The following five Qwen configurations each passed archived generation and first
 
 - **E1:** Strict model-level accuracy counts all 231 attempts as the denominator; Granite 4.2 8B has three missing-verbalizer cases.
 - **E2:** Z0 and Z1 differ in prompt and elicitation, not solely the probability readout. Qwen3.8 27B's +6.93 pp Z1 advantage is not Holm-significant; Qwen3.5 4B and 9B have statistically supported Z0 advantages. Z2–Z4 are offline replays.
+- **E1B:** Strict and common-valid accuracy answer different questions. Tokenizer eligibility does not guarantee runtime extraction coverage.
 - **E3:** Comparisons use different model artifacts and native endpoints; they are not a controlled causal evaluation of fine-tuning.
 - **E4:** E4A checks saved arithmetic; E4B measures cross-stack *deployed-system* agreement, not identical weights/token IDs. Three repetitions per task do not yield three statistically independent items.
 - **E5:** Checkpoint model-tag/digest stability is verified; no full JevBench rerun, training cost, physical disk savings, GPU-memory savings, or power savings are measured.
@@ -51,41 +55,85 @@ E4 summary consumers should select only full model-pair raw files ending `_full_
 
 <!-- E3-EXPANSION-START -->
 
-## December 2026 benchmark expansion
+## Expanded native decision benchmark
 
-The native System-One benchmark was expanded
-on December 20, 2026.
+**Status: COMPLETE.**
 
-| Cohort | Checkpoints | Evaluations | Status |
-|---|---:|---:|---|
-| E1: General-purpose LLMs | 11 | 2,541 | Complete |
-| E3-A: Original native models | 6 | 1,386 | Complete |
-| E3-B: Apple MLX extension | 5 | 1,155 | Complete |
-| E3-C: Japan CUDA extension | TBD | TBD | Planned |
+The final consolidated E3 benchmark evaluates 20 native
+System-One checkpoint configurations on the same
+231 public JevBench tasks.
 
-E1 and E3 currently cover 22 deployed checkpoints
-and 5,082 model-task attempts, with 5,079 valid outcomes.
-All 2,541 native E3 outcomes are valid.
-
-### Apple Silicon MLX results
-
-| Model | Correct | Accuracy | Warm P50 (ms) |
+| Cohort | Checkpoints | Recorded | Successful |
 |---|---:|---:|---:|
-| PPLX Decider Flash 4B | 191/231 | 82.68% | 177.65 |
-| Strands Decider 2B | 183/231 | 79.22% | 60.51 |
-| D3.1 Nano 2B | 179/231 | 77.49% | 74.94 |
-| KEV 4B | 175/231 | 75.76% | 195.39 |
-| Laya 421M | 124/231 | 53.68% | 29.60 |
+| E3-A: Original native models | 6 | 1,386 | 1,386 |
+| E3-B: Initial Apple MLX | 5 | 1,155 | 1,155 |
+| E3-C: Japan CUDA | 6 | 1,386 | 1,386 |
+| E3-D: Final Apple MLX | 3 | 693 | 675 |
+| **Total E3** | **20** | **4,620** | **4,602** |
 
-All five MLX models completed the same 231 JevBench
-tasks using the native `/v1/systemone` endpoint.
-Task IDs, request hashes, response status and raw
-file checksums passed verification.
+All 4,620 scheduled model-task outcomes are recorded.
+Of these, 4,602 are successful (99.61% coverage),
+18 are errors, and none are classified as invalid.
 
-Latency measurements are hardware-specific and
-should not be interpreted as controlled cross-platform
-performance comparisons.
+All 18 errors belong to `autotrust-jev:9b-nvfp4`.
+Strict accuracy retains the full 231-task denominator.
 
+Together, E1 and E3 cover 31 deployed checkpoint
+configurations and 7,161 model-task attempts,
+including 7,140 successful outcomes.
+
+These combined counts describe experimental scope,
+not independent statistical observations.
+
+### Final native decision leaderboard
+
+| Native checkpoint | Correct / 231 | Strict accuracy |
+|---|---:|---:|
+| `nemotron-3.5-decision:e3-b8192` | 210/231 | 90.91% |
+| `pplx-decider:latest` | 205/231 | 88.74% |
+| `clef:27b` | 203/231 | 87.88% |
+| `nimble-v3:9b` | 202/231 | 87.45% |
+| `d3:9b` | 191/231 | 82.68% |
+| `pplx-decider-flash:4b` | 191/231 | 82.68% |
+| `clef-flash:9b` | 190/231 | 82.25% |
+| `d3:4b` | 189/231 | 81.82% |
+| `strands-decider:2b-mxfp8` | 183/231 | 79.22% |
+| `d3.1-nano:2b` | 179/231 | 77.49% |
+| `d1:2b` | 177/231 | 76.62% |
+| `kev:4b-mlx-bf16` | 175/231 | 75.76% |
+| `tev1:4b` | 175/231 | 75.76% |
+| `d3:2b` | 174/231 | 75.32% |
+| `d1-omni:2b` | 173/231 | 74.89% |
+| `d1:3b` | 173/231 | 74.89% |
+| `autotrust-jev:9b-nvfp4` | 161/231 | 69.70% |
+| `tev1:0.8b` | 140/231 | 60.61% |
+| `d1-omni:latest` | 133/231 | 57.58% |
+| `laya:421m-typed-decisions-mlx-fp16` | 124/231 | 53.68% |
+
+Nemotron 3.5 Decision achieves the highest observed
+strict accuracy: 210/231 (90.91%).
+
+The reported Holm-adjusted pairwise analysis identifies
+13 significant advantages and six nonsignificant
+comparisons against other native checkpoints.
+
+The highest observed accuracy does not establish
+universal statistical superiority.
+
+### Interpretation and reproducibility
+
+E3 compares deployed inference pipelines rather than
+isolating the causal effect of fine-tuning.
+
+Latency and hardware efficiency measurements are
+deployment-specific and are not controlled
+cross-platform comparisons.
+
+- [Consolidated inventory](03_finetuned_decision_models/consolidated/inventory_summary.json)
+- [Model registry](03_finetuned_decision_models/consolidated/model_registry.json)
+- [Primary leaderboard](03_finetuned_decision_models/consolidated/leaderboard_primary.csv)
+- [Leader separability](03_finetuned_decision_models/consolidated/leader_separability.json)
+- [Publication artifacts](03_finetuned_decision_models/publication/README.md)
 
 <!-- E3-EXPANSION-END -->
 
