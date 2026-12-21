@@ -1,0 +1,152 @@
+{
+  "protocol": "e6-reference-zero-completion-v1",
+  "dataset_sha256": "78614972006c5e5efbbfc121ce31e15cf576ef6c0cdf24a229b33d34d2bfcda6",
+  "reference_tasks": 129,
+  "zero_completed_tasks": 6,
+  "originally_complete_tasks": 123,
+  "affected_scheduled_records": 132,
+  "assumption": "Omitted declared labels have zero mass when supplied reference probabilities already sum to unity.",
+  "original_dataset_modified": false,
+  "original_inference_records_modified": false,
+  "predicted_distributions_modified": false,
+  "affected_tasks": [
+    {
+      "id": "jb16-calibration_gen-7e562a49e1",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "original_target_probs": {
+        "0": 0.8461538461538461,
+        "1": 0.15384615384615385,
+        "2": 0.0
+      },
+      "completed_target_probs": {
+        "0": 0.8461538461538461,
+        "1": 0.15384615384615385,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "missing_labels": [
+        "3"
+      ]
+    },
+    {
+      "id": "jb16-calibration_gen-6710d851d0",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "original_target_probs": {
+        "0": 0.6285714285714286,
+        "1": 0.34285714285714286,
+        "2": 0.02857142857142857
+      },
+      "completed_target_probs": {
+        "0": 0.6285714285714286,
+        "1": 0.34285714285714286,
+        "2": 0.02857142857142857,
+        "3": 0.0
+      },
+      "missing_labels": [
+        "3"
+      ]
+    },
+    {
+      "id": "jb16-calibration_gen-953a0d6823",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "original_target_probs": {
+        "0": 0.6691176470588235,
+        "1": 0.3088235294117647,
+        "2": 0.022058823529411766
+      },
+      "completed_target_probs": {
+        "0": 0.6691176470588235,
+        "1": 0.3088235294117647,
+        "2": 0.022058823529411766,
+        "3": 0.0
+      },
+      "missing_labels": [
+        "3"
+      ]
+    },
+    {
+      "id": "jb16-calibration_gen-5aaf590142",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "original_target_probs": {
+        "0": 0.7285714285714286,
+        "1": 0.2571428571428572,
+        "2": 0.014285714285714287
+      },
+      "completed_target_probs": {
+        "0": 0.7285714285714286,
+        "1": 0.2571428571428572,
+        "2": 0.014285714285714287,
+        "3": 0.0
+      },
+      "missing_labels": [
+        "3"
+      ]
+    },
+    {
+      "id": "jb16-calibration_gen-388fca538a",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "original_target_probs": {
+        "0": 0.7843137254901961,
+        "1": 0.20915032679738563,
+        "2": 0.006535947712418301
+      },
+      "completed_target_probs": {
+        "0": 0.7843137254901961,
+        "1": 0.20915032679738563,
+        "2": 0.006535947712418301,
+        "3": 0.0
+      },
+      "missing_labels": [
+        "3"
+      ]
+    },
+    {
+      "id": "jb16-calibration_gen-0a732a1a94",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "original_target_probs": {
+        "0": 0.308300395256917,
+        "1": 0.5138339920948617,
+        "2": 0.17786561264822134
+      },
+      "completed_target_probs": {
+        "0": 0.308300395256917,
+        "1": 0.5138339920948617,
+        "2": 0.17786561264822134,
+        "3": 0.0
+      },
+      "missing_labels": [
+        "3"
+      ]
+    }
+  ]
+}

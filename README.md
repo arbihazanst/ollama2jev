@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square)](pyproject.toml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![Backend](https://img.shields.io/badge/backend-Ollama-green?style=flat-square)](src/llm2jev/backend/ollama)
-[![Experiments](https://img.shields.io/badge/experiments-E1--E5%20complete-success?style=flat-square)](experiments/README.md)
+[![Experiments](https://img.shields.io/badge/experiments-E1--E6%20complete-success?style=flat-square)](experiments/README.md)
 
 **A training-free backend for structured Choice, Noul, and Score inference using an already installed Ollama-served generative checkpoint.**
 
@@ -19,7 +19,7 @@
 
 An Ollama model already installed for text generation can be invoked for a deterministic one-token scoring request (`logprobs=true`, `top_logprobs=20`). Ollama2Jev derives the conditional score `P(yes | {yes, no})` when both exact verbalizers are present and passes the ordered scores to the existing LLM2Jev typed assembler. Missing verbalizers produce explicit coverage failures. No second decision-specialized checkpoint or training step is required for this pathway.
 
-## Completed experiments (E1–E5)
+## Completed experiments (E1–E6)
 
 | Phase | Scope | Main evidence | Status |
 |---|---|---|---|
@@ -28,6 +28,7 @@ An Ollama model already installed for text generation can be invoked for a deter
 | [E3](experiments/03_finetuned_decision_models/README.md) | Six native System-One deployed pipelines × 231 tasks | 1,386 valid outcomes; PPLX Decider: 205/231 (88.74%); selected native advantages significant | Complete |
 | [E4](experiments/04_backend_fidelity/README.md) | E4A numerical audit; E4B 11 Ollama–Transformers nominal pairs × 231 tasks × 3 repetitions | 7,617/7,623 valid pairs; 27,987 paired binary candidates; 87.71% valid-pair-weighted typed agreement | Complete |
 | [E5](experiments/05_deployment_audit/README.md) | 11 installed tags, five Qwen generation/scoring verifications across archived runs, six pairwise storage audits | Five model configurations verified; additional pairwise specialized blob content 0.78–18.78 GiB | Complete |
+| [E6](experiments/07_external_benchmark/README.md) | 11 generative models × 2,352 OpenDecisions tasks × 3 inference methods | 77,616 recorded outcomes; Z5 outperforms both baselines for 7/11 models; model-dependent extraction limitations; lower median latency for all 11 models | Complete |
 
 ### E5: same-checkpoint verification
 
@@ -109,3 +110,65 @@ performance comparisons.
 
 
 <!-- E3-EXPANSION-END -->
+
+<!-- E6-START -->
+
+## E6: External OpenDecisions benchmark
+
+E6 extends the evaluation beyond JevBench using
+OpenDecisions v1.0.1.
+
+### Experimental scale
+
+| Property | Value |
+|---|---:|
+| External benchmark tasks | 2,352 |
+| Generative language models | 11 |
+| Inference methods | 3 |
+| Recorded decision outcomes | 77,616 |
+| Exact probability reference tasks | 129 |
+| Task clusters | 2,019 |
+| Publication figures | 20 |
+
+### Overall results
+
+| Method | Strict accuracy | Coverage | Conditional accuracy |
+|---|---:|---:|---:|
+| Z0: Direct generation | 58.20% | 98.28% | 59.22% |
+| Z1: Candidate-wise scoring | 56.34% | 99.43% | 56.66% |
+| Z5: Single-request inference | 57.20% | 96.48% | 59.29% |
+
+Strict accuracy includes all scheduled outcomes,
+including unsuccessful decisions.
+
+### Principal findings
+
+- Z5 outperforms both baselines in strict accuracy
+  for seven of eleven models.
+- All five Qwen models achieve complete Z5 extraction
+  coverage across 11,760 scheduled outcomes.
+- Cluster-aware testing identifies six significant
+  strict-accuracy improvements and four regressions.
+- Probability fidelity and calibration benefits
+  are model-dependent.
+- Z5 achieves lower median request latency than both
+  baselines for all eleven models.
+- Median latency speedups range from 1.20x to 1.44x
+  versus Z0 and 1.98x to 3.56x versus Z1.
+- Extraction compatibility remains a limitation,
+  particularly for selected Gemma and Granite models.
+
+These findings support efficient training-free
+decision inference with model-dependent benefits,
+rather than universal accuracy improvements.
+
+### E6 documentation
+
+- [Experiment methodology and results](experiments/07_external_benchmark/README.md)
+- [Publication figures](experiments/07_external_benchmark/FIGURES.md)
+- [Figure contact sheet](experiments/07_external_benchmark/analysis/full2352/E6_Publication_Contact_Sheet.png)
+- [Statistical results](experiments/07_external_benchmark/analysis/full2352/statistics/)
+- [Reproducibility manifests](experiments/07_external_benchmark/manifests/)
+- [Dataset attribution and licensing](experiments/07_external_benchmark/DATASET_ATTRIBUTION.md)
+
+<!-- E6-END -->

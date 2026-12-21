@@ -1,0 +1,31 @@
+{
+  "protocol": "e6-final-analysis-v1",
+  "dataset_sha256": "78614972006c5e5efbbfc121ce31e15cf576ef6c0cdf24a229b33d34d2bfcda6",
+  "script_sha256": "7d919321f8b6a11e637bc0fe399ef260ab017e8aeac4b661c1359df0de85f7d8",
+  "input_sha256": {
+    "diagnostics/validated_decisions.csv": "878e00f50932f5bd45c55bfe77427a763a1de19d66695b987e21dbaba56aeac6",
+    "diagnostics/A7_task_probability_fidelity.csv": "798a390695ae52cf03db43f445ea112ce58b29571d0545786c02889a0847b624",
+    "diagnostics/A7_probability_validation.csv": "92a6dbf4644670c2dfe28914e3213db034412b9963ba1ea5342a9ddf9e469227",
+    "diagnostics/z5_incomplete_details.csv": "6f8ce9bf7c3534d36e178c7c0e5ddba56853d4258961a7fec4db3379bf6adee2",
+    "tables/A8_risk_coverage.csv": "0dcf7c7b968bc98b32212ce26d96450e15ec8882ef9176b603abcd750863ff4e"
+  },
+  "tasks": 2352,
+  "decision_records": 77616,
+  "probability_records": 51744,
+  "reference_tasks": 129,
+  "reference_sensitivity_tasks": 123,
+  "clusters": 2019,
+  "bootstrap_iterations": 10000,
+  "permutation_iterations": 100000,
+  "seed": 20261221,
+  "bootstrap_unit": "task cluster",
+  "test": "cluster-level paired sign-flip",
+  "signflip_assumption": "Independent clusters and joint sign symmetry under the null.",
+  "multiplicity": {
+    "strict_accuracy": 22,
+    "common_valid_accuracy": 22,
+    "reference_fidelity_per_subset": 55
+  },
+  "reference_fidelity_inference": "exploratory",
+  "original_data_modified": false
+}
