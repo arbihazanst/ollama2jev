@@ -1,0 +1,23 @@
+{
+  "scope": "full",
+  "input_sha256": "dc7f2721c401e8d77e1cd52cee0ca141ea53050325ae505a723b6abd83d0866c",
+  "script_sha256": "2b5bc216aacd5c201ff20eb3783f894589fee466a468b49a6fca163ba688d046",
+  "scheduled_probability_records": 51744,
+  "valid_probability_records": 50685,
+  "exact_reference_tasks": 129,
+  "calibration_bins": 10,
+  "probability_sum_tolerance": 1e-06,
+  "log_probability_floor": 1e-15,
+  "brier_definition": "sum of squared class errors",
+  "js_log_base": 2,
+  "cross_entropy_log_base": "natural",
+  "bootstrap_iterations": 10000,
+  "bootstrap_seed": 20261221,
+  "fidelity_bootstrap_unit": "individual task",
+  "comparison_subsets": [
+    "individual_valid",
+    "common_valid"
+  ],
+  "aurc_definition": "tie-aware conditional coverage",
+  "created_utc": "2026-12-21T09:48:18.136873+00:00"
+}

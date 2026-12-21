@@ -88,3 +88,61 @@ performance comparisons.
 
 
 <!-- E3-EXPANSION-END -->
+
+<!-- E6-INDEX-START -->
+
+## E6: External OpenDecisions Benchmark
+
+**Status: COMPLETE (2026-12-21).**
+
+E6 evaluates training-free structured decision inference
+on OpenDecisions v1.0.1.
+
+| Property | Value |
+|---|---:|
+| Tasks | 2,352 |
+| Generative models | 11 |
+| Inference methods | 3 |
+| Recorded outcomes | 77,616 |
+| Exact probability reference tasks | 129 |
+| Task clusters | 2,019 |
+| Publication figures | 20 |
+
+The full benchmark combines a deterministic 600-task
+diagnostic subset and its disjoint 1,752-task complement.
+
+Independent validation confirmed complete task coverage,
+zero partition overlap, reference-label consistency,
+record equality and checksum integrity.
+
+### Principal results
+
+| Method | Strict accuracy | Coverage |
+|---|---:|---:|
+| Z0 | 58.20% | 98.28% |
+| Z1 | 56.34% | 99.43% |
+| Z5 | 57.20% | 96.48% |
+
+Z5 outperforms both baselines for seven of eleven models
+and achieves lower median request latency for all eleven.
+
+Cluster-aware tests identify six significant strict-accuracy
+improvements and four significant regressions.
+
+Probability fidelity, calibration and extraction reliability
+remain model-dependent.
+
+### Documentation and artifacts
+
+- [E6 experiment documentation](07_external_benchmark/README.md)
+- [Publication figures](07_external_benchmark/FIGURES.md)
+- [Statistical results](07_external_benchmark/analysis/full2352/statistics/)
+- [Reproducibility manifests](07_external_benchmark/manifests/)
+- [Dataset attribution](07_external_benchmark/DATASET_ATTRIBUTION.md)
+- [Publication checksums](07_external_benchmark/PUBLICATION_SHA256SUMS.txt)
+
+The full benchmark is the primary evaluation. The reduced
+and remaining partitions are complementary subsets,
+not independent replications.
+
+<!-- E6-INDEX-END -->
