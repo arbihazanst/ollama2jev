@@ -19,13 +19,14 @@
 
 An Ollama model already installed for text generation can be invoked for a deterministic one-token scoring request (`logprobs=true`, `top_logprobs=20`). Ollama2Jev derives the conditional score `P(yes | {yes, no})` when both exact verbalizers are present and passes the ordered scores to the existing LLM2Jev typed assembler. Missing verbalizers produce explicit coverage failures. No second decision-specialized checkpoint or training step is required for this pathway.
 
-## Completed experiments (E1–E6)
+## Completed experiments (E1–E6, including E1B)
 
 | Phase | Scope | Main evidence | Status |
 |---|---|---|---|
 | [E1](experiments/01_general_llm_benchmark/README.md) | 11 general-purpose models × 231 public JevBench tasks | 2,538/2,541 typed attempts completed; best Qwen3.8 27B: 197/231 (85.28%) | Complete |
+| [E1B](experiments/06_single_request_baseline/README.md) | 11 models × 231 JevBench tasks × 3 methods | 7,623 recorded outcomes; strict accuracy Z0 67.93%, Z1 65.84%, Z5 61.79%; model-dependent extraction coverage | Complete |
 | [E2](experiments/02_zero_shot_ablation/README.md) | Direct-label Z0 versus conditional Z1 and archived scoring ablations | Z0 1,722/2,541 (67.77%) versus Z1 1,648/2,541 (64.86%); model-dependent trade-offs | Complete |
-| [E3](experiments/03_finetuned_decision_models/README.md) | Six native System-One deployed pipelines × 231 tasks | 1,386 valid outcomes; PPLX Decider: 205/231 (88.74%); selected native advantages significant | Complete |
+| [E3](experiments/03_finetuned_decision_models/README.md) | 20 native System-One checkpoint configurations × 231 tasks | 4,602/4,620 successful; highest observed accuracy: Nemotron 3.5 Decision, 210/231 (90.91%) | Complete |
 | [E4](experiments/04_backend_fidelity/README.md) | E4A numerical audit; E4B 11 Ollama–Transformers nominal pairs × 231 tasks × 3 repetitions | 7,617/7,623 valid pairs; 27,987 paired binary candidates; 87.71% valid-pair-weighted typed agreement | Complete |
 | [E5](experiments/05_deployment_audit/README.md) | 11 installed tags, five Qwen generation/scoring verifications across archived runs, six pairwise storage audits | Five model configurations verified; additional pairwise specialized blob content 0.78–18.78 GiB | Complete |
 | [E6](experiments/07_external_benchmark/README.md) | 11 generative models × 2,352 OpenDecisions tasks × 3 inference methods | 77,616 recorded outcomes; Z5 outperforms both baselines for 7/11 models; model-dependent extraction limitations; lower median latency for all 11 models | Complete |
@@ -73,41 +74,83 @@ Software citation metadata is provided in [`CITATION.cff`](CITATION.cff). **This
 
 ## Expanded native decision benchmark
 
-The native System-One benchmark was expanded
-on December 20, 2026.
+**Status: COMPLETE.**
 
-| Cohort | Checkpoints | Evaluations | Status |
-|---|---:|---:|---|
-| E1: General-purpose LLMs | 11 | 2,541 | Complete |
-| E3-A: Original native models | 6 | 1,386 | Complete |
-| E3-B: Apple MLX extension | 5 | 1,155 | Complete |
-| E3-C: Japan CUDA extension | TBD | TBD | Planned |
+The final consolidated E3 benchmark evaluates 20 native
+System-One checkpoint configurations on the same
+231 public JevBench tasks.
 
-E1 and E3 currently cover 22 deployed checkpoints
-and 5,082 model-task attempts, with 5,079 valid outcomes.
-All 2,541 native E3 outcomes are valid.
-
-### Apple Silicon MLX results
-
-| Model | Correct | Accuracy | Warm P50 (ms) |
+| Cohort | Checkpoints | Recorded | Successful |
 |---|---:|---:|---:|
-| PPLX Decider Flash 4B | 191/231 | 82.68% | 177.65 |
-| Strands Decider 2B | 183/231 | 79.22% | 60.51 |
-| D3.1 Nano 2B | 179/231 | 77.49% | 74.94 |
-| KEV 4B | 175/231 | 75.76% | 195.39 |
-| Laya 421M | 124/231 | 53.68% | 29.60 |
+| E3-A: Original native models | 6 | 1,386 | 1,386 |
+| E3-B: Initial Apple MLX | 5 | 1,155 | 1,155 |
+| E3-C: Japan CUDA | 6 | 1,386 | 1,386 |
+| E3-D: Final Apple MLX | 3 | 693 | 675 |
+| **Total E3** | **20** | **4,620** | **4,602** |
 
-All five MLX models completed the same 231 JevBench
-tasks using the native `/v1/systemone` endpoint.
-Task IDs, request hashes, response status and raw
-file checksums passed verification.
+All 4,620 scheduled model-task outcomes are recorded.
+Of these, 4,602 are successful (99.61% coverage),
+18 are errors, and none are classified as invalid.
 
-Latency measurements are hardware-specific and
-should not be interpreted as controlled cross-platform
-performance comparisons.
+All 18 errors belong to `autotrust-jev:9b-nvfp4`.
+Strict accuracy retains the full 231-task denominator.
 
-[MLX benchmark documentation](experiments/03_finetuned_decision_models/results_mlx/README.md)
+Together, E1 and E3 cover 31 deployed checkpoint
+configurations and 7,161 model-task attempts,
+including 7,140 successful outcomes.
 
+These combined counts describe experimental scope,
+not independent statistical observations.
+
+### Final native decision leaderboard
+
+| Native checkpoint | Correct / 231 | Strict accuracy |
+|---|---:|---:|
+| `nemotron-3.5-decision:e3-b8192` | 210/231 | 90.91% |
+| `pplx-decider:latest` | 205/231 | 88.74% |
+| `clef:27b` | 203/231 | 87.88% |
+| `nimble-v3:9b` | 202/231 | 87.45% |
+| `d3:9b` | 191/231 | 82.68% |
+| `pplx-decider-flash:4b` | 191/231 | 82.68% |
+| `clef-flash:9b` | 190/231 | 82.25% |
+| `d3:4b` | 189/231 | 81.82% |
+| `strands-decider:2b-mxfp8` | 183/231 | 79.22% |
+| `d3.1-nano:2b` | 179/231 | 77.49% |
+| `d1:2b` | 177/231 | 76.62% |
+| `kev:4b-mlx-bf16` | 175/231 | 75.76% |
+| `tev1:4b` | 175/231 | 75.76% |
+| `d3:2b` | 174/231 | 75.32% |
+| `d1-omni:2b` | 173/231 | 74.89% |
+| `d1:3b` | 173/231 | 74.89% |
+| `autotrust-jev:9b-nvfp4` | 161/231 | 69.70% |
+| `tev1:0.8b` | 140/231 | 60.61% |
+| `d1-omni:latest` | 133/231 | 57.58% |
+| `laya:421m-typed-decisions-mlx-fp16` | 124/231 | 53.68% |
+
+Nemotron 3.5 Decision achieves the highest observed
+strict accuracy: 210/231 (90.91%).
+
+The reported Holm-adjusted pairwise analysis identifies
+13 significant advantages and six nonsignificant
+comparisons against other native checkpoints.
+
+The highest observed accuracy does not establish
+universal statistical superiority.
+
+### Interpretation and reproducibility
+
+E3 compares deployed inference pipelines rather than
+isolating the causal effect of fine-tuning.
+
+Latency and hardware efficiency measurements are
+deployment-specific and are not controlled
+cross-platform comparisons.
+
+- [Consolidated inventory](experiments/03_finetuned_decision_models/consolidated/inventory_summary.json)
+- [Model registry](experiments/03_finetuned_decision_models/consolidated/model_registry.json)
+- [Primary leaderboard](experiments/03_finetuned_decision_models/consolidated/leaderboard_primary.csv)
+- [Leader separability](experiments/03_finetuned_decision_models/consolidated/leader_separability.json)
+- [Publication artifacts](experiments/03_finetuned_decision_models/publication/README.md)
 
 <!-- E3-EXPANSION-END -->
 
