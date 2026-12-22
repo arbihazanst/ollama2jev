@@ -190,6 +190,22 @@ class MemoryTests(unittest.TestCase):
         with self.assertRaisesRegex(app.TestError, "no installed GGUF variant"):
             app.model_files(self.store, "decision:1b")
 
+    def test_linked_manifest_list_next_to_a_plain_manifest(self):
+        """The layout Ollama 0.40.24 leaves on Linux after a pull."""
+        blobs = self.store / "blobs"
+        plain = self.store / "manifests/registry.ollama.ai/library/decision/1b"
+        (blobs / f"sha256-{'d' * 64}").write_text(plain.read_text())
+        (blobs / f"sha256-{'9' * 64}").write_text(json.dumps(
+            {"mediaType": app.MANIFEST_LIST, "manifests": [
+                {"digest": f"sha256:{'d' * 64}", "runner": "llamacpp"},
+                {"digest": f"sha256:{'e' * 64}", "runner": "mlx"}]}))
+        link = self.store / "manifests-v2/ollama.com/library/decision/1b"
+        link.parent.mkdir(parents=True)
+        link.symlink_to(f"../../../../blobs/sha256-{'9' * 64}")
+        model = app.model_files(self.store, "decision:1b")
+        self.assertEqual({name[7] for name in model["blobs"]}, {"b", "c", "d"})
+        self.assertEqual(model["relative"], Path("registry.ollama.ai/library/decision/1b"))
+
     def test_reference_digest_is_ignored_but_missing_layer_is_reported(self):
         path = self.store / "manifests/registry.ollama.ai/library/general/1b"
         manifest = json.loads(path.read_text())
