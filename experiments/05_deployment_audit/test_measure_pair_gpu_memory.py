@@ -173,6 +173,33 @@ class MemoryTests(unittest.TestCase):
         self.assertEqual(sum(model["blobs"].values()), 110)
         self.assertEqual(model["relative"], Path("registry.ollama.ai/library/general/1b"))
 
+    def test_variants_for_other_runners_are_not_required(self):
+        manifests = self.store / "manifests/registry.ollama.ai/library"
+        plain = json.loads((manifests / "decision/1b").read_text())
+        (self.store / "blobs" / f"sha256-{'d' * 64}").write_text(json.dumps(plain))
+        listing = {"mediaType": app.MANIFEST_LIST, "manifests": [
+            {"digest": f"sha256:{'e' * 64}", "runner": "mlx"},
+            {"digest": f"sha256:{'d' * 64}", "runner": "llamacpp"}]}
+        (manifests / "decision/1b").write_text(json.dumps(listing))
+        blobs = app.model_files(self.store, "decision:1b")["blobs"]
+        self.assertEqual({name[7] for name in blobs}, {"b", "c", "d"})
+        code, result, _ = self.run_app()
+        self.assertEqual((code, result["summary"][0]["saved_mib"]), (0, 700))
+
+        (self.store / "blobs" / f"sha256-{'d' * 64}").unlink()
+        with self.assertRaisesRegex(app.TestError, "no installed GGUF variant"):
+            app.model_files(self.store, "decision:1b")
+
+    def test_reference_digest_is_ignored_but_missing_layer_is_reported(self):
+        path = self.store / "manifests/registry.ollama.ai/library/general/1b"
+        manifest = json.loads(path.read_text())
+        manifest["layers"][0]["from"] = f"sha256:{'f' * 64}"
+        path.write_text(json.dumps(manifest))
+        self.assertEqual(len(app.model_files(self.store, "general:1b")["blobs"]), 2)
+        (self.store / "blobs" / f"sha256-{'a' * 64}").unlink()
+        with self.assertRaisesRegex(app.TestError, "missing file"):
+            app.model_files(self.store, "general:1b")
+
     def test_foreign_change_is_flagged_but_brief_helper_is_not(self):
         def sample(**foreign):
             return {"foreign": foreign, "own_other_gpus": False}
