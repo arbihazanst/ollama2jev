@@ -52,6 +52,18 @@ python3 experiments/05_deployment_audit/audit_ollama_deployment.py \
 
 The models directory must point to the server's actual Ollama model store and be readable. Probes may load or evict checkpoints, so do not run them while other researchers depend on stable GPU allocations. No E5 rerun is required merely to document the archived successful outcomes.
 
+## Controlled GPU-memory test (not yet run)
+
+`measure_pair_gpu_memory.py` compares one shared general-purpose model with a general-purpose model plus a specialized decision model, for the six pairs above. Each trial starts a temporary Ollama server on one GPU, sends generation and decision requests, records memory once it settles, and stops the server. It uses the installed models without modifying the model store and never stops other processes.
+
+```bash
+python3 measure_pair_gpu_memory.py --check          # look only, start nothing
+python3 measure_pair_gpu_memory.py                  # six pairs, three repeats
+python3 -m unittest test_measure_pair_gpu_memory    # no GPU needed
+```
+
+By default the emptiest GPU is used, and the script refuses a GPU that has other processes. All models use a context of 8,192 tokens and one request at a time; change this with `--num-ctx`. A trial is excluded if a model was evicted or partly placed in system memory, or if another process on the GPU changed. Results go to `outputs/pair_memory_<time>/`: `summary.md`, `summary.csv`, and `results.json` with every reading.
+
 ## Archived outputs
 
 - `probe_events.json`: one event per explicit model verification, including pass/fail and coverage detail.
