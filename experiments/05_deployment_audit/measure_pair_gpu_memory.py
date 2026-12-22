@@ -55,7 +55,8 @@ ROUNDS = 2                  # request rounds per trial; round 2 detects eviction
 SAMPLE_SECONDS = 1.0
 SETTLE_TOLERANCE_MIB = 16
 FOREIGN_CHANGE_MIB = 64     # change in other processes' memory that voids a trial
-DIGEST = re.compile(r"sha256:[0-9a-f]{64}")
+MANIFEST_LIST = "application/vnd.ollama.manifest.list.v2+json"
+RUNNERS = ("llamacpp", "ggml")   # Ollama's order of preference on Linux; GGUF only
 
 STATE = "The customer was charged twice for one order and asks for the money back."
 QUESTION = "Is the customer requesting a refund?"
@@ -208,21 +209,63 @@ def find_manifest(store: Path, tag: str) -> Path:
     raise TestError(f"{tag} is not installed in {store}")
 
 
+def blob_name(digest: str) -> str:
+    """File name of a blob; digests appear as sha256:<hex>, sha256-<hex> or <hex>."""
+    value = re.sub(r"^sha256[:-]", "", digest)
+    if not re.fullmatch(r"[0-9a-f]{64}", value):
+        raise TestError(f"unexpected digest in a manifest: {digest!r}")
+    return f"sha256-{value}"
+
+
+def needed_blobs(store: Path, tag: str, manifest: dict) -> list[str]:
+    """Blobs that Ollama uses to run this model here.
+
+    A manifest list offers one variant per runner, for example llama.cpp and
+    MLX, and Ollama downloads only the variant it runs. The files of the other
+    variants are normally absent, so they are not required.
+    """
+    extra = []
+    if manifest.get("mediaType") == MANIFEST_LIST:
+        children = manifest.get("manifests") or []
+        for runner in RUNNERS:
+            child = next((c for c in children
+                          if (c.get("runner") or "").strip().lower() == runner), None)
+            if child is None:
+                continue
+            if child.get("config") or child.get("layers"):
+                manifest = child
+                break
+            name = blob_name(child.get("digest") or "")
+            if (store / "blobs" / name).is_file():
+                manifest = json.loads((store / "blobs" / name).read_bytes())
+                extra = [name]
+                break
+        else:
+            offered = ", ".join(str(c.get("runner")) for c in children) or "none"
+            raise TestError(f"{tag}: no installed GGUF variant (variants listed: {offered})")
+    entries = [manifest.get("config") or {}, *(manifest.get("layers") or [])]
+    # Other digests, such as a layer's "from", are only references.
+    return list(dict.fromkeys(extra + [blob_name(e["digest"]) for e in entries if e.get("digest")]))
+
+
 def model_files(store: Path, tag: str) -> dict:
     """The manifest of one model and the size of every blob it needs."""
     path = find_manifest(store, tag)
     try:
         content = path.read_bytes()
-    except OSError as err:
-        raise TestError(f"cannot read the manifest of {tag}: {err}") from err
+        names = needed_blobs(store, tag, json.loads(content))
+    except (OSError, ValueError) as err:
+        raise TestError(f"cannot read the manifest of {tag} ({path}): {err}") from err
+    if not names:
+        raise TestError(f"{tag}: the manifest {path} lists no files")
     blobs = {}
-    for digest in sorted(set(DIGEST.findall(content.decode("utf-8")))):
-        blob = store / "blobs" / digest.replace(":", "-")
+    for name in names:
+        blob = store / "blobs" / name
         if not blob.is_file():
-            raise TestError(f"{tag}: missing file {blob}")
+            raise TestError(f"{tag}: missing file {blob}, required by {path}")
         if not os.access(blob, os.R_OK):
             raise TestError(f"{tag}: no permission to read {blob}")
-        blobs[digest] = blob.stat().st_size
+        blobs[name] = blob.stat().st_size
     parts = path.parts[-4:]
     return {"tag": tag, "manifest": content, "digest": hashlib.sha256(content).hexdigest(),
             "relative": Path("registry.ollama.ai", *parts[1:]) if "manifests-v2" in path.parts
@@ -240,8 +283,7 @@ def build_view(view: Path, store: Path, models: list[dict]) -> None:
         target = view / "manifests" / model["relative"]
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(model["manifest"])
-        for digest in model["blobs"]:
-            name = digest.replace(":", "-")
+        for name in model["blobs"]:
             link = view / "blobs" / name
             if not link.is_symlink():
                 link.symlink_to((store / "blobs" / name).resolve())
